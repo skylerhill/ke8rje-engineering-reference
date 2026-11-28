@@ -15,6 +15,7 @@ module.exports = {
         linkedinLabel: "linkedin.com/in/skylerhill"
     },
     roles: "Systems Engineer · Electrical Engineer · Educator",
+    location: "Central Ohio",
     description:
         "Engineering reference documenting the professional experience, " +
         "projects, education, competencies, and publications of Skyler Hill.",

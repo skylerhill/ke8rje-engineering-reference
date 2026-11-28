@@ -240,36 +240,63 @@
     gap: var(--space-2) var(--space-5);
 }
 
-/* Home page section list */
+/* Home page section tiles */
 
-.section-list {
+.tiles {
+    list-style: none;
     display: grid;
-    gap: var(--space-4) var(--space-6);
+    gap: var(--space-4);
 }
 
-@media (min-width: 48rem) {
-    .section-list {
-        grid-template-columns: 1fr 1fr;
+@media (min-width: 40rem) {
+    .tiles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
-.section-list__item {
-    padding-top: var(--space-3);
-    border-top: 1px solid var(--c-rule);
+@media (min-width: 64rem) {
+    .tiles {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }
 
-.section-list dt {
-    font-weight: 600;
+.tile,
+.tile:visited {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    height: 100%;
+    padding: var(--space-4);
+    background: var(--c-surface);
+    border: 1px solid var(--c-rule);
+    border-radius: var(--radius);
+    color: var(--c-text);
+    text-decoration: none;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.tile:hover {
+    color: var(--c-text);
+    border-color: var(--c-accent);
+    transform: translateY(-2px);
+}
+
+.tile__label {
     font-size: var(--text-lg);
+    font-weight: 600;
+    color: var(--c-link);
 }
 
-.section-list dd {
-    margin-top: var(--space-1);
+.tile__text {
+    flex: 1;
+    font-size: var(--text-sm);
+    line-height: 1.5;
 }
 
-.section-list dd .meta {
-    display: block;
-    margin-top: var(--space-1);
+.tile__meta {
+    font-family: var(--font-ui);
+    font-size: var(--text-xs);
+    color: var(--c-muted);
 }
 
 /* Timelines */
