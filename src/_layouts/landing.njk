@@ -11,6 +11,9 @@ bodyClass: page-home
     <div class="wrap hero__inner">
 
         <div class="hero__intro">
+            {% if site.portrait %}
+            <img class="portrait" src="{{ site.portrait }}" alt="Portrait of {{ site.author }}" width="144" height="144">
+            {% endif %}
             {{ content | safe }}
 
             <p class="home-actions">

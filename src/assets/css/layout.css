@@ -254,6 +254,16 @@ body {
     }
 }
 
+.portrait {
+    width: 144px;
+    height: 144px;
+    margin-bottom: var(--space-5);
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--c-surface);
+    box-shadow: 0 0 0 2px var(--c-accent), 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
 .hero__intro h1 {
     font-size: clamp(2.25rem, 4.5vw, 3.5rem);
     letter-spacing: -0.02em;

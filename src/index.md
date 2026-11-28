@@ -4,7 +4,7 @@ layout: landing
 permalink: /
 ---
 
-# Skyler Hill, P.E.
+# Skyler W. Hill, P.E.
 
 Systems Engineer • Electrical Engineer • Educator
 

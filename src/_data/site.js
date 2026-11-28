@@ -1,8 +1,19 @@
+const fs = require("node:fs");
+const path = require("node:path");
+
 /*
  * Site-wide information shared by every layout.
  */
 
+/*
+ * Portrait shown on the home page and CV. Drop a square image at
+ * src/assets/images/portrait.jpg to enable it; nothing renders otherwise.
+ */
+
+const PORTRAIT = "assets/images/portrait.jpg";
+
 module.exports = {
+    portrait: fs.existsSync(path.join(__dirname, "..", PORTRAIT)) ? `/${PORTRAIT}` : null,
     title: "KE8RJE Engineering Reference",
     shortTitle: "KE8RJE",
     author: "Skyler Hill",
