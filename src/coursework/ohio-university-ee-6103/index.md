@@ -11,5 +11,10 @@ credits: "3"
 term: Summer 2021
 credentials:
   - ohio-university-ms-electrical-engineering
+competencies:
+  - controls-engineering
 ---
 
+Vehicle motion control theory and design. Six-degree-of-freedom models of aerospace, ground, and marine vehicles using nonlinear state equations, simplifying assumptions for controller design, and stabilization and trajectory-tracking controller design based on closed-loop dynamics assignment, supported by computer simulation.
+
+*Description adapted from the institution's course catalog at the time of study.*

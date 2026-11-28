@@ -11,5 +11,13 @@ credits: "4"
 term: Fall 2015
 credentials:
   - zane-state-college-aas-electrical-electronic-engineering-technology
+competencies:
+  - instrumentation-measurement
+  - signal-conditioning
+  - controls-engineering
+  - sensor-systems
 ---
 
+Introductory automated process control: signal conditioning, instrumentation amplifiers, strain gages, and sensors for motion, force, pressure, level, flow, temperature, light, thickness, and humidity; measurement theory and hardware; transmitters, process controllers, PID control, actuators, and an introduction to PLCs and process automation controllers.
+
+*Description adapted from the institution's course catalog at the time of study.*

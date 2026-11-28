@@ -13,3 +13,6 @@ credentials:
   - zane-state-college-ats-electro-mechanical-engineering-technology
 ---
 
+Continuation of Physics I covering temperature, heat, thermodynamics, wave motion, sound, electricity, and magnetism.
+
+*Description adapted from the institution's course catalog at the time of study.*

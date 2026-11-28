@@ -11,7 +11,7 @@ start: 2023-06
 end: Present
 ---
 
-I joined Boeing in June 2023 as a Systems Engineer supporting the modernization of legacy automated test equipment used to verify guidance and control systems.
+I joined Boeing in June 2023 as a [Systems Engineer](/positions/boeing-systems-engineer/) supporting the modernization of legacy [automated test equipment](/competencies/automated-test-equipment/) used to verify guidance and control systems.
 
 ## Engineering Environment
 
@@ -21,13 +21,13 @@ These modernization efforts require understanding the behavior of existing equip
 
 ## Scope of Work
 
-The work combines systems engineering and electrical engineering throughout the development lifecycle, including requirements development, reverse engineering, electrical design, system integration, troubleshooting, verification and validation, and configuration-controlled engineering documentation.
+The work combines systems engineering and electrical engineering throughout the development lifecycle, including requirements development, [reverse engineering](/competencies/reverse-engineering/), electrical design, system integration, troubleshooting, [verification and validation](/competencies/verification-validation/), and configuration-controlled engineering documentation.
 
 Projects involve coordination across multiple engineering disciplines and require both system-level understanding and detailed analysis of electrical hardware, instrumentation, control, and measurement systems.
 
 ## Test Equipment Modernization
 
-A significant portion of my work involves automated electrical test equipment. Representative projects include modernization of equipment used for gyro balancing, drift testing, and impedance measurement.
+A significant portion of my work involves automated electrical test equipment. Representative projects include modernization of equipment used for [gyro balancing](/projects/gyro-balancer-test-station/), [drift testing](/projects/drift-test-station/), and [impedance measurement](/projects/impedance-test-station/).
 
 Each modernization presents different engineering challenges, ranging from replacement of legacy analog systems and development of sensitive power and control circuitry to precision signal conditioning and EMI/EMC considerations.
 

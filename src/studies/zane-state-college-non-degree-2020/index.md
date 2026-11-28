@@ -11,3 +11,4 @@ start: 2020-08
 end: 2020-12
 ---
 
+Supplemental coursework at Zane State College during Fall 2020 in renewable energy: photovoltaic energy systems and wind power systems.

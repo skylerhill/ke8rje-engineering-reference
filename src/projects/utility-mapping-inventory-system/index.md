@@ -32,7 +32,7 @@ This work required careful attention to spatial relationships, existing drawing 
 
 ## CAD and Engineering Drawings
 
-AutoCAD was used to create, revise, and organize engineering drawings associated with the facility and its utility systems.
+[AutoCAD](/software/autocad/) was used to create, revise, and organize engineering drawings associated with the facility and its utility systems.
 
 Drawing work included incorporating field information, updating existing documentation, and improving the usefulness of drawings as engineering and maintenance references.
 
@@ -50,7 +50,7 @@ This required organizing records consistently and considering how engineers, mai
 
 Changes to plant documentation needed to preserve the relationship between engineering records and the physical systems they represented.
 
-The project therefore involved principles of configuration management, including maintaining identifiable records, controlling revisions, and ensuring that updated documentation remained useful as a reference for existing equipment and infrastructure.
+The project therefore involved [principles of configuration management](/competencies/configuration-management/), including maintaining identifiable records, controlling revisions, and ensuring that updated documentation remained useful as a reference for existing equipment and infrastructure.
 
 ## Engineering Responsibilities
 

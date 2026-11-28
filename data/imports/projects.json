@@ -22,11 +22,15 @@
       "software": [
         "3dexperience",
         "enovia",
-        "cameo-systems-modeler",
-        "ni-daq"
+        "cameo-systems-modeler"
       ],
       "standards": [
+        "mil-std-889",
+        "mil-std-810",
         "mil-std-461",
+        "mil-std-130",
+        "nas-411-1",
+        "mil-hdbk-808",
         "nfpa-70",
         "nfpa-79"
       ],
@@ -56,7 +60,12 @@
         "ni-daq"
       ],
       "standards": [
+        "mil-std-889",
+        "mil-std-810",
         "mil-std-461",
+        "mil-std-130",
+        "nas-411-1",
+        "mil-hdbk-808",
         "nfpa-70",
         "nfpa-79"
       ],
@@ -85,11 +94,15 @@
       "software": [
         "3dexperience",
         "enovia",
-        "cameo-systems-modeler",
-        "ni-daq"
+        "cameo-systems-modeler"
       ],
       "standards": [
+        "mil-std-889",
+        "mil-std-810",
         "mil-std-461",
+        "mil-std-130",
+        "nas-411-1",
+        "mil-hdbk-808",
         "nfpa-70",
         "nfpa-79"
       ],
@@ -169,7 +182,15 @@
         "industrial-internet-of-things",
         "wireless-communications"
       ],
-      "description": "Development of wireless embedded sensor nodes for industrial equipment monitoring and troubleshooting. The system incorporated temperature, humidity, and vibration sensing, custom electronics, embedded software, LoRa wireless communication, calibration, and communication-reliability testing. The work contributed to an IEEE IECON 2018 publication."
+      "description": "Development of wireless embedded sensor nodes for industrial equipment monitoring and troubleshooting. The system incorporated temperature, humidity, and vibration sensing, custom electronics, embedded software, LoRa wireless communication, calibration, and communication-reliability testing. The work contributed to an IEEE IECON 2018 publication.",
+      "start": "2017-08",
+      "end": "2018-05",
+      "software": [
+        "c",
+        "cpp",
+        "platformio",
+        "github"
+      ]
     },
     {
       "id": "advanced-energy-vehicle",
@@ -182,7 +203,9 @@
         "embedded-systems",
         "engineering-project-management"
       ],
-      "description": "Multidisciplinary engineering project involving development and testing of an autonomous electric vehicle with emphasis on energy efficiency, system integration, iterative testing, and engineering design."
+      "description": "Multidisciplinary engineering project involving development and testing of an autonomous electric vehicle with emphasis on energy efficiency, system integration, iterative testing, and engineering design.",
+      "start": "2014-01",
+      "end": "2014-05"
     },
     {
       "id": "rv-2sq-robotic-welding-attachment",
@@ -193,7 +216,8 @@
         "mechanical-design",
         "engineering-fabrication"
       ],
-      "description": "Engineering project involving the design and development of a robotic welding attachment for a Mitsubishi RV-2SQ industrial robot."
+      "description": "Engineering project involving the design and development of a robotic welding attachment for a Mitsubishi RV-2SQ industrial robot.",
+      "documentation": "in-progress"
     },
     {
       "id": "navigation-gps-ins-engineering",
@@ -230,7 +254,17 @@
         "platformio",
         "unity-test-framework"
       ],
-      "description": "Personal software engineering project focused on a C++ sensor-processing application and a disciplined continuous-integration workflow. Placeholder for documentation of architecture, automated builds, unit testing, CI/CD, merge-request validation, artifacts, and failure-recovery testing."
+      "description": "Personal software engineering project focused on a C++ sensor-processing application and a disciplined continuous-integration workflow. Placeholder for documentation of architecture, automated builds, unit testing, CI/CD, merge-request validation, artifacts, and failure-recovery testing.",
+      "documentation": "in-progress",
+      "planned_topics": [
+        "application architecture",
+        "automated builds",
+        "unit testing",
+        "CI/CD",
+        "merge-request validation",
+        "build artifacts",
+        "failure-recovery testing"
+      ]
     },
     {
       "id": "trading-card-cataloging-recognition-system",
@@ -245,7 +279,14 @@
         "github",
         "visual-studio-code"
       ],
-      "description": "Personal computer-vision and software-engineering project for automating the identification, classification, and cataloging of trading cards from images. Placeholder for the evolving recognition pipeline, dataset strategy, validation workflow, and application architecture."
+      "description": "Personal computer-vision and software-engineering project for automating the identification, classification, and cataloging of trading cards from images. Placeholder for the evolving recognition pipeline, dataset strategy, validation workflow, and application architecture.",
+      "documentation": "in-progress",
+      "planned_topics": [
+        "the recognition pipeline",
+        "dataset strategy",
+        "validation workflow",
+        "application architecture"
+      ]
     },
     {
       "id": "custom-aquarium-stand-sump-system",
@@ -259,7 +300,17 @@
       "software": [
         "fusion-360"
       ],
-      "description": "Personal engineering and fabrication project for a furniture-style aquarium stand and integrated sump system. Placeholder for structural design, CAD modeling, plumbing, water containment, serviceability, fabrication, and system-integration documentation."
+      "description": "Personal engineering and fabrication project for a furniture-style aquarium stand and integrated sump system. Placeholder for structural design, CAD modeling, plumbing, water containment, serviceability, fabrication, and system-integration documentation.",
+      "documentation": "in-progress",
+      "planned_topics": [
+        "structural design",
+        "CAD modeling",
+        "plumbing",
+        "water containment",
+        "serviceability",
+        "fabrication",
+        "system integration"
+      ]
     },
     {
       "id": "modular-circuit-handbook",
@@ -277,7 +328,8 @@
         "git",
         "github"
       ],
-      "description": "Long-form engineering reference project developing a practical circuit atlas for engineers and technical practitioners, supported by a structured library of reusable circuit schematics and engineering explanations."
+      "description": "Long-form engineering reference project developing a practical circuit atlas for engineers and technical practitioners, supported by a structured library of reusable circuit schematics and engineering explanations.",
+      "documentation": "in-progress"
     },
     {
       "id": "engineering-reference-website",

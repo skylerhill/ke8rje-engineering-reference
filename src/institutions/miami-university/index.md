@@ -18,11 +18,11 @@ The curriculum emphasized applying mathematical and scientific principles to pra
 
 ## Engineering Research
 
-I also participated in applied engineering research involving Industrial Internet of Things technologies.
+I also participated in applied engineering research involving [Industrial Internet of Things technologies](/projects/industrial-iot-monitoring-system/).
 
 The research involved development and evaluation of wireless embedded sensor nodes for industrial equipment monitoring, combining custom electronics, sensing, embedded systems, data acquisition, wireless communication, calibration, and experimental testing.
 
-The work resulted in a peer-reviewed publication presented at IEEE IECON 2018.
+The work resulted in a peer-reviewed publication presented at [IEEE IECON 2018](/publications/industrial-monitoring-troubleshooting-lora/).
 
 ## Applied Engineering Experience
 

@@ -12,6 +12,8 @@ competencies:
   - controls-engineering
   - embedded-systems
   - engineering-project-management
+start: 2014-01
+end: 2014-05
 ---
 
 Multidisciplinary engineering project involving the development, integration, and testing of an autonomous electric vehicle with emphasis on energy efficiency, controls, system integration, iterative testing, and engineering design.
@@ -72,6 +74,6 @@ Engineering decisions had to account for technical requirements alongside availa
 
 ## Engineering Experience
 
-The Advanced Energy Vehicle project provided practical experience with systems integration, electrical engineering, embedded systems, controls, iterative testing, energy optimization, and multidisciplinary engineering design.
+The Advanced Energy Vehicle project provided practical experience with [systems integration](/competencies/systems-integration/), [electrical engineering](/competencies/electrical-engineering/), [embedded systems](/competencies/embedded-systems/), controls, iterative testing, energy optimization, and multidisciplinary engineering design.
 
 The project reinforced a systems-engineering principle that became increasingly important in my later work: the performance of an engineered system depends not only on the design of its individual components, but on the interactions among those components when the complete system is integrated and tested.

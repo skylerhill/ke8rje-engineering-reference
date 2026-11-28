@@ -13,3 +13,6 @@ credentials:
   - ohio-university-ms-electrical-engineering
 ---
 
+Introduction to radiating systems, including descriptive parameters, radiation integrals, current distributions and their effect on antenna patterns, and antenna arrays, along with waveguiding systems at microwave and optical frequencies.
+
+*Description adapted from the institution's course catalog at the time of study.*

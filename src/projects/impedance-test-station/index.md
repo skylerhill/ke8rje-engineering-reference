@@ -36,7 +36,7 @@ standards:
   - nfpa-79
 ---
 
-Modernization of a legacy impedance test station requiring reconstruction of existing circuitry, development of replacement electrical hardware, and verification that the modernized system preserved the required measurement performance. A significant portion of the effort involved the design, analysis, and troubleshooting of precision signal-conditioning circuitry.
+Modernization of a legacy impedance test station requiring reconstruction of existing circuitry, development of replacement electrical hardware, and verification that the modernized system preserved the required measurement performance. A significant portion of the effort involved the design, analysis, and troubleshooting of [precision signal-conditioning circuitry](/competencies/signal-conditioning/).
 
 ## Engineering Challenge
 
@@ -58,7 +58,7 @@ Because the test station depended on precision electrical measurements, electrom
 
 Circuit and system behavior were evaluated for potential EMI/EMC susceptibility and signal-integrity problems. Mitigation techniques included evaluation and improvement of filtering, shielding, grounding, and signal routing where appropriate.
 
-The design was evaluated with consideration for the electromagnetic compatibility requirements of MIL-STD-461.
+The design was evaluated with consideration for the electromagnetic compatibility requirements of [MIL-STD-461](/standards/mil-std-461/).
 
 ## Integration and Troubleshooting
 
@@ -80,4 +80,4 @@ Requirements, design information, test results, and engineering changes were doc
 
 My responsibilities included legacy-circuit reconstruction, requirements development, circuit analysis, analog electrical design, signal-conditioning design, component evaluation and selection, EMI/EMC analysis, system integration, troubleshooting, verification and validation, and engineering documentation.
 
-The project combined precision analog circuit design with automated test equipment and systems engineering, requiring the electrical behavior of individual circuits to be understood in the context of the performance of the complete measurement system.
+The project combined precision analog circuit design with [automated test equipment](/competencies/automated-test-equipment/) and systems engineering, requiring the electrical behavior of individual circuits to be understood in the context of the performance of the complete measurement system.

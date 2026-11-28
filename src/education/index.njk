@@ -1,0 +1,91 @@
+---
+title: Education
+lede: Academic credentials, non-degree study, and the institutions attended, with the complete coursework record behind each.
+layout: listing.njk
+section: education
+permalink: /education/
+---
+{% set ref = collections.all | reference %}
+
+<nav class="toc" aria-label="On this page">
+    <ul>
+        <li><a href="#credentials">Academic credentials</a> <span class="count">{{ ref.count("credentials") }}</span></li>
+        <li><a href="#studies">Non-degree study</a> <span class="count">{{ ref.count("studies") }}</span></li>
+        <li><a href="#institutions">Institutions</a> <span class="count">{{ ref.count("institutions") }}</span></li>
+        <li><a href="/coursework/">Coursework record</a> <span class="count">{{ ref.count("coursework") }}</span></li>
+    </ul>
+</nav>
+
+<section aria-labelledby="credentials">
+    <h2 id="credentials">Academic Credentials</h2>
+    <div class="table-wrap">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th scope="col">Dates</th>
+                    <th scope="col">Credential</th>
+                    <th scope="col">Institution</th>
+                    <th scope="col" class="num">Courses</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for credential in ref.list("credentials") %}
+                {% set institution = ref.one(credential, "institution") %}
+                {% set courses = ref.group(credential, "coursework") %}
+                <tr>
+                    <td class="nowrap">{{ ref.shortDates(credential) }}</td>
+                    <td>
+                        <a href="{{ credential.url }}">{{ credential.data.title }}</a>
+                        {% if credential.data.concentration %}<span class="meta">Concentration: {{ credential.data.concentration }}</span>{% endif %}
+                    </td>
+                    <td>{% if institution %}<a href="{{ institution.url }}">{{ institution.data.title }}</a>{% endif %}</td>
+                    <td class="num">{{ courses.items.length if courses else "—" }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section aria-labelledby="studies">
+    <h2 id="studies">Non-Degree Study</h2>
+    <p>Coursework completed outside a degree or certificate program, recorded as individual enrollment periods.</p>
+    <div class="table-wrap">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th scope="col">Dates</th>
+                    <th scope="col">Study</th>
+                    <th scope="col">Institution</th>
+                    <th scope="col" class="num">Courses</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for study in ref.list("studies") %}
+                {% set institution = ref.one(study, "institution") %}
+                {% set courses = ref.group(study, "coursework") %}
+                <tr>
+                    <td class="nowrap">{{ ref.shortDates(study) }}</td>
+                    <td><a href="{{ study.url }}">{{ study.data.title }}</a></td>
+                    <td>{% if institution %}<a href="{{ institution.url }}">{{ institution.data.title }}</a>{% endif %}</td>
+                    <td class="num">{{ courses.items.length if courses else "—" }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section aria-labelledby="institutions">
+    <h2 id="institutions">Institutions</h2>
+    <ul class="rel-list">
+        {% for institution in ref.list("institutions") %}
+        <li class="rel rel--described">
+            <a href="{{ institution.url }}">{{ institution.data.title }}</a>
+            <span class="meta">{{ institution.data.location }}</span>
+            {% set summary = ref.summary(institution) %}
+            {% if summary %}<p>{{ summary }}</p>{% endif %}
+        </li>
+        {% endfor %}
+    </ul>
+</section>

@@ -3,6 +3,8 @@ const path = require("node:path");
 const crypto = require("node:crypto");
 const { spawnSync } = require("node:child_process");
 
+const { COLLECTIONS } = require("../config/entities");
+
 
 /* -------------------------------------------------------------------------- */
 /* Configuration                                                              */
@@ -326,6 +328,22 @@ function validateImportFile(
         );
     }
 
+    const schema = COLLECTIONS[group.collection];
+
+    if (!schema) {
+        throw new Error(
+            `${fileName}: unknown collection "${group.collection}". ` +
+            `Collections are defined in config/entities.js.`
+        );
+    }
+
+    if (schema.entity !== group.entity) {
+        throw new Error(
+            `${fileName}: collection "${group.collection}" holds entity ` +
+            `"${schema.entity}", not "${group.entity}".`
+        );
+    }
+
     if (!Array.isArray(group.items)) {
         throw new Error(
             `${fileName}: items must be an array.`
@@ -591,11 +609,17 @@ async function importEntity(
     let existingContent;
 
     try {
+        /*
+         * Normalize line endings before comparing or hashing. Generated
+         * content and manifest hashes always use LF; a Windows checkout may
+         * present the same file with CRLF line endings.
+         */
+
         existingContent =
-            await fs.readFile(
+            (await fs.readFile(
                 filePath,
                 "utf8"
-            );
+            )).replace(/\r\n/g, "\n");
     } catch (error) {
         if (error.code !== "ENOENT") {
             throw error;
@@ -690,6 +714,30 @@ async function importEntity(
     const existingHash =
         hashContent(existingContent);
 
+
+    /*
+     * The canonical file was edited by hand, but the import data for it has
+     * not changed since the importer last wrote it. The manual edits are the
+     * newer information, so preserve them without reporting a conflict.
+     */
+
+    if (
+        existingHash !== manifestEntry.hash &&
+        expectedHash === manifestEntry.hash
+    ) {
+        console.log(
+            `Preserved: ${group.collection}/${item.id} (edited by hand)`
+        );
+
+        return "preserved";
+    }
+
+
+    /*
+     * Both the canonical file and its import data have changed. The
+     * importer cannot merge them, so it refuses to overwrite either.
+     */
+
     if (existingHash !== manifestEntry.hash) {
         console.error(
             `Conflict: ${group.collection}/${item.id}`
@@ -700,11 +748,15 @@ async function importEntity(
         );
 
         console.error(
-            "  Canonical content has changed since the importer last wrote it."
+            "  Canonical content was edited by hand and its import data has also changed."
         );
 
         console.error(
-            "  Refusing to overwrite possible manual edits."
+            "  Refusing to overwrite the manual edits. Apply the import change to the"
+        );
+
+        console.error(
+            "  Markdown by hand, or revert the import data."
         );
 
         return "conflict";
@@ -780,6 +832,7 @@ async function main() {
     let created = 0;
     let updated = 0;
     let unchanged = 0;
+    let preserved = 0;
     let conflicts = 0;
 
     for (const group of groups) {
@@ -807,6 +860,10 @@ async function main() {
                 unchanged += 1;
             }
 
+            if (result === "preserved") {
+                preserved += 1;
+            }
+
             if (result === "conflict") {
                 conflicts += 1;
             }
@@ -825,6 +882,10 @@ async function main() {
 
     console.log(
         `Unchanged ${unchanged} entities.`
+    );
+
+    console.log(
+        `Preserved ${preserved} hand-edited entities.`
     );
 
     /*
@@ -876,10 +937,20 @@ async function main() {
 }
 
 
-main().catch((error) => {
-    console.error(
-        `\nImport failed: ${error.message}`
-    );
+if (require.main === module) {
+    main().catch((error) => {
+        console.error(
+            `\nImport failed: ${error.message}`
+        );
 
-    process.exitCode = 1;
-});
+        process.exitCode = 1;
+    });
+}
+
+
+module.exports = {
+    buildMarkdown,
+    hashContent,
+    getManifestKey,
+    MANIFEST_PATH
+};

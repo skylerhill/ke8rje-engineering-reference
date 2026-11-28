@@ -28,7 +28,7 @@ Laboratory work provided experience constructing and evaluating circuits, making
 
 ## Controls and Automation
 
-The program included coursework in industrial controls, programmable logic controllers, and related automation technologies.
+The program included coursework in industrial controls, [programmable logic controllers](/competencies/programmable-logic-controllers/), and related automation technologies.
 
 This provided practical experience connecting electrical and electronic systems with control logic and industrial equipment, establishing an early foundation for later work in automated test equipment and systems integration.
 
@@ -48,6 +48,6 @@ The combination of theory, laboratory work, and applied technical coursework emp
 
 ## Engineering Development
 
-The A.A.S. expanded upon the electro-mechanical foundation established through the earlier Associate of Technical Study and provided a more concentrated electrical and electronic engineering technology education.
+The A.A.S. expanded upon the electro-mechanical foundation established through the earlier [Associate of Technical Study](/credentials/zane-state-college-ats-electro-mechanical-engineering-technology/) and provided a more concentrated electrical and electronic engineering technology education.
 
-It also formed part of the academic progression leading to the later B.S. in Engineering Technology and graduate study in Electrical Engineering.
+It also formed part of the academic progression leading to the later [B.S. in Engineering Technology](/credentials/miami-university-bs-engineering-technology-electro-mechanical/) and graduate study in Electrical Engineering.

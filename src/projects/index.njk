@@ -1,20 +1,39 @@
 ---
 title: Projects
+lede: Engineering projects grouped by the context in which the work was performed. Each project page documents the challenge, approach, and responsibilities, along with the competencies, software, and standards involved.
 layout: listing.njk
+section: projects
 permalink: /projects/
 eleventyExcludeFromCollections: true
 ---
+{% set ref = collections.all | reference %}
 
-<h1>Projects</h1>
+{% set groups = ref.projectGroups() %}
 
-<p>Engineering projects and technical work.</p>
-
-{% if collections.projects %}
-<ul>
-{% for project in collections.projects %}
-    <li>
-        <a href="{{ project.url }}">{{ project.data.title }}</a>
-    </li>
-{% endfor %}
-</ul>
+{% if groups.length > 1 %}
+<nav class="toc" aria-label="Project groups">
+    <ul>
+        {% for group in groups %}
+        <li><a href="#{{ group.key }}">{{ group.label }}</a> <span class="count">{{ group.items.length }}</span></li>
+        {% endfor %}
+    </ul>
+</nav>
 {% endif %}
+
+{% for group in groups %}
+<section aria-labelledby="{{ group.key }}">
+    <h2 id="{{ group.key }}">{{ group.label }}</h2>
+    <p class="meta">{{ group.description }}</p>
+    <ul class="rel-list">
+        {% for project in group.items %}
+        <li class="rel rel--described">
+            <a href="{{ project.url }}">{{ project.data.title }}</a>
+            {% set context = ref.subtitle(project) %}
+            {% if context %}<span class="meta">{{ context }}</span>{% endif %}
+            {% set summary = ref.summary(project) %}
+            {% if summary %}<p>{{ summary }}</p>{% endif %}
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+{% endfor %}

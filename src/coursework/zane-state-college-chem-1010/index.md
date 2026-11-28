@@ -12,3 +12,6 @@ term: Summer 2017
 study: zane-state-college-non-degree-2017
 ---
 
+Basic concepts of chemistry: the metric system, atoms, elements, molecules, compounds, moles, chemical equations and reactions, stoichiometry, gas laws, states of matter, chemical bonds, solutions, acids, and bases.
+
+*Description adapted from the institution's course catalog at the time of study.*

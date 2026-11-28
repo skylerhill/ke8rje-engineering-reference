@@ -1,18 +1,44 @@
 const fs = require("node:fs/promises");
 const path = require("node:path");
+const matter = require("gray-matter");
+
+const {
+    COLLECTIONS,
+    RELATIONSHIPS,
+    EXCLUSIVE_FIELDS,
+    REQUIRED_FIELDS,
+    MONTH_PATTERN,
+    ONGOING_VALUE
+} = require("../config/entities");
 
 /*
  * Engineering Reference Content Validator
  *
  * Validates canonical Markdown content used by the Eleventy site.
  *
- * The validator checks:
- *   - Required front-matter fields
- *   - Folder ID / front-matter ID consistency
- *   - Entity type consistency
- *   - Permalink consistency
- *   - Duplicate IDs within each collection
- *   - Relationships between canonical entities
+ * Collections and relationships come from config/entities.js, the same
+ * schema Eleventy uses to render pages, so validation and rendering cannot
+ * disagree about what a relationship means.
+ *
+ * Front matter is parsed with gray-matter, the parser Eleventy itself uses,
+ * so quoted values, numbers, and lists are interpreted identically.
+ *
+ * Errors (exit code 1):
+ *   - Missing or invalid front matter and required fields
+ *   - Unknown layouts
+ *   - Folder ID / front-matter ID consistency, ID format
+ *   - Entity type and permalink consistency
+ *   - Duplicate IDs within a collection
+ *   - Duplicate permalinks anywhere in the site
+ *   - Relationship cardinality, unknown targets, duplicate entries
+ *   - Required and mutually exclusive relationship fields
+ *   - Date formats
+ *
+ * Warnings (reported, not fatal):
+ *   - Entities with no relationships at all
+ *   - Entities with no written description
+ *
+ * Run with --verbose to list every warning.
  */
 
 
@@ -25,28 +51,27 @@ const SRC_DIRECTORY = path.join(
     "src"
 );
 
-const COLLECTIONS = {
-    employers: "employer",
-    positions: "position",
-    projects: "project",
-    competencies: "competency",
-    institutions: "institution",
-    credentials: "credential",
-    studies: "study",
-    coursework: "course",
-    software: "software",
-    standards: "standard",
-    certifications: "certification",
-    publications: "publication"
-};
+const LAYOUT_DIRECTORY = path.join(
+    SRC_DIRECTORY,
+    "_layouts"
+);
 
-const REQUIRED_FIELDS = [
-    "title",
-    "layout",
-    "permalink",
-    "id",
-    "entity"
-];
+const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+const DATE_FIELDS = ["start", "end", "issued"];
+
+const DOCUMENTATION_STATES = ["in-progress"];
+
+/*
+ * Collections whose entries are expected to have no prose description;
+ * their structured data is the content.
+ */
+
+const DESCRIPTION_OPTIONAL = new Set([
+    "coursework"
+]);
+
+const VERBOSE = process.argv.includes("--verbose");
 
 
 /* -------------------------------------------------------------------------- */
@@ -78,77 +103,55 @@ async function getDirectories(directory) {
 }
 
 
-/* -------------------------------------------------------------------------- */
-/* Front Matter Parser                                                        */
-/* -------------------------------------------------------------------------- */
+async function getTemplateFiles(directory) {
+    const results = [];
 
-/*
- * The site currently uses deliberately simple YAML front matter.
- *
- * Supported structures:
- *
- *     field: value
- *
- * and:
- *
- *     field:
- *       - value
- *       - value
- *
- * If nested YAML objects become necessary later, this parser should be
- * replaced with a dedicated YAML parser.
- */
-
-function parseFrontMatter(content) {
-    const match = content.match(
-        /^---\r?\n([\s\S]*?)\r?\n---/
+    const entries = await fs.readdir(
+        directory,
+        {
+            withFileTypes: true
+        }
     );
 
-    if (!match) {
+    for (const entry of entries) {
+        if (entry.name.startsWith("_") || entry.name === "assets") {
+            continue;
+        }
+
+        const fullPath = path.join(directory, entry.name);
+
+        if (entry.isDirectory()) {
+            results.push(...await getTemplateFiles(fullPath));
+        } else if (/\.(md|njk|html)$/.test(entry.name)) {
+            results.push(fullPath);
+        }
+    }
+
+    return results;
+}
+
+
+/* -------------------------------------------------------------------------- */
+/* Front Matter                                                               */
+/* -------------------------------------------------------------------------- */
+
+function parseFrontMatter(content) {
+    if (!/^---\r?\n/.test(content)) {
         return null;
     }
 
-    const lines = match[1].split(/\r?\n/);
-    const data = {};
+    try {
+        const parsed = matter(content);
 
-    let currentList = null;
-
-    for (const line of lines) {
-        const listMatch = line.match(
-            /^\s+-\s+(.+)$/
-        );
-
-        if (listMatch && currentList) {
-            data[currentList].push(
-                listMatch[1].trim()
-            );
-
-            continue;
-        }
-
-        const fieldMatch = line.match(
-            /^([A-Za-z0-9_-]+):\s*(.*)$/
-        );
-
-        if (!fieldMatch) {
-            continue;
-        }
-
-        const [, key, rawValue] =
-            fieldMatch;
-
-        const value = rawValue.trim();
-
-        if (value === "") {
-            data[key] = [];
-            currentList = key;
-        } else {
-            data[key] = value;
-            currentList = null;
-        }
+        return {
+            data: parsed.data,
+            body: parsed.content
+        };
+    } catch (error) {
+        return {
+            error: error.message
+        };
     }
-
-    return data;
 }
 
 
@@ -197,15 +200,24 @@ async function loadCollection(collection) {
             throw error;
         }
 
+        const parsed = parseFrontMatter(content);
+
         entities.push({
             collection,
             folder,
             filePath,
-            data: parseFrontMatter(content)
+            error: parsed?.error ? `Invalid front matter: ${parsed.error}` : undefined,
+            data: parsed?.data || null,
+            body: parsed?.body || ""
         });
     }
 
     return entities;
+}
+
+
+function where(entity) {
+    return `${entity.collection}/${entity.folder}`;
 }
 
 
@@ -217,12 +229,9 @@ function validateRequiredFields(
     entity,
     errors
 ) {
-    const location =
-        `${entity.collection}/${entity.folder}`;
-
     if (entity.error) {
         errors.push(
-            `${location}: ${entity.error}`
+            `${where(entity)}: ${entity.error}`
         );
 
         return;
@@ -230,18 +239,49 @@ function validateRequiredFields(
 
     if (!entity.data) {
         errors.push(
-            `${location}: Missing or invalid front matter`
+            `${where(entity)}: Missing or invalid front matter`
         );
 
         return;
     }
 
     for (const field of REQUIRED_FIELDS) {
-        if (!entity.data[field]) {
+        const value = entity.data[field];
+
+        if (
+            value === undefined ||
+            value === null ||
+            String(value).trim() === ""
+        ) {
             errors.push(
-                `${location}: Missing "${field}"`
+                `${where(entity)}: Missing "${field}"`
+            );
+        } else if (typeof value !== "string") {
+            errors.push(
+                `${where(entity)}: "${field}" must be text`
             );
         }
+    }
+}
+
+
+async function validateLayout(
+    entity,
+    layouts,
+    errors
+) {
+    const layout = entity.data?.layout;
+
+    if (!layout) {
+        return;
+    }
+
+    const name = String(layout).replace(/\.njk$/, "");
+
+    if (!layouts.has(name)) {
+        errors.push(
+            `${where(entity)}: Unknown layout "${layout}"`
+        );
     }
 }
 
@@ -256,8 +296,15 @@ function validateFolderId(
 
     if (entity.data.id !== entity.folder) {
         errors.push(
-            `${entity.collection}/${entity.folder}: ` +
+            `${where(entity)}: ` +
             `Folder name does not match id "${entity.data.id}"`
+        );
+    }
+
+    if (!ID_PATTERN.test(entity.data.id)) {
+        errors.push(
+            `${where(entity)}: ` +
+            `id "${entity.data.id}" must use lowercase letters, digits, and hyphens`
         );
     }
 }
@@ -272,11 +319,11 @@ function validateEntityType(
     }
 
     const expected =
-        COLLECTIONS[entity.collection];
+        COLLECTIONS[entity.collection].entity;
 
     if (entity.data.entity !== expected) {
         errors.push(
-            `${entity.collection}/${entity.folder}: ` +
+            `${where(entity)}: ` +
             `Expected entity "${expected}" but found ` +
             `"${entity.data.entity}"`
         );
@@ -300,9 +347,79 @@ function validatePermalink(
 
     if (entity.data.permalink !== expected) {
         errors.push(
-            `${entity.collection}/${entity.folder}: ` +
+            `${where(entity)}: ` +
             `Expected permalink "${expected}" but found ` +
             `"${entity.data.permalink}"`
+        );
+    }
+}
+
+
+/*
+ * Dates use YYYY-MM. "end" may also be "Present" for an ongoing role.
+ * An end date must not precede its start date.
+ */
+
+function validateDates(
+    entity,
+    errors
+) {
+    if (!entity.data) {
+        return;
+    }
+
+    for (const field of DATE_FIELDS) {
+        const value = entity.data[field];
+
+        if (value === undefined) {
+            continue;
+        }
+
+        if (field === "end" && value === ONGOING_VALUE) {
+            continue;
+        }
+
+        if (!MONTH_PATTERN.test(String(value))) {
+            errors.push(
+                `${where(entity)}: "${field}" must use YYYY-MM` +
+                (field === "end" ? ` or "${ONGOING_VALUE}"` : "") +
+                ` (found "${value}")`
+            );
+        }
+    }
+
+    const { start, end } = entity.data;
+
+    if (
+        MONTH_PATTERN.test(String(start)) &&
+        MONTH_PATTERN.test(String(end)) &&
+        String(end) < String(start)
+    ) {
+        errors.push(
+            `${where(entity)}: end "${end}" precedes start "${start}"`
+        );
+    }
+}
+
+
+function validateDocumentationState(
+    entity,
+    errors
+) {
+    const state = entity.data?.documentation;
+
+    if (state !== undefined && !DOCUMENTATION_STATES.includes(state)) {
+        errors.push(
+            `${where(entity)}: "documentation" must be one of ` +
+            DOCUMENTATION_STATES.map((value) => `"${value}"`).join(", ")
+        );
+    }
+
+    const topics = entity.data?.planned_topics;
+
+    if (topics !== undefined && !Array.isArray(topics)) {
+        errors.push(
+            `${where(entity)}: "planned_topics" must be a list`
         );
     }
 }
@@ -352,8 +469,43 @@ function validateDuplicateIds(
 }
 
 
+/*
+ * Every page in the site, including index pages, must have a unique
+ * permalink. Eleventy would fail the build on a collision; reporting it here
+ * gives a clearer message.
+ */
+
+async function validateDuplicatePermalinks(errors) {
+    const files = await getTemplateFiles(SRC_DIRECTORY);
+    const seen = new Map();
+
+    for (const file of files) {
+        const parsed = parseFrontMatter(
+            await fs.readFile(file, "utf8")
+        );
+
+        const permalink = parsed?.data?.permalink;
+
+        if (typeof permalink !== "string") {
+            continue;
+        }
+
+        const relative = path.relative(SRC_DIRECTORY, file).split(path.sep).join("/");
+
+        if (seen.has(permalink)) {
+            errors.push(
+                `Duplicate permalink "${permalink}" in ` +
+                `${seen.get(permalink)} and ${relative}`
+            );
+        } else {
+            seen.set(permalink, relative);
+        }
+    }
+}
+
+
 /* -------------------------------------------------------------------------- */
-/* Relationship Utilities                                                     */
+/* Relationship Validation                                                    */
 /* -------------------------------------------------------------------------- */
 
 function getIds(collection) {
@@ -367,349 +519,207 @@ function getIds(collection) {
 }
 
 
-function validateReference({
+function isEmpty(value) {
+    return value === undefined ||
+        value === null ||
+        value === "" ||
+        (Array.isArray(value) && value.length === 0);
+}
+
+
+/*
+ * Validates one declared relationship field on one entity: cardinality,
+ * target existence (which also guarantees the target type, because IDs are
+ * looked up only within the target collection), and duplicate entries.
+ */
+
+function validateRelationship(
     entity,
-    field,
-    validIds,
-    required = false,
+    relationship,
+    targetIds,
     errors
-}) {
+) {
     if (!entity.data) {
         return;
     }
 
+    const { field, target, many, required } = relationship;
     const value = entity.data[field];
 
-    if (!value) {
+    if (isEmpty(value)) {
         if (required) {
             errors.push(
-                `${entity.collection}/${entity.folder}: ` +
-                `Missing ${field} relationship`
+                `${where(entity)}: Missing ${field} relationship`
             );
         }
 
         return;
     }
 
-    if (Array.isArray(value)) {
+    if (many && !Array.isArray(value)) {
         errors.push(
-            `${entity.collection}/${entity.folder}: ` +
-            `"${field}" must contain a single ID`
+            `${where(entity)}: "${field}" must be a list`
         );
 
         return;
     }
 
-    if (!validIds.has(value)) {
+    if (!many && Array.isArray(value)) {
         errors.push(
-            `${entity.collection}/${entity.folder}: ` +
-            `Unknown ${field} "${value}"`
-        );
-    }
-}
-
-
-function validateReferenceList({
-    entity,
-    field,
-    validIds,
-    errors
-}) {
-    if (!entity.data) {
-        return;
-    }
-
-    const values = entity.data[field];
-
-    if (values === undefined) {
-        return;
-    }
-
-    if (!Array.isArray(values)) {
-        errors.push(
-            `${entity.collection}/${entity.folder}: ` +
-            `"${field}" must be a list`
+            `${where(entity)}: "${field}" must contain a single ID`
         );
 
         return;
     }
 
-    for (const value of values) {
-        if (!validIds.has(value)) {
+    const values = many ? value : [value];
+    const seen = new Set();
+
+    for (const id of values) {
+        if (typeof id !== "string") {
             errors.push(
-                `${entity.collection}/${entity.folder}: ` +
-                `Unknown ${field} ID "${value}"`
+                `${where(entity)}: "${field}" contains a non-text value`
+            );
+
+            continue;
+        }
+
+        if (seen.has(id)) {
+            errors.push(
+                `${where(entity)}: Duplicate ${field} entry "${id}"`
+            );
+        }
+
+        seen.add(id);
+
+        if (!targetIds.has(id)) {
+            errors.push(
+                `${where(entity)}: Unknown ${field} ID "${id}" ` +
+                `(expected an entity in ${target})`
             );
         }
     }
 }
 
-
-/* -------------------------------------------------------------------------- */
-/* Relationship Validation                                                    */
-/* -------------------------------------------------------------------------- */
 
 function validateRelationships(
     collections,
     errors
 ) {
-    const employerIds =
-        getIds(collections.employers);
+    const ids = {};
 
-    const positionIds =
-        getIds(collections.positions);
-
-    const competencyIds =
-        getIds(collections.competencies);
-
-    const institutionIds =
-        getIds(collections.institutions);
-
-    const credentialIds =
-        getIds(collections.credentials);
-
-    const studyIds =
-        getIds(collections.studies);
-
-    const softwareIds =
-        getIds(collections.software);
-
-    const standardIds =
-        getIds(collections.standards);
-
-    const projectIds =
-        getIds(collections.projects);
-
-
-    /*
-     * Position -> Employer
-     */
-
-    for (const position of collections.positions) {
-        validateReference({
-            entity: position,
-            field: "employer",
-            validIds: employerIds,
-            required: true,
-            errors
-        });
+    for (const name of Object.keys(COLLECTIONS)) {
+        ids[name] = getIds(collections[name]);
     }
 
-
-    /*
-     * Project Relationships
-     *
-     * Professional projects may reference a position.
-     *
-     * Academic projects may reference an institution.
-     *
-     * Personal, open-source, research, and independent projects may
-     * exist without either relationship.
-     *
-     * When a position or institution relationship is supplied, the
-     * referenced entity must exist.
-     *
-     * Projects may additionally reference competencies, software,
-     * and engineering standards.
-     */
-
-    for (const project of collections.projects) {
-        validateReference({
-            entity: project,
-            field: "position",
-            validIds: positionIds,
-            errors
-        });
-
-        validateReference({
-            entity: project,
-            field: "institution",
-            validIds: institutionIds,
-            errors
-        });
-
-        validateReferenceList({
-            entity: project,
-            field: "competencies",
-            validIds: competencyIds,
-            errors
-        });
-
-        validateReferenceList({
-            entity: project,
-            field: "software",
-            validIds: softwareIds,
-            errors
-        });
-
-        validateReferenceList({
-            entity: project,
-            field: "standards",
-            validIds: standardIds,
-            errors
-        });
-    }
-
-
-    /*
-     * Academic Credential -> Institution
-     */
-
-    for (
-        const credential
-        of collections.credentials
-    ) {
-        validateReference({
-            entity: credential,
-            field: "institution",
-            validIds: institutionIds,
-            required: true,
-            errors
-        });
-    }
-
-
-    /*
-     * Non-Degree Study -> Institution
-     */
-
-    for (const study of collections.studies) {
-        validateReference({
-            entity: study,
-            field: "institution",
-            validIds: institutionIds,
-            required: true,
-            errors
-        });
-    }
-
-
-    /*
-     * Course -> Academic Record
-     *
-     * Every course belongs to an institution.
-     *
-     * Degree/certificate coursework references one or more academic
-     * credentials using "credentials".
-     *
-     * Non-degree coursework references a study period using "study".
-     *
-     * A course must use one form or the other, but not both.
-     */
-
-    for (const course of collections.coursework) {
-        validateReference({
-            entity: course,
-            field: "institution",
-            validIds: institutionIds,
-            required: true,
-            errors
-        });
-
-        const credentials =
-            course.data?.credentials;
-
-        const study =
-            course.data?.study;
-
-        const hasCredentials =
-            Array.isArray(credentials) &&
-            credentials.length > 0;
-
-        const hasStudy =
-            typeof study === "string" &&
-            study.length > 0;
-
-        if (!hasCredentials && !hasStudy) {
-            errors.push(
-                `coursework/${course.folder}: ` +
-                `Missing academic record relationship; ` +
-                `expected "credentials" or "study"`
+    for (const relationship of RELATIONSHIPS) {
+        for (const entity of collections[relationship.source]) {
+            validateRelationship(
+                entity,
+                relationship,
+                ids[relationship.target],
+                errors
             );
         }
+    }
 
-        if (hasCredentials && hasStudy) {
-            errors.push(
-                `coursework/${course.folder}: ` +
-                `Course cannot reference both "credentials" and "study"`
+
+    /*
+     * Exactly one of a set of fields must be present. For example, every
+     * course belongs either to academic credentials or to a non-degree
+     * study, but never both.
+     */
+
+    for (const [collection, fields] of Object.entries(EXCLUSIVE_FIELDS)) {
+        for (const entity of collections[collection]) {
+            if (!entity.data) {
+                continue;
+            }
+
+            const present = fields.filter((field) =>
+                !isEmpty(entity.data[field])
             );
+
+            if (present.length === 0) {
+                errors.push(
+                    `${where(entity)}: Missing relationship; expected one of ` +
+                    fields.map((field) => `"${field}"`).join(" or ")
+                );
+            }
+
+            if (present.length > 1) {
+                errors.push(
+                    `${where(entity)}: Cannot reference more than one of ` +
+                    present.map((field) => `"${field}"`).join(" and ")
+                );
+            }
         }
+    }
+}
 
-        validateReferenceList({
-            entity: course,
-            field: "credentials",
-            validIds: credentialIds,
-            errors
-        });
 
-        validateReference({
-            entity: course,
-            field: "study",
-            validIds: studyIds,
-            errors
-        });
+/* -------------------------------------------------------------------------- */
+/* Warnings                                                                   */
+/* -------------------------------------------------------------------------- */
 
-        validateReferenceList({
-            entity: course,
-            field: "competencies",
-            validIds: competencyIds,
-            errors
-        });
+/*
+ * An entity with no relationships is still reachable through its collection
+ * index, so this is not an error. It usually means a relationship has not
+ * been recorded yet.
+ */
 
-        validateReferenceList({
-            entity: course,
-            field: "software",
-            validIds: softwareIds,
-            errors
-        });
+function findUnrelated(collections) {
+    const related = new Set();
 
-        validateReferenceList({
-            entity: course,
-            field: "projects",
-            validIds: projectIds,
-            errors
-        });
+    for (const relationship of RELATIONSHIPS) {
+        for (const entity of collections[relationship.source]) {
+            const value = entity.data?.[relationship.field];
+
+            if (isEmpty(value)) {
+                continue;
+            }
+
+            related.add(where(entity));
+
+            for (const id of [].concat(value)) {
+                related.add(`${relationship.target}/${id}`);
+            }
+        }
     }
 
+    return Object.values(collections)
+        .flat()
+        .filter((entity) => entity.data && !related.has(where(entity)))
+        .map(where);
+}
 
-    /*
-     * Publication -> Projects / Competencies
-     */
 
-    for (
-        const publication
-        of collections.publications
-    ) {
-        validateReferenceList({
-            entity: publication,
-            field: "projects",
-            validIds: projectIds,
-            errors
-        });
+function findUndescribed(collections) {
+    return Object.values(collections)
+        .flat()
+        .filter((entity) =>
+            entity.data &&
+            !DESCRIPTION_OPTIONAL.has(entity.collection) &&
+            entity.body.trim() === ""
+        )
+        .map(where);
+}
 
-        validateReferenceList({
-            entity: publication,
-            field: "competencies",
-            validIds: competencyIds,
-            errors
-        });
+
+function reportWarnings(label, items) {
+    if (items.length === 0) {
+        return;
     }
 
+    console.log(
+        `Warning: ${items.length} ${label}` +
+        (VERBOSE ? ":" : " (run with --verbose to list)")
+    );
 
-    /*
-     * Certification -> Competencies
-     */
-
-    for (
-        const certification
-        of collections.certifications
-    ) {
-        validateReferenceList({
-            entity: certification,
-            field: "competencies",
-            validIds: competencyIds,
-            errors
-        });
+    if (VERBOSE) {
+        for (const item of items) {
+            console.log(`  - ${item}`);
+        }
     }
 }
 
@@ -721,6 +731,12 @@ function validateRelationships(
 async function main() {
     console.log(
         "\nEngineering Reference — Validate Content\n"
+    );
+
+    const layouts = new Set(
+        (await fs.readdir(LAYOUT_DIRECTORY))
+            .filter((name) => name.endsWith(".njk"))
+            .map((name) => name.replace(/\.njk$/, ""))
     );
 
     const collections = {};
@@ -746,6 +762,12 @@ async function main() {
             errors
         );
 
+        await validateLayout(
+            entity,
+            layouts,
+            errors
+        );
+
         validateFolderId(
             entity,
             errors
@@ -760,10 +782,24 @@ async function main() {
             entity,
             errors
         );
+
+        validateDates(
+            entity,
+            errors
+        );
+
+        validateDocumentationState(
+            entity,
+            errors
+        );
     }
 
     validateDuplicateIds(
         collections,
+        errors
+    );
+
+    await validateDuplicatePermalinks(
         errors
     );
 
@@ -788,11 +824,22 @@ async function main() {
     }
 
     console.log(
-        `Validated ${allEntities.length} entities.`
+        `Validated ${allEntities.length} entities in ` +
+        `${Object.keys(COLLECTIONS).length} collections.`
     );
 
     console.log(
-        "No content errors found."
+        "No content errors found.\n"
+    );
+
+    reportWarnings(
+        "entities have no relationships",
+        findUnrelated(collections)
+    );
+
+    reportWarnings(
+        "entities have no written description",
+        findUndescribed(collections)
     );
 }
 

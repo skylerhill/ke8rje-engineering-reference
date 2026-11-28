@@ -41,11 +41,11 @@ Curriculum decisions considered both theoretical foundations and the practical e
 
 I led and supported modernization of engineering technology laboratory resources, including evaluation of existing equipment, identification of instructional needs, comparison of potential replacement technologies, equipment selection, laboratory planning, and implementation.
 
-A representative effort involved modernization of robotics curriculum and laboratory resources, requiring consideration of industrial automation technology, instructional capability, safety, maintainability, available laboratory space, and long-term usefulness of the equipment.
+A representative effort involved [modernization of robotics curriculum and laboratory resources](/projects/robotics-course-laboratory-overhaul/), requiring consideration of [industrial automation](/competencies/industrial-automation/) technology, instructional capability, safety, maintainability, available laboratory space, and long-term usefulness of the equipment.
 
 ## Capstone Design
 
-I supported engineering technology capstone design activities in which students applied knowledge from across their programs to multidisciplinary engineering projects.
+I supported [engineering technology capstone design activities](/projects/engineering-technology-capstone-program/) in which students applied knowledge from across their programs to multidisciplinary engineering projects.
 
 My responsibilities included technical mentoring, project planning, design review, troubleshooting, documentation, fabrication and testing support, and evaluation of completed engineering work.
 
@@ -53,7 +53,7 @@ Capstone projects provided an opportunity to reinforce the complete engineering 
 
 ## Accreditation and Continuous Improvement
 
-I contributed to accreditation activities associated with ABET Engineering Technology Accreditation Commission criteria.
+I contributed to accreditation activities associated with [ABET Engineering Technology Accreditation Commission criteria](/standards/abet-etac/).
 
 This work included evaluation and documentation of curriculum, student outcomes, assessment processes, laboratory resources, and continuous-improvement activities.
 
@@ -69,4 +69,4 @@ I also mentored students in technical coursework, engineering projects, career d
 
 The position combined engineering education with technical and organizational leadership. Decisions involving curriculum, laboratories, equipment, projects, and program resources required consideration of technical performance, educational value, cost, safety, maintainability, and long-term program needs.
 
-This role represented the culmination of my progression at Zane State College from adjunct faculty to full-time Instructor and ultimately Assistant Professor and Program Director.
+This role represented the culmination of my progression at Zane State College from [adjunct faculty](/positions/zane-state-college-adjunct-faculty/) to [full-time Instructor](/positions/zane-state-college-instructor/) and ultimately Assistant Professor and Program Director.

@@ -40,4 +40,4 @@ The combination of technical theory, laboratory experience, mathematics, and phy
 
 ## Engineering Development
 
-This credential represents the beginning of my formal engineering technology education and established the multidisciplinary technical foundation that later developed through the A.A.S. in Electrical/Electronic Engineering Technology, B.S. in Engineering Technology, and graduate engineering education.
+This credential represents the beginning of my formal engineering technology education and established the multidisciplinary technical foundation that later developed through the [A.A.S. in Electrical/Electronic Engineering Technology](/credentials/zane-state-college-aas-electrical-electronic-engineering-technology/), [B.S. in Engineering Technology](/credentials/miami-university-bs-engineering-technology-electro-mechanical/), and graduate engineering education.

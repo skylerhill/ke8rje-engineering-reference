@@ -11,5 +11,15 @@ credits: "3"
 term: Fall 2020
 credentials:
   - ohio-university-ms-electrical-engineering
+competencies:
+  - inertial-navigation
+  - navigation-systems
+software:
+  - matlab
+projects:
+  - navigation-gps-ins-engineering
 ---
 
+Principles of operation of inertial navigation systems: rigid body kinematics, observation equations, attitude update, earth rate and transport rate, position and velocity updates, initialization, orientation, sensor technology, error sources and propagation, Schuler period, and vertical instability, with heavy emphasis on simulation in MATLAB.
+
+*Description adapted from the institution's course catalog at the time of study.*

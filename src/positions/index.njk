@@ -1,0 +1,38 @@
+---
+title: Positions
+lede: Every position held, most recent first.
+layout: listing.njk
+section: experience
+crumbs:
+  - label: Home
+    url: /
+  - label: Experience
+    url: /employers/
+permalink: /positions/
+eleventyExcludeFromCollections: true
+---
+{% set ref = collections.all | reference %}
+
+<div class="table-wrap">
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th scope="col">Dates</th>
+                <th scope="col">Position</th>
+                <th scope="col">Employer</th>
+                <th scope="col">Location</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for position in ref.list("positions") %}
+            {% set employer = ref.one(position, "employer") %}
+            <tr>
+                <td class="nowrap">{{ ref.shortDates(position) }}</td>
+                <td><a href="{{ position.url }}">{{ position.data.title }}</a></td>
+                <td>{% if employer %}<a href="{{ employer.url }}">{{ employer.data.title }}</a>{% endif %}</td>
+                <td>{{ position.data.location }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>

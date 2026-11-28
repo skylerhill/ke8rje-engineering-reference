@@ -1,0 +1,31 @@
+{#
+    Index table for taxonomy collections (competencies, software, standards):
+    name, description, and the number of projects connected to each entry.
+
+    items: nodes to list
+    ref:   the reference graph
+    usage: column heading for the project count
+#}
+{% macro taxonomyTable(items, ref, usage) %}
+<div class="table-wrap">
+    <table class="data-table data-table--taxonomy">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Description</th>
+                <th scope="col" class="num">{{ usage }}</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in items %}
+            {% set projects = ref.group(item, "projects") %}
+            <tr>
+                <th scope="row"><a href="{{ item.url }}">{{ item.data.title }}</a></th>
+                <td>{{ ref.summary(item) }}</td>
+                <td class="num">{{ projects.items.length if projects else "—" }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endmacro %}

@@ -1,0 +1,12 @@
+---
+title: Software and Tools
+lede: Engineering software, programming languages, and development tools, each linked to the projects in which it was used.
+layout: listing.njk
+section: software
+permalink: /software/
+eleventyExcludeFromCollections: true
+---
+{% from "components/taxonomy-table.njk" import taxonomyTable %}
+{% set ref = collections.all | reference %}
+
+{{ taxonomyTable(ref.list("software"), ref, "Projects") }}

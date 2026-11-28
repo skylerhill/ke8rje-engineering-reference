@@ -8,7 +8,7 @@ entity: employer
 location: "Columbus, Ohio"
 ---
 
-I worked at The Ohio State University as a Student Tech Support Specialist, providing technical support within a large university computing environment.
+I worked at The Ohio State University as a [Student Tech Support Specialist](/positions/ohio-state-university-student-tech-support-specialist/), providing technical support within a large university computing environment.
 
 ## Technical Support
 
@@ -26,7 +26,7 @@ The experience reinforced the importance of communication as part of technical p
 
 ## Troubleshooting
 
-Supporting computing systems provided early professional experience with structured troubleshooting and root-cause analysis.
+Supporting computing systems provided early professional experience with structured troubleshooting and [root-cause analysis](/competencies/troubleshooting-root-cause-analysis/).
 
 Rather than treating symptoms independently, effective support required determining whether problems originated from hardware, software, configuration, connectivity, user interaction, or another part of the system.
 

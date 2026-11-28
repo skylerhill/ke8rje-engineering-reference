@@ -18,7 +18,7 @@ Graduate Certificate in Electronic Navigation from Ohio University.
 
 Graduate-level study focused on electronic navigation and the electrical engineering principles underlying navigation systems.
 
-The certificate provided additional specialization alongside my Master of Science in Electrical Engineering, extending graduate study into navigation-related engineering topics.
+The certificate provided additional specialization alongside my [Master of Science in Electrical Engineering](/credentials/ohio-university-ms-electrical-engineering/), extending graduate study into navigation-related engineering topics.
 
 ## Engineering Application
 

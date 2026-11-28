@@ -12,3 +12,6 @@ term: Fall 2013
 study: ohio-state-university-non-degree-2013-2014
 ---
 
+Introduction to the university community and the College of Engineering: strategies for a successful transition, academic requirements, university procedures, resources, and an overview of engineering areas of study.
+
+*Description adapted from the institution's course catalog at the time of study.*

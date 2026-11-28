@@ -1,0 +1,66 @@
+# Builds, validates, verifies, and publishes the site to GitHub Pages.
+#
+# One-time setup: in the repository's Settings → Pages, set
+# "Build and deployment → Source" to "GitHub Actions".
+#
+# The path prefix comes from GitHub Pages itself, so the same workflow works
+# for https://<user>.github.io/<repository>/ and for a custom domain.
+
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - run: npm ci
+
+      - name: Validate content
+        run: npm run validate
+
+      - name: Build site
+        run: npm run build
+        env:
+          PATH_PREFIX: ${{ steps.pages.outputs.base_path }}/
+
+      - name: Verify generated site
+        run: npm run verify
+        env:
+          PATH_PREFIX: ${{ steps.pages.outputs.base_path }}/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

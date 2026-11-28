@@ -1,20 +1,12 @@
 ---
-title: Competencies
+title: Engineering Competencies
+lede: Engineering disciplines and technical capabilities, each linked to the projects in which it was demonstrated.
 layout: listing.njk
+section: competencies
 permalink: /competencies/
 eleventyExcludeFromCollections: true
 ---
+{% from "components/taxonomy-table.njk" import taxonomyTable %}
+{% set ref = collections.all | reference %}
 
-<h1>Competencies</h1>
-
-<p>Engineering disciplines, technical capabilities, and areas of expertise.</p>
-
-{% if collections.competencies %}
-<ul>
-{% for competency in collections.competencies %}
-    <li>
-        <a href="{{ competency.url }}">{{ competency.data.title }}</a>
-    </li>
-{% endfor %}
-</ul>
-{% endif %}
+{{ taxonomyTable(ref.list("competencies"), ref, "Projects") }}

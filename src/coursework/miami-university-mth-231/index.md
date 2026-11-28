@@ -13,3 +13,6 @@ credentials:
   - miami-university-bs-engineering-technology-electro-mechanical
 ---
 
+Topics, techniques, and terminology in discrete mathematics: logic, sets, proof by mathematical induction, relations, and counting.
+
+*Description adapted from the institution's course catalog at the time of study.*

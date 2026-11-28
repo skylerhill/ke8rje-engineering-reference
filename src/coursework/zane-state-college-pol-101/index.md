@@ -13,3 +13,6 @@ credentials:
   - zane-state-college-ats-electro-mechanical-engineering-technology
 ---
 
+Introduction to the nature, purpose, and structure of the United States national government, emphasizing the process of and participants in creating public policy, including the citizen's role in a democracy.
+
+*Description adapted from the institution's course catalog at the time of study.*

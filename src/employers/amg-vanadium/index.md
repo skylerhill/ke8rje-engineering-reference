@@ -8,7 +8,7 @@ entity: employer
 location: "Cambridge, Ohio"
 ---
 
-I worked at AMG Vanadium as a Drafting Technician Intern, supporting engineering documentation and CAD activities within an operating industrial manufacturing facility.
+I worked at AMG Vanadium as a [Drafting Technician Intern](/positions/amg-vanadium-drafting-technician-intern/), supporting engineering documentation and CAD activities within an operating industrial manufacturing facility.
 
 ## Industrial Engineering Environment
 
@@ -18,7 +18,7 @@ Unlike coursework centered on newly developed systems, this environment required
 
 ## Engineering Support
 
-My work included CAD drafting, drawing revision, field documentation, utility mapping, and organization of technical information associated with plant equipment and infrastructure.
+My work included CAD drafting, drawing revision, field documentation, [utility mapping](/projects/utility-mapping-inventory-system/), and organization of technical information associated with plant equipment and infrastructure.
 
 A significant part of the work involved translating information from existing records and physical plant conditions into engineering documentation that could be used by engineering, maintenance, and manufacturing personnel.
 

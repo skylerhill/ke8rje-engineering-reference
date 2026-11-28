@@ -12,6 +12,15 @@ competencies:
   - engineering-fabrication
 software:
   - fusion-360
+documentation: in-progress
+planned_topics:
+  - structural design
+  - CAD modeling
+  - plumbing
+  - water containment
+  - serviceability
+  - fabrication
+  - system integration
 ---
 
-Personal engineering and fabrication project for a furniture-style aquarium stand and integrated sump system. Placeholder for structural design, CAD modeling, plumbing, water containment, serviceability, fabrication, and system-integration documentation.
+Personal engineering and fabrication project for a furniture-style aquarium stand and integrated sump system.

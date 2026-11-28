@@ -1,0 +1,21 @@
+{#
+    Primary navigation. Sections whose collections are all empty are
+    omitted. The active section is marked with aria-current.
+
+    Expects: ref, activeSection, page
+#}
+<nav class="site-nav" aria-label="Primary">
+    <ul>
+        {% for section in ref.navSections() %}
+        <li>
+            <a href="{{ section.url }}"
+               {%- if section.key == activeSection %} aria-current="{{ 'page' if page.url == section.url else 'true' }}"{% endif %}>
+                {{- section.label -}}
+            </a>
+        </li>
+        {% endfor %}
+        <li class="site-nav__cv">
+            <a href="/cv/"{% if page.url == "/cv/" %} aria-current="page"{% endif %}>CV</a>
+        </li>
+    </ul>
+</nav>

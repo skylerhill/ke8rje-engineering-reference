@@ -16,6 +16,7 @@ software:
   - kicad
   - git
   - github
+documentation: in-progress
 ---
 
 Long-form engineering reference project developing a practical circuit atlas for engineers and technical practitioners, supported by a structured library of reusable circuit schematics and engineering explanations.

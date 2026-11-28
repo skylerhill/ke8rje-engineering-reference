@@ -13,3 +13,6 @@ credentials:
   - zane-state-college-ats-electro-mechanical-engineering-technology
 ---
 
+Directed study applying selected courses, seminars, individual study, and other educational experiences that contribute to an engineering technology program of study.
+
+*Description adapted from the institution's course catalog at the time of study.*

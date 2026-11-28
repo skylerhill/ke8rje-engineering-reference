@@ -13,3 +13,6 @@ credentials:
   - zane-state-college-ats-electro-mechanical-engineering-technology
 ---
 
+Observation and measurement of the physical world, covering the mechanics of solids and liquids.
+
+*Description adapted from the institution's course catalog at the time of study.*

@@ -1,0 +1,95 @@
+{#
+    Relationship rendering.
+
+    Every relationship section on every entity page is produced here from
+    the groups computed in lib/reference.js. Presentation depends only on
+    the collection being listed, so a new relationship declared in
+    config/entities.js renders without template changes.
+#}
+
+
+{# A table of courses: term, code, title, credit hours. #}
+
+{% macro courseTable(courses, ref) %}
+<div class="table-wrap">
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th scope="col">Term</th>
+                <th scope="col">Code</th>
+                <th scope="col">Course</th>
+                <th scope="col" class="num">Credits</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for course in courses %}
+            <tr>
+                <td class="nowrap">{{ course.data.term }}</td>
+                <td class="nowrap">{{ course.data.code }}</td>
+                <td><a href="{{ course.url }}">{{ course.data.title }}</a></td>
+                <td class="num">{{ course.data.credits }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endmacro %}
+
+
+{# One related entity, presented according to its collection. #}
+
+{% macro relatedItem(item, ref) %}
+{% if item.collection == "projects" %}
+<li class="rel rel--described">
+    <a href="{{ item.url }}">{{ item.data.title }}</a>
+    {% set context = ref.subtitle(item) %}
+    {% if context %}<span class="meta">{{ context }}</span>{% endif %}
+    {% set summary = ref.summary(item) %}
+    {% if summary %}<p>{{ summary }}</p>{% endif %}
+</li>
+{% elif item.collection == "positions" %}
+<li class="rel rel--dated">
+    <a href="{{ item.url }}">{{ item.data.title }}</a>
+    {% set employer = ref.one(item, "employer") %}
+    <span class="meta">{% if employer %}{{ employer.data.title }} · {% endif %}{{ ref.shortDates(item) }}</span>
+</li>
+{% elif item.collection == "credentials" or item.collection == "studies" %}
+<li class="rel rel--dated">
+    <a href="{{ item.url }}">{{ item.data.title }}</a>
+    <span class="meta">{{ ref.shortDates(item) }}</span>
+</li>
+{% elif item.collection == "publications" %}
+<li class="rel rel--described">
+    <a href="{{ item.url }}">{{ item.data.title }}</a>
+    <span class="meta">{{ item.data.venue }}{% if item.data.year %} · {{ item.data.year }}{% endif %}</span>
+</li>
+{% else %}
+<li class="rel"><a href="{{ item.url }}">{{ ref.displayTitle(item) }}</a></li>
+{% endif %}
+{% endmacro %}
+
+
+{# All relationship sections for one entity. #}
+
+{% macro relatedPages(groups, ref) %}
+{% if groups and groups.length %}
+<section class="relations" aria-labelledby="related-entries">
+    <h2 id="related-entries">Related entries</h2>
+    {% for group in groups %}
+    <section class="relations__group relations__group--{{ group.collection }}">
+        <h3>{{ group.label }} <span class="count">{{ group.items.length }}</span></h3>
+        {% if group.collection == "coursework" %}
+        {{ courseTable(group.items, ref) }}
+        {% else %}
+        {% set compact = group.collection in ["competencies", "software", "standards"] %}
+        <ul class="rel-list{% if compact %} rel-list--columns{% endif %}">
+            {% for item in group.items %}
+            {{ relatedItem(item, ref) }}
+            {% endfor %}
+        </ul>
+        {% endif %}
+    </section>
+    {% endfor %}
+</section>
+{% endif %}
+{% endmacro %}

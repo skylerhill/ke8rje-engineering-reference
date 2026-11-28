@@ -10,5 +10,10 @@ code: ENGR 1221
 credits: "2"
 term: Spring 2014
 study: ohio-state-university-non-degree-2013-2014
+software:
+  - matlab
 ---
 
+Introduction to computer programming and problem-solving techniques with MATLAB applications in engineering and the physical sciences, including algorithm development and programming laboratory experience.
+
+*Description adapted from the institution's course catalog at the time of study.*

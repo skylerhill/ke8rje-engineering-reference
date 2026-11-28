@@ -13,3 +13,6 @@ credentials:
   - zane-state-college-ats-electro-mechanical-engineering-technology
 ---
 
+Orientation to the role of the college student: campus resources and policies, time management, problem solving, academic planning, and career exploration.
+
+*Description adapted from the institution's course catalog at the time of study.*

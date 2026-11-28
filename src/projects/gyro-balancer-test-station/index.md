@@ -43,7 +43,7 @@ A major engineering constraint was maintaining compatibility with the equipment 
 
 ## Engineering Approach
 
-The modernization effort began with reverse engineering and analysis of the legacy test station. Existing schematics, wiring, interfaces, operating sequences, and test requirements were evaluated to establish the functional and electrical behavior that the replacement system needed to reproduce.
+The modernization effort began with [reverse engineering](/competencies/reverse-engineering/) and analysis of the legacy test station. Existing schematics, wiring, interfaces, operating sequences, and test requirements were evaluated to establish the functional and electrical behavior that the replacement system needed to reproduce.
 
 System and electrical requirements were developed from this analysis and used to guide component selection, interface design, signal generation, measurement, control, and system integration.
 
@@ -61,8 +61,12 @@ Verification activities were performed to demonstrate that the modernized statio
 
 Engineering documentation and verification evidence were maintained under configuration control to support design reviews, system qualification, and continued operation of the equipment.
 
+## Results
+
+The digital acquisition approach reduced the time required for a balancing measurement from approximately twenty minutes to approximately ten seconds, while preserving the station's 400 Hz power, speed feedback, and DC braking functions.
+
 ## Engineering Responsibilities
 
 My responsibilities included legacy-system reconstruction, requirements development, electrical design, component evaluation and selection, interface definition, system integration, troubleshooting, verification and validation, and preparation of engineering documentation.
 
-The project required systems-level consideration of how electrical hardware, instrumentation, automated test equipment, software-controlled interfaces, and the equipment under test interacted as a complete test system.
+The project required systems-level consideration of how electrical hardware, instrumentation, [automated test equipment](/competencies/automated-test-equipment/), software-controlled interfaces, and the equipment under test interacted as a complete test system.

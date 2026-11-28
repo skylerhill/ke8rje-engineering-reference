@@ -32,7 +32,7 @@ Students were guided through development of project objectives, requirements, co
 
 Early project activities emphasized understanding the problem before committing to a particular solution. Students were expected to evaluate alternatives, identify technical risks, plan their work, and justify significant design decisions.
 
-This provided experience with engineering project management alongside the technical design work.
+This provided experience with [engineering project management](/competencies/engineering-project-management/) alongside the technical design work.
 
 ## Technical Mentoring
 
@@ -76,7 +76,7 @@ Technical communication was incorporated into the capstone process so that stude
 
 Capstone activities provided an important opportunity to evaluate students' ability to integrate technical knowledge and apply engineering design skills developed throughout the curriculum.
 
-Project outcomes and student work also contributed evidence relevant to program assessment and continuous-improvement activities associated with ABET Engineering Technology Accreditation Commission criteria.
+Project outcomes and student work also contributed evidence relevant to program assessment and continuous-improvement activities associated with [ABET Engineering Technology Accreditation Commission criteria](/standards/abet-etac/).
 
 ## Engineering Responsibilities
 

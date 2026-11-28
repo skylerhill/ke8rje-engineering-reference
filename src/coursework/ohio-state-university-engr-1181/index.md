@@ -10,5 +10,10 @@ code: ENGR 1181
 credits: "2"
 term: Fall 2013
 study: ohio-state-university-non-degree-2013-2014
+software:
+  - matlab
 ---
 
+Engineering problem solving using computational tools such as Excel and MATLAB, hands-on experimentation, modeling, teamwork, and written, oral, and visual communication.
+
+*Description adapted from the institution's course catalog at the time of study.*

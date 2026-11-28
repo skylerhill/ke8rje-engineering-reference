@@ -11,5 +11,10 @@ credits: "3"
 term: Spring 2013
 credentials:
   - zane-state-college-ats-electro-mechanical-engineering-technology
+competencies:
+  - robotics
 ---
 
+Introduction to robotics, including coordinate systems, drives, programming, and applications, with laboratories programming electric servo robots and integrating them into work cells.
+
+*Description adapted from the institution's course catalog at the time of study.*

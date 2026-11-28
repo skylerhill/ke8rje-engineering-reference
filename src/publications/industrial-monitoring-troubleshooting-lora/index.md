@@ -26,4 +26,4 @@ Peer-reviewed conference publication describing the design and implementation of
 
 The work investigated wireless sensor motes for collecting operational information from industrial machinery and transmitting measurement data to a monitoring interface for diagnostics, troubleshooting, and preventative maintenance.
 
-The publication documents the research associated with the Industrial Internet of Things Monitoring System project developed at Miami University.
+The publication documents the research associated with the [Industrial Internet of Things Monitoring System](/projects/industrial-iot-monitoring-system/) project developed at [Miami University](/institutions/miami-university/).

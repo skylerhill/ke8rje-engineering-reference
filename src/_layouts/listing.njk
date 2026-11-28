@@ -1,5 +1,28 @@
 ---
 layout: base.njk
 ---
+{#
+    Collection index page.
 
-{{ content | safe }}
+    Front matter:
+      title:   page heading
+      lede:    one-sentence description shown beneath the heading
+      section: navigation section key from config/entities.js
+      crumbs:  ancestors as [{ label, url }]; defaults to Home
+#}
+{% from "components/breadcrumbs.njk" import breadcrumbs %}
+
+{{ breadcrumbs(crumbs or [{ label: "Home", url: "/" }], title) }}
+
+<article class="listing">
+
+    <header class="page-header">
+        <h1>{{ title }}</h1>
+        {% if lede %}
+        <p class="lede">{{ lede }}</p>
+        {% endif %}
+    </header>
+
+    {{ content | safe }}
+
+</article>

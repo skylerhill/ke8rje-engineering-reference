@@ -31,11 +31,11 @@ Laboratory and project-based coursework provided experience with measurement, sy
 
 ## Research Experience
 
-While completing the degree, I participated in applied engineering research involving Industrial Internet of Things technologies.
+While completing the degree, I participated in applied engineering research involving [Industrial Internet of Things technologies](/projects/industrial-iot-monitoring-system/).
 
 The research involved development and evaluation of wireless embedded sensor nodes for industrial equipment monitoring, incorporating custom electronics, environmental and vibration sensing, embedded systems, data acquisition, calibration, and LoRa wireless communication.
 
-The research resulted in a peer-reviewed publication at IEEE IECON 2018.
+The research resulted in a peer-reviewed publication at [IEEE IECON 2018](/publications/industrial-monitoring-troubleshooting-lora/).
 
 ## Engineering Development
 
