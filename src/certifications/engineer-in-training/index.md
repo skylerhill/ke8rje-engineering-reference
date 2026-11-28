@@ -5,7 +5,7 @@ permalink: /certifications/engineer-in-training/
 
 id: engineer-in-training
 entity: certification
-rank: 2
+rank: 3
 examination: NCEES FE Mechanical
 exam_passed: 2017-06
 verification: https://account.ncees.org/rn/1775530-1024225-c383ae2

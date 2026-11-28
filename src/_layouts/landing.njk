@@ -11,7 +11,7 @@ bodyClass: page-home
 <section class="hero">
     <div class="wrap hero__inner">
 
-        <div class="hero__intro">
+        <div class="hero__intro{% if site.portrait %} hero__intro--portrait{% endif %}">
             {% if site.portrait %}
             <img class="portrait" src="{{ site.portrait }}" alt="Portrait of {{ site.author }}" width="144" height="144">
             {% endif %}
@@ -45,8 +45,13 @@ bodyClass: page-home
                 {% endfor %}
                 {% if license %}
                 <div>
-                    <dt>License</dt>
-                    <dd><a href="{{ license.url }}">{{ license.data.title }}</a>{% if license.data.license_number %}<span class="meta">No. {{ license.data.license_number }}</span>{% endif %}</dd>
+                    <dt>Licensure</dt>
+                    <dd>
+                        Professional Engineer
+                        <span class="meta">
+                            {%- for item in ref.list("certifications") %}{% if item.data.title.startsWith("Professional Engineer") %}{% if not loop.first %} · {% endif %}<a href="{{ item.url }}">{{ item.data.title | replace("Professional Engineer (", "") | replace(")", "") }}</a>{% endif %}{% endfor -%}
+                        </span>
+                    </dd>
                 </div>
                 {% endif %}
                 {% if degree %}
