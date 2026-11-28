@@ -210,6 +210,7 @@ const COLLECTIONS = {
         metadata: [
             { field: "issuer", label: "Issued by" },
             { field: "examination", label: "Examination" },
+            { field: "discipline", label: "Discipline" },
             { field: "license_number", label: "License number" },
             { field: "call_sign", label: "Call sign" },
             { field: "exam_passed", label: "Exam passed", format: "month" },
