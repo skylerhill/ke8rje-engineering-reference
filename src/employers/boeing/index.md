@@ -8,7 +8,7 @@ id: boeing
 industry: Aerospace & Defense
 location: "Heath, Ohio"
 start: 2023-06
-end: Present
+end: 2026-11
 ---
 
 I joined Boeing in June 2023 as a [Systems Engineer](/positions/boeing-systems-engineer/) supporting the modernization of legacy [automated test equipment](/competencies/automated-test-equipment/) used to verify guidance and control systems.

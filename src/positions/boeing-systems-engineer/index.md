@@ -7,6 +7,7 @@ id: boeing-systems-engineer
 entity: position
 location: "Heath, Ohio"
 start: 2023-06
+end: 2026-11
 employer: boeing
 standards:
   - mil-std-882e
