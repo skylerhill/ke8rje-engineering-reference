@@ -30,6 +30,15 @@
 
 {% include "components/footer.njk" %}
 
+<script>
+    /* Assemble email links in the browser; see components/email.njk. */
+    document.querySelectorAll("[data-email-user]").forEach(function (link) {
+        var address = link.dataset.emailUser + "@" + link.dataset.emailDomain;
+        link.href = "mailto:" + address;
+        link.textContent = address;
+    });
+</script>
+
 </body>
 
 </html>

@@ -12,6 +12,7 @@ eleventyExcludeFromCollections: true
     next build. Each entry links to its full documentation.
 #}
 {% from "components/breadcrumbs.njk" import breadcrumbs %}
+{% from "components/email.njk" import email %}
 {% set ref = collections.all | reference %}
 
 {{ breadcrumbs([{ label: "Home", url: "/" }], title) }}
@@ -22,8 +23,7 @@ eleventyExcludeFromCollections: true
         <h1>{{ site.author }}{% if site.postNominal %}, {{ site.postNominal }}{% endif %}</h1>
         <p class="cv__roles">{{ site.roles }}</p>
         <ul class="cv__contact inline-list">
-            <li><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
-            <li><a href="{{ site.contact.phoneLink }}">{{ site.contact.phone }}</a></li>
+            <li>{{ email(site) }}</li>
             <li><a href="{{ site.contact.linkedin }}" rel="external">{{ site.contact.linkedinLabel }}</a></li>
         </ul>
         <p class="cv__note">

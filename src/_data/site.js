@@ -7,10 +7,15 @@ module.exports = {
     shortTitle: "KE8RJE",
     author: "Skyler Hill",
     postNominal: "P.E.",
+    /*
+     * The email address is stored in two parts and assembled in the
+     * browser (see components/email.njk), so it never appears whole in the
+     * generated HTML where address-harvesting bots look for it. No phone
+     * number is published.
+     */
     contact: {
-        email: "hskylerw@gmail.com",
-        phone: "740-319-1707",
-        phoneLink: "tel:+17403191707",
+        emailUser: "contact",
+        emailDomain: "ke8rje.com",
         linkedin: "https://www.linkedin.com/in/skylerhill/",
         linkedinLabel: "linkedin.com/in/skylerhill"
     },

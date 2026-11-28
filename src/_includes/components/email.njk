@@ -1,0 +1,12 @@
+{#
+    Email link assembled in the browser.
+
+    The generated HTML contains only the two halves of the address in data
+    attributes, never "user@domain" or a mailto: link, which keeps it out
+    of reach of most address-harvesting bots. A short script in base.njk
+    turns every [data-email-user] element into a working mailto link.
+    Without JavaScript, readers see the label and can use LinkedIn instead.
+
+    label: text shown before the script runs; replaced by the address
+#}
+{% macro email(site, label = "Email") %}<a class="js-email" data-email-user="{{ site.contact.emailUser }}" data-email-domain="{{ site.contact.emailDomain }}">{{ label }}</a>{% endmacro %}
