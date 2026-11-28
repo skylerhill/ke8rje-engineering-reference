@@ -13,3 +13,6 @@ credentials:
   - miami-university-bs-engineering-technology-electro-mechanical
 ---
 
+Second semester of the senior design sequence, covering implementation, testing, and production of the design. Student teams conduct major open-ended research and design projects under real-world constraints such as economic and societal factors, marketability, ergonomics, safety, aesthetics, and ethics, with continuous interaction with faculty and outside professionals.
+
+*Description adapted from the institution's course catalog at the time of study.*

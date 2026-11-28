@@ -1,23 +1,51 @@
 ---
-title: Employment
+title: Professional Experience
+lede: Employment history in reverse chronological order, with the positions held at each organization and the engineering work associated with them.
 layout: listing.njk
+section: experience
 permalink: /employers/
 eleventyExcludeFromCollections: true
 ---
+{% set ref = collections.all | reference %}
 
-<h1>Employment</h1>
+<p class="listing__aside">
+    See also: <a href="/positions/">all positions as a timeline</a> ·
+    <a href="/projects/">projects by context</a>
+</p>
 
-<p>Professional engineering experience and employment history.</p>
+{% for employer in ref.list("employers") %}
+<section class="entry" aria-labelledby="employer-{{ employer.id }}">
+    <header class="entry__header">
+        <h2 id="employer-{{ employer.id }}"><a href="{{ employer.url }}">{{ employer.data.title }}</a></h2>
+        <p class="meta">{{ ref.subtitle(employer) }}</p>
+    </header>
 
-{% if collections.employers %}
-<ul>
-{% for employer in collections.employers %}
-    <li>
-        <a href="{{ employer.url }}">{{ employer.data.title }}</a>
-        {% if employer.data.location %}
-            — {{ employer.data.location }}
-        {% endif %}
-    </li>
+    {% set summary = ref.summary(employer) %}
+    {% if summary %}
+    <p>{{ summary }}</p>
+    {% endif %}
+
+    {% set positions = ref.positionsAt(employer) %}
+    {% if positions.length %}
+    <h3 class="minor">Positions</h3>
+    <ul class="rel-list">
+        {% for position in positions %}
+        <li class="rel rel--dated">
+            <a href="{{ position.url }}">{{ position.data.title }}</a>
+            <span class="meta">{{ ref.shortDates(position) }}</span>
+        </li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+
+    {% set projects = ref.group(employer, "projects") %}
+    {% if projects %}
+    <h3 class="minor">Projects</h3>
+    <ul class="inline-list">
+        {% for project in projects.items %}
+        <li><a href="{{ project.url }}">{{ project.data.title }}</a></li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+</section>
 {% endfor %}
-</ul>
-{% endif %}

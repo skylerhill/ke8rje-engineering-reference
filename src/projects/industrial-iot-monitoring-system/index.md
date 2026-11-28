@@ -16,11 +16,18 @@ competencies:
   - data-acquisition
   - industrial-internet-of-things
   - wireless-communications
+start: 2017-08
+end: 2018-05
+software:
+  - c
+  - cpp
+  - platformio
+  - github
 ---
 
-Development and evaluation of wireless embedded sensor nodes for Industrial Internet of Things applications, with an emphasis on monitoring industrial equipment and providing engineers and technicians with remotely accessible information for equipment troubleshooting and condition assessment.
+Development and evaluation of wireless embedded sensor nodes for [Industrial Internet of Things](/competencies/industrial-internet-of-things/) applications, with an emphasis on monitoring industrial equipment and providing engineers and technicians with remotely accessible information for equipment troubleshooting and condition assessment.
 
-The research combined custom electronics, embedded systems, environmental and vibration sensing, wireless communication, calibration, experimental testing, and engineering analysis. The work contributed to a peer-reviewed paper presented at IEEE IECON 2018.
+The research combined custom electronics, embedded systems, environmental and vibration sensing, wireless communication, calibration, experimental testing, and engineering analysis. The work contributed to a peer-reviewed paper presented at [IEEE IECON 2018](/publications/industrial-monitoring-troubleshooting-lora/).
 
 ## Engineering Research Objective
 
@@ -34,7 +41,7 @@ The objective was not simply to demonstrate wireless communication, but to inves
 
 Wireless sensor nodes were developed to acquire physical measurements from the surrounding equipment and environment.
 
-The nodes incorporated sensing for temperature, humidity, and vibration along with the electronics required for sensor interfacing, data acquisition, embedded processing, and wireless communication.
+The nodes incorporated sensing for temperature, humidity, and vibration along with the electronics required for sensor interfacing, [data acquisition](/competencies/data-acquisition/), embedded processing, and wireless communication.
 
 Development required integration of multiple engineering functions into a compact embedded platform rather than treating the sensors, electronics, and communications system as independent experiments.
 
@@ -44,7 +51,7 @@ Custom electronics were developed to support the sensing and communication requi
 
 Electrical design activities included sensor interfacing, signal acquisition, embedded hardware integration, power considerations, and integration of the wireless communication hardware.
 
-Embedded software coordinated sensor acquisition, processing, and communication so that measurements collected by the node could be transmitted through the larger monitoring system.
+Embedded software, written in C and C++ for Feather M0 microcontroller boards and built with PlatformIO, coordinated sensor acquisition, processing, packetization with checksums, and communication so that measurements collected by the node could be transmitted through the larger monitoring system.
 
 ## Vibration Monitoring
 
@@ -72,7 +79,7 @@ This reinforced the distinction between successfully reading a digital sensor va
 
 ## LoRa Wireless Communication
 
-LoRa wireless communication was used to transmit sensor information over distances appropriate to distributed industrial monitoring.
+[LoRa wireless communication](/competencies/wireless-communications/) was used to transmit sensor information over distances appropriate to distributed industrial monitoring.
 
 The communication system was evaluated experimentally rather than assuming successful packet transmission under ideal conditions represented adequate performance.
 

@@ -11,6 +11,13 @@
       "term": "Fall 2011",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
+      ],
+      "description": "An introduction to computer-aided drafting and design using AutoCAD for two-dimensional drawing: display control, entity construction and editing, layers, text, basic dimensioning, plotting, orthographic projection, and drawing set-up and layout.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "cad-engineering-drafting"
+      ],
+      "software": [
+        "autocad"
       ]
     },
     {
@@ -22,7 +29,8 @@
       "term": "Fall 2011",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Basic concepts of chemistry: the metric system, atoms, elements, molecules, compounds, moles, chemical equations and reactions, stoichiometry, gas laws, liquids, solids, chemical bonds, solutions, acids, and bases.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-cmt-103",
@@ -33,6 +41,10 @@
       "term": "Fall 2011",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
+      ],
+      "description": "Print care and development, orthographic drawing interpretation, sectional and assembly drawings, pneumatic and hydraulic schematics, and an introduction to geometric dimensioning and tolerancing symbols.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "cad-engineering-drafting"
       ]
     },
     {
@@ -44,7 +56,8 @@
       "term": "Fall 2011",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Use of computer hardware and software as tools for solving engineering and scientific problems, including word processing, spreadsheets, and databases.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-egt-295",
@@ -55,7 +68,8 @@
       "term": "Fall 2011",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Directed study applying selected courses, seminars, individual study, and other educational experiences that contribute to an engineering technology program of study.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-eng-150",
@@ -66,7 +80,8 @@
       "term": "Fall 2011",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "The writing and revising process with essay mastery as the goal, using literary examples as models for descriptive, narrative, expository, and persuasive writing, and including a research essay in APA style.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-ids-101",
@@ -77,7 +92,8 @@
       "term": "Fall 2011",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Orientation to the role of the college student: campus resources and policies, time management, problem solving, academic planning, and career exploration.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-mth-113",
@@ -88,9 +104,9 @@
       "term": "Fall 2011",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "College algebra: factoring, algebraic fractions, exponents, roots and radicals, quadratic equations, functions and graphs, and simultaneous linear equations.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
-
     {
       "id": "zane-state-college-cad-141",
       "title": "Introduction to Mechanical Modeling",
@@ -100,6 +116,11 @@
       "term": "Winter 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
+      ],
+      "description": "Solid and wireframe/surface modeling applied to mechanical design and computer-aided machining: 3D construction fundamentals, Boolean operations, parametric part modeling, NURBS surfaces, assembly modeling, and drawing extraction.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "cad-engineering-drafting",
+        "mechanical-design"
       ]
     },
     {
@@ -111,7 +132,8 @@
       "term": "Winter 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Workplace writing: technical description, layout and design, reports, summaries, graphics, memos, and letters, along with data analysis and synthesis, oral and small-group communication, and a professional writing portfolio.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-mth-124",
@@ -122,7 +144,8 @@
       "term": "Winter 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Algebra and an introduction to trigonometry: equations and formulas, functions and graphs, right-triangle trigonometry, systems of linear equations, fractional and quadratic equations, radians, and vectors.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-phy-201",
@@ -133,7 +156,8 @@
       "term": "Winter 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Observation and measurement of the physical world, covering the mechanics of solids and liquids.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-pol-101",
@@ -144,9 +168,9 @@
       "term": "Winter 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Introduction to the nature, purpose, and structure of the United States national government, emphasizing the process of and participants in creating public policy, including the citizen's role in a democracy.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
-
     {
       "id": "zane-state-college-bus-151",
       "title": "Microeconomics",
@@ -156,7 +180,8 @@
       "term": "Spring 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Fundamentals of microeconomics: how the individual firm allocates resources, prices goods and services, and organizes itself to meet competition, including demand and supply, elasticity, costs, revenue, and profit maximization.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-com-261",
@@ -167,7 +192,8 @@
       "term": "Spring 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Public speaking processes for communicating effectively in a variety of situations, focusing on developing, organizing, preparing, delivering, and analyzing public presentations.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-met-210",
@@ -178,6 +204,10 @@
       "term": "Spring 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
+      ],
+      "description": "Design application and drafting for complete working drawings, including geometric tolerancing, descriptive geometry, and extensive detail and assembly drawings, with a team project.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "cad-engineering-drafting"
       ]
     },
     {
@@ -189,7 +219,8 @@
       "term": "Spring 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Trigonometry and advanced algebra: oblique triangles, graphs of trigonometric functions, complex numbers, logarithms, determinants, higher-degree equations and systems, and the analytic geometry of the line, circle, and parabola.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-phy-202",
@@ -200,9 +231,9 @@
       "term": "Spring 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Continuation of Physics I covering temperature, heat, thermodynamics, wave motion, sound, electricity, and magnetism.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
-
     {
       "id": "zane-state-college-eeet-1110",
       "title": "D.C. Circuit Analysis",
@@ -212,6 +243,10 @@
       "term": "Fall 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
+      ],
+      "description": "Resistance, current, voltage, Kirchhoff's current and voltage laws, Ohm's and Watt's laws, and analysis of D.C. circuits using branch current analysis, Thevenin's and Norton's theorems, and superposition, with Multisim. Devices include voltage regulators, transformers, capacitors, inductors, bridge rectifiers, and control relays, together with D.C. power supply construction, R-C and R-L transient response, magnetic circuits, and laboratory use of power supplies, multimeters, function generators, and digital oscilloscopes.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "circuit-analysis"
       ]
     },
     {
@@ -223,7 +258,8 @@
       "term": "Fall 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "First course in single-variable calculus: functions and graphing, limits and continuity, derivatives and their applications, integrals and their applications, and integration by substitution, including trigonometric, inverse trigonometric, and transcendental functions.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-mech-2100",
@@ -234,7 +270,8 @@
       "term": "Fall 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Economic analysis of engineering projects and decisions: time value of money, cost estimation, equipment comparison, break-even analysis, replacement, and risk analysis.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-mech-2200",
@@ -245,7 +282,8 @@
       "term": "Fall 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Analysis of forces acting on rigid bodies at rest, focusing on determining the internal forces produced in members of structures in equilibrium by externally applied loads.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-mech-2500",
@@ -256,9 +294,9 @@
       "term": "Fall 2012",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Principles of fluid and air power in manufacturing and mobile equipment: using cylinders and motors to perform work, and sizing, connecting, and controlling fluid power components to form functional systems.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
-
     {
       "id": "zane-state-college-eeet-1130",
       "title": "Electronic Devices",
@@ -268,6 +306,10 @@
       "term": "Spring 2013",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
+      ],
+      "description": "Theory and operation of common semiconductor devices, including rectifier and zener diodes, SCRs, UJTs, triacs, diacs, bipolar transistors, JFETs, MOSFETs, op-amps, optoelectronic devices and optoisolators, single-phase, three-phase, and pulse-width-modulated power supplies, integrated circuit amplifiers, and solid-state relays.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "analog-electronics"
       ]
     },
     {
@@ -279,7 +321,8 @@
       "term": "Spring 2013",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Survey of current and past literature on environmentalism and sustainability across fiction, non-fiction, poetry, and journalism, with discussion and written response from a variety of eras, genres, and points of view.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-mech-1200",
@@ -290,7 +333,8 @@
       "term": "Spring 2013",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Industrial manufacturing processes for metals and plastics and the relationships among materials, processes, and design, with hands-on manufacturing projects and visits to local manufacturing facilities.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-mech-2300",
@@ -301,7 +345,8 @@
       "term": "Spring 2013",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Internal stresses and deformation in members due to externally applied loads, and use of the results to design members that safely support the imposed loads.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-mech-2400",
@@ -312,7 +357,8 @@
       "term": "Spring 2013",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
-      ]
+      ],
+      "description": "Motion of bodies with and without consideration of the forces that produce it: fundamentals of motion, analysis of machine members, mechanism design, and the effect of unbalanced forces on moving rigid bodies.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-mech-2800",
@@ -323,9 +369,12 @@
       "term": "Spring 2013",
       "credentials": [
         "zane-state-college-ats-electro-mechanical-engineering-technology"
+      ],
+      "description": "Introduction to robotics, including coordinate systems, drives, programming, and applications, with laboratories programming electric servo robots and integrating them into work cells.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "robotics"
       ]
     },
-
     {
       "id": "ohio-state-university-engr-1110",
       "title": "Introduction to Ohio State and Aeronautical and Astronautical Engineering I",
@@ -333,7 +382,8 @@
       "code": "ENGR 1110",
       "credits": 0.5,
       "term": "Fall 2013",
-      "study": "ohio-state-university-non-degree-2013-2014"
+      "study": "ohio-state-university-non-degree-2013-2014",
+      "description": "Introduction to the university community and the College of Engineering: strategies for a successful transition, academic requirements, university procedures, resources, and an overview of engineering areas of study.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-state-university-math-1151",
@@ -342,7 +392,8 @@
       "code": "MATH 1151",
       "credits": 5,
       "term": "Fall 2013",
-      "study": "ohio-state-university-non-degree-2013-2014"
+      "study": "ohio-state-university-non-degree-2013-2014",
+      "description": "Differential and integral calculus of one real variable.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-state-university-phys-1250",
@@ -351,7 +402,8 @@
       "code": "PHYS 1250",
       "credits": 5,
       "term": "Fall 2013",
-      "study": "ohio-state-university-non-degree-2013-2014"
+      "study": "ohio-state-university-non-degree-2013-2014",
+      "description": "Calculus-based introduction to classical physics: Newton's laws, work and energy, fluids, and thermodynamics, for students in the physical sciences, mathematics, and engineering.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-state-university-engr-1181",
@@ -360,7 +412,11 @@
       "code": "ENGR 1181",
       "credits": 2,
       "term": "Fall 2013",
-      "study": "ohio-state-university-non-degree-2013-2014"
+      "study": "ohio-state-university-non-degree-2013-2014",
+      "description": "Engineering problem solving using computational tools such as Excel and MATLAB, hands-on experimentation, modeling, teamwork, and written, oral, and visual communication.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "software": [
+        "matlab"
+      ]
     },
     {
       "id": "ohio-state-university-engr-1120",
@@ -369,7 +425,8 @@
       "code": "ENGR 1120",
       "credits": 0.5,
       "term": "Spring 2014",
-      "study": "ohio-state-university-non-degree-2013-2014"
+      "study": "ohio-state-university-non-degree-2013-2014",
+      "description": "Assessment of major and academic interests, advanced study skills, program enrichment opportunities, engineering services, internships, and development of a personalized four-year curricular plan in an engineering major.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-state-university-chem-1250",
@@ -378,7 +435,8 @@
       "code": "CHEM 1250",
       "credits": 4,
       "term": "Spring 2014",
-      "study": "ohio-state-university-non-degree-2013-2014"
+      "study": "ohio-state-university-non-degree-2013-2014",
+      "description": "First chemistry course for engineering majors, covering dimensional analysis, atomic and molecular structure, the mole, stoichiometry, chemical reactions, states of matter, solutions, kinetics, equilibrium, acids and bases, thermodynamics, and electrochemistry.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-state-university-engr-1182",
@@ -387,7 +445,14 @@
       "code": "ENGR 1182",
       "credits": 2,
       "term": "Spring 2014",
-      "study": "ohio-state-university-non-degree-2013-2014"
+      "study": "ohio-state-university-non-degree-2013-2014",
+      "description": "Introduction to 3D visualization and CAD, the engineering design-build process, teamwork, project management, and written, oral, and visual communication.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "cad-engineering-drafting"
+      ],
+      "projects": [
+        "advanced-energy-vehicle"
+      ]
     },
     {
       "id": "ohio-state-university-engr-1221",
@@ -396,9 +461,12 @@
       "code": "ENGR 1221",
       "credits": 2,
       "term": "Spring 2014",
-      "study": "ohio-state-university-non-degree-2013-2014"
+      "study": "ohio-state-university-non-degree-2013-2014",
+      "description": "Introduction to computer programming and problem-solving techniques with MATLAB applications in engineering and the physical sciences, including algorithm development and programming laboratory experience.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "software": [
+        "matlab"
+      ]
     },
-
     {
       "id": "ohio-university-film-2010",
       "title": "History of World Cinema",
@@ -406,7 +474,8 @@
       "code": "FILM 2010",
       "credits": 3,
       "term": "Fall 2014",
-      "study": "ohio-university-non-degree-2014"
+      "study": "ohio-university-non-degree-2014",
+      "description": "Studies in the history of world cinema from 1895 to the present, with weekly screenings of silent and sound, American and international films.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-university-hist-1210",
@@ -415,7 +484,8 @@
       "code": "HIST 1210",
       "credits": 3,
       "term": "Fall 2014",
-      "study": "ohio-university-non-degree-2014"
+      "study": "ohio-university-non-degree-2014",
+      "description": "Origins of Western heritage from antiquity to 1500, including religion, philosophy, literature, the visual arts, and major political events and developments.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-university-hist-1330",
@@ -424,7 +494,8 @@
       "code": "HIST 1330",
       "credits": 3,
       "term": "Fall 2014",
-      "study": "ohio-university-non-degree-2014"
+      "study": "ohio-university-non-degree-2014",
+      "description": "Cross-cultural perspectives in world history since 1750, focusing on themes such as nationalism, modernization, and westernization in order to understand global and cultural interaction in the modern era.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-university-phil-1300",
@@ -433,9 +504,9 @@
       "code": "PHIL 1300",
       "credits": 3,
       "term": "Fall 2014",
-      "study": "ohio-university-non-degree-2014"
+      "study": "ohio-university-non-degree-2014",
+      "description": "Classic and modern philosophical views of human values, ideals, and morality, with an introductory survey of the main problems, concepts, and results of ethics.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
-
     {
       "id": "zane-state-college-bmca-1070",
       "title": "Introduction to Publisher",
@@ -445,7 +516,8 @@
       "term": "Fall 2014",
       "credentials": [
         "zane-state-college-aas-electrical-electronic-engineering-technology"
-      ]
+      ],
+      "description": "Desktop publishing with Microsoft Publisher, creating documents in a variety of formats following principles of good design.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-eeet-1230",
@@ -456,6 +528,10 @@
       "term": "Spring 2015",
       "credentials": [
         "zane-state-college-aas-electrical-electronic-engineering-technology"
+      ],
+      "description": "Voltage and current phase relationships in single-phase and three-phase R-L-C circuits; apparent, real, and reactive power and power factor; delta and wye connections; single- and three-phase transformers; generation, transmission, and distribution of three-phase power, reinforced by a tour of a generating station and substation; and oscillators, filters, resonance, frequency response, Bode plots, and AM/FM modulation.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "circuit-analysis"
       ]
     },
     {
@@ -467,7 +543,8 @@
       "term": "Spring 2015",
       "credentials": [
         "zane-state-college-aas-electrical-electronic-engineering-technology"
-      ]
+      ],
+      "description": "Continuation of the writing process from Composition I, emphasizing rhetorical skills for literary analysis, critical appraisal, and academic research through expository and persuasive essays.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-math-2520",
@@ -478,7 +555,8 @@
       "term": "Spring 2015",
       "credentials": [
         "zane-state-college-aas-electrical-electronic-engineering-technology"
-      ]
+      ],
+      "description": "Second course in single-variable calculus: indeterminate forms and L'Hôpital's rule, integration by parts, trigonometric substitution, partial fractions, numerical integration, improper integrals, sequences and series, parametric equations, polar coordinates, conic sections, and differential equations.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-eeet-2150",
@@ -489,6 +567,10 @@
       "term": "Fall 2015",
       "credentials": [
         "zane-state-college-aas-electrical-electronic-engineering-technology"
+      ],
+      "description": "Digital electronics: number systems, TTL and CMOS logic families and their electrical characteristics, Boolean algebra, DeMorgan's theorem, and Karnaugh mapping; flip-flops, counters, encoders and decoders, multiplexers, arithmetic circuits, shift registers, memory devices and decoding, D/A and A/D converters, and the basics of microprocessor and microcomputer architecture.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "digital-electronics"
       ]
     },
     {
@@ -500,6 +582,13 @@
       "term": "Fall 2015",
       "credentials": [
         "zane-state-college-aas-electrical-electronic-engineering-technology"
+      ],
+      "description": "Introductory automated process control: signal conditioning, instrumentation amplifiers, strain gages, and sensors for motion, force, pressure, level, flow, temperature, light, thickness, and humidity; measurement theory and hardware; transmitters, process controllers, PID control, actuators, and an introduction to PLCs and process automation controllers.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "instrumentation-measurement",
+        "signal-conditioning",
+        "controls-engineering",
+        "sensor-systems"
       ]
     },
     {
@@ -511,6 +600,10 @@
       "term": "Fall 2015",
       "credentials": [
         "zane-state-college-aas-electrical-electronic-engineering-technology"
+      ],
+      "description": "Construction and operation of D.C. generators and motors, three-phase alternators, and three-phase motors; high- and low-voltage wye and delta motor wiring; variable-frequency drives; autotransformers, PTs, and CTs in power measurement; motor control including overload relays, contactors, reversing, speed control, and braking; application of the NEC to conductor, overcurrent, and motor starter sizing; and servomotors.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "electric-machines"
       ]
     },
     {
@@ -522,6 +615,11 @@
       "term": "Spring 2016",
       "credentials": [
         "zane-state-college-aas-electrical-electronic-engineering-technology"
+      ],
+      "description": "Programming Allen-Bradley PLCs and PACs using RSLinx, RSLogix 500 (SLC 5/04 and MicroLogix 1000), and RSLogix 5000 (CompactLogix): timers, counters, sequencing, arithmetic, move, conversion, and comparison instructions with direct, indirect, and indexed addressing; human-machine interfaces; and configuration and wiring of discrete, analog, thermocouple, and RTD I/O modules.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "programmable-logic-controllers",
+        "industrial-automation"
       ]
     },
     {
@@ -533,9 +631,9 @@
       "term": "Spring 2016",
       "credentials": [
         "zane-state-college-aas-electrical-electronic-engineering-technology"
-      ]
+      ],
+      "description": "Second half of a full-year introductory physics sequence covering electricity, circuits, magnetism, optics, quantum physics, special relativity, modern physics, and astronomy.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
-
     {
       "id": "miami-university-ent-316",
       "title": "Project Management",
@@ -545,6 +643,10 @@
       "term": "Summer 2016",
       "credentials": [
         "miami-university-bs-engineering-technology-electro-mechanical"
+      ],
+      "description": "Background, techniques, and case studies in project management for both small and large projects. Topics include Gantt charts, PERT charts, the project life cycle, budgeting, cost analysis, breakeven analysis, conflict resolution, organization tools, project planning, statistical process control, and other quality improvement tools, using Microsoft Project and Microsoft Excel.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "engineering-project-management"
       ]
     },
     {
@@ -556,6 +658,11 @@
       "term": "Summer 2016",
       "credentials": [
         "miami-university-bs-engineering-technology-electro-mechanical"
+      ],
+      "description": "Topics related to the manufacturing environment, including metal deflection and tolerance, robotics, programmable controller applications, and manufacturing cells.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "industrial-automation",
+        "robotics"
       ]
     },
     {
@@ -567,9 +674,9 @@
       "term": "Summer 2016",
       "credentials": [
         "miami-university-bs-engineering-technology-electro-mechanical"
-      ]
+      ],
+      "description": "A first course in applied statistics: probability of events, random variables, binomial and normal distributions, mathematical expectation, sampling distributions, estimation, and hypothesis testing. Statistical methods include one- and two-sample procedures for means and proportions, chi-square tests, analysis of variance, and linear regression.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
-
     {
       "id": "zane-state-college-mech-1300",
       "title": "Industrial Materials",
@@ -577,7 +684,8 @@
       "code": "MECH 1300",
       "credits": 3,
       "term": "Spring 2017",
-      "study": "zane-state-college-non-degree-2017"
+      "study": "zane-state-college-non-degree-2017",
+      "description": "Introductory materials science covering metals, polymers, and ceramics, with laboratory projects on material properties.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "miami-university-mth-231",
@@ -588,7 +696,8 @@
       "term": "Spring 2017",
       "credentials": [
         "miami-university-bs-engineering-technology-electro-mechanical"
-      ]
+      ],
+      "description": "Topics, techniques, and terminology in discrete mathematics: logic, sets, proof by mathematical induction, relations, and counting.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "miami-university-phy-111",
@@ -599,9 +708,9 @@
       "term": "Spring 2017",
       "credentials": [
         "miami-university-bs-engineering-technology-electro-mechanical"
-      ]
+      ],
+      "description": "An introduction to the modern science of astronomy. Topics include history, basic astrophysical science, planetary science, stellar astrophysics, galactic astronomy, cosmology, and the question of extraterrestrial life.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
-
     {
       "id": "zane-state-college-chem-1010",
       "title": "Introduction to Chemistry",
@@ -609,7 +718,8 @@
       "code": "CHEM 1010",
       "credits": 3,
       "term": "Summer 2017",
-      "study": "zane-state-college-non-degree-2017"
+      "study": "zane-state-college-non-degree-2017",
+      "description": "Basic concepts of chemistry: the metric system, atoms, elements, molecules, compounds, moles, chemical equations and reactions, stoichiometry, gas laws, states of matter, chemical bonds, solutions, acids, and bases.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "miami-university-ath-390z",
@@ -620,7 +730,8 @@
       "term": "Summer 2017",
       "credentials": [
         "miami-university-bs-engineering-technology-electro-mechanical"
-      ]
+      ],
+      "description": "A course about global cultural flows. Using the movement of Japanese cultural materials, from Godzilla to Pokémon to Hello Kitty, across cultural borders as its chief case study, the course examines how cultural forms move through global contexts shaped by transportation systems, new information technologies, and the global capitalist economy, drawing on concepts and methods from ethnography, practice theory, and semiotics.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "miami-university-ent-311",
@@ -631,9 +742,12 @@
       "term": "Summer 2017",
       "credentials": [
         "miami-university-bs-engineering-technology-electro-mechanical"
+      ],
+      "description": "Introduction to data acquisition and control with a graphical user interface (GUI). Topics include parallel, serial, and network access. Data transfer technology such as Object Linking and Embedding and Dynamic Data Exchange is also covered.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "data-acquisition"
       ]
     },
-
     {
       "id": "miami-university-ent-401",
       "title": "Computerized Instrumentation & Feedback Control",
@@ -643,6 +757,12 @@
       "term": "Fall 2017",
       "credentials": [
         "miami-university-bs-engineering-technology-electro-mechanical"
+      ],
+      "description": "Overview of the requirements for the design of servomechanisms, including stability, transfer functions, loop dynamics, and digital signal processing. Covers digital and analog signal conditioning, transducers, and controllers.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "controls-engineering",
+        "instrumentation-measurement",
+        "signal-conditioning"
       ]
     },
     {
@@ -654,6 +774,10 @@
       "term": "Fall 2017",
       "credentials": [
         "miami-university-bs-engineering-technology-electro-mechanical"
+      ],
+      "description": "Advanced control topics including state variable models, higher-order system response, transient response, and stability analysis.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "controls-engineering"
       ]
     },
     {
@@ -665,7 +789,8 @@
       "term": "Fall 2017",
       "credentials": [
         "miami-university-bs-engineering-technology-electro-mechanical"
-      ]
+      ],
+      "description": "First semester of the senior design sequence. Student teams conduct major open-ended research and design projects, with establishment of objectives, synthesis, analysis, and evaluation as integral parts of the design process, along with real-world constraints such as economic and societal factors, marketability, ergonomics, safety, aesthetics, and ethics. Includes feasibility studies and continuous interaction with faculty and outside professionals.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "miami-university-ent-402",
@@ -676,6 +801,11 @@
       "term": "Spring 2018",
       "credentials": [
         "miami-university-bs-engineering-technology-electro-mechanical"
+      ],
+      "description": "Laboratory-based investigation of common electrical and mechanical instrumentation, including hydraulic and pneumatic equipment, programmable logic controllers (PLCs), microcontrollers, and industrial SQL databases.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "industrial-automation",
+        "programmable-logic-controllers"
       ]
     },
     {
@@ -687,9 +817,9 @@
       "term": "Spring 2018",
       "credentials": [
         "miami-university-bs-engineering-technology-electro-mechanical"
-      ]
+      ],
+      "description": "Second semester of the senior design sequence, covering implementation, testing, and production of the design. Student teams conduct major open-ended research and design projects under real-world constraints such as economic and societal factors, marketability, ergonomics, safety, aesthetics, and ethics, with continuous interaction with faculty and outside professionals.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
-
     {
       "id": "university-of-cincinnati-math-2073",
       "title": "Ordinary Differential Equations",
@@ -697,7 +827,8 @@
       "code": "MATH 2073",
       "credits": 3,
       "term": "Fall 2018",
-      "study": "university-of-cincinnati-non-degree-2018"
+      "study": "university-of-cincinnati-non-degree-2018",
+      "description": "First-order differential equations (linear, separable, exact, homogeneous); second-order and higher-order linear differential equations; linear dependence and Wronskians; the methods of undetermined coefficients and variation of parameters; series solutions and regular singular points; and the Laplace transform.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "central-ohio-technical-college-mech-202",
@@ -706,9 +837,9 @@
       "code": "MECH 202",
       "credits": 2,
       "term": "Autumn 2018",
-      "study": "central-ohio-technical-college-non-degree-2018"
+      "study": "central-ohio-technical-college-non-degree-2018",
+      "description": "An introduction to thermodynamics: the study of heat and energy transfer as it relates to practical engineering situations. Topics include state equations of a gas and the first and second laws of thermodynamics as they relate to gas compressors, industrial furnaces and other manufacturing processes, as well as automobile and aircraft engines, power generating and refrigeration equipment.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
-
     {
       "id": "ohio-university-ee-5003",
       "title": "Computation Tools for Engineers",
@@ -718,7 +849,8 @@
       "term": "Summer 2020",
       "credentials": [
         "ohio-university-ms-electrical-engineering"
-      ]
+      ],
+      "description": "Introduction to the computational tools used throughout graduate engineering study: array manipulation, matrix computations, computer graphics, symbolic manipulation, programming language constructs, and advanced data types, together with computer-based modeling, simulation, and analysis of dynamic systems.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-university-ee-6283",
@@ -729,9 +861,12 @@
       "term": "Summer 2020",
       "credentials": [
         "ohio-university-ms-electrical-engineering"
+      ],
+      "description": "State-space methods for control system analysis and design: state equations and their solution, the matrix exponential, relations to transfer functions, controllability and observability, stability, state feedback, state estimation, servomechanisms, and an introduction to optimal control.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "controls-engineering"
       ]
     },
-
     {
       "id": "zane-state-college-alte-1800",
       "title": "Photovoltaic Energy Systems",
@@ -739,7 +874,8 @@
       "code": "ALTE 1800",
       "credits": 2,
       "term": "Fall 2020",
-      "study": "zane-state-college-non-degree-2020"
+      "study": "zane-state-college-non-degree-2020",
+      "description": "Design and installation of solar photovoltaic systems, off-grid and grid-connected: photovoltaic science and economics, module I-V characteristics, performance ratings and environmental effects, array characteristics, batteries and charge controllers, troubleshooting, and site analysis and selection.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "zane-state-college-alte-2200",
@@ -748,7 +884,8 @@
       "code": "ALTE 2200",
       "credits": 2,
       "term": "Fall 2020",
-      "study": "zane-state-college-non-degree-2020"
+      "study": "zane-state-college-non-degree-2020",
+      "description": "Application of thermodynamics, fluid mechanics, and mechanical systems to wind turbine engineering, emphasizing horizontal-axis turbines: energy conversion, aerodynamics, component performance and design, the wind resource, installation, and wind farm operation.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-university-ee-6033",
@@ -759,6 +896,17 @@
       "term": "Fall 2020",
       "credentials": [
         "ohio-university-ms-electrical-engineering"
+      ],
+      "description": "Principles of operation of inertial navigation systems: rigid body kinematics, observation equations, attitude update, earth rate and transport rate, position and velocity updates, initialization, orientation, sensor technology, error sources and propagation, Schuler period, and vertical instability, with heavy emphasis on simulation in MATLAB.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "inertial-navigation",
+        "navigation-systems"
+      ],
+      "software": [
+        "matlab"
+      ],
+      "projects": [
+        "navigation-gps-ins-engineering"
       ]
     },
     {
@@ -770,9 +918,12 @@
       "term": "Fall 2020",
       "credentials": [
         "ohio-university-ms-electrical-engineering"
+      ],
+      "description": "Embedded systems defined through requirements; embedded processors including microcontrollers, low-power microprocessors, digital signal processors, and FPGAs; distributed embedded systems; timing, real-time operation, and real-time operating systems; fault tolerance; communication protocols including Controller Area Network (CAN), Time-Triggered Protocol (TTP), and wireless sensor networks; mixed-signal interfaces; and design methodologies and tools.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "embedded-systems"
       ]
     },
-
     {
       "id": "ohio-university-ee-5403",
       "title": "Microwave Theory and Devices",
@@ -782,7 +933,8 @@
       "term": "Spring 2021",
       "credentials": [
         "ohio-university-ms-electrical-engineering"
-      ]
+      ],
+      "description": "Introduction to radiating systems, including descriptive parameters, radiation integrals, current distributions and their effect on antenna patterns, and antenna arrays, along with waveguiding systems at microwave and optical frequencies.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-university-ee-6053",
@@ -793,9 +945,19 @@
       "term": "Spring 2021",
       "credentials": [
         "ohio-university-ms-electrical-engineering"
+      ],
+      "description": "Theoretical development of spread-spectrum ranging and positioning with space-based transmitters: ephemerides, broadcast signal structure, ranging observables, absolute and relative positioning methodologies, and error source characterization and mitigation, using MATLAB.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "satellite-navigation",
+        "navigation-systems"
+      ],
+      "software": [
+        "matlab"
+      ],
+      "projects": [
+        "navigation-gps-ins-engineering"
       ]
     },
-
     {
       "id": "ohio-university-ee-6063",
       "title": "Integrated Navigation Systems",
@@ -805,6 +967,14 @@
       "term": "Summer 2021",
       "credentials": [
         "ohio-university-ms-electrical-engineering"
+      ],
+      "description": "Theoretical development of positioning and navigation with multiple sensors: basics of estimation theory, complementary filters, least-squares estimators, Kalman filters for navigation, and GPS/INS integration.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "integrated-navigation",
+        "navigation-systems"
+      ],
+      "projects": [
+        "navigation-gps-ins-engineering"
       ]
     },
     {
@@ -816,9 +986,12 @@
       "term": "Summer 2021",
       "credentials": [
         "ohio-university-ms-electrical-engineering"
+      ],
+      "description": "Vehicle motion control theory and design. Six-degree-of-freedom models of aerospace, ground, and marine vehicles using nonlinear state equations, simplifying assumptions for controller design, and stabilization and trajectory-tracking controller design based on closed-loop dynamics assignment, supported by computer simulation.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "controls-engineering"
       ]
     },
-
     {
       "id": "ohio-university-ee-5313",
       "title": "Optoelectronics and Photonics",
@@ -828,7 +1001,8 @@
       "term": "Fall 2021",
       "credentials": [
         "ohio-university-ms-electrical-engineering"
-      ]
+      ],
+      "description": "Fundamentals of light propagation in solid media, passive devices such as waveguides and optical fiber, and modern active optoelectronic devices, emphasizing the physical theory needed to understand LEDs, laser diodes, photodetectors, and photovoltaics and their construction and applications.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-university-ee-5853",
@@ -839,9 +1013,12 @@
       "term": "Fall 2021",
       "credentials": [
         "ohio-university-ms-electrical-engineering"
+      ],
+      "description": "Principles and theory of operation of electronic navigation systems with emphasis on avionics: aircraft instrumentation, VOR, DME, inertial navigation, ILS, MLS, GPS, and air traffic control.\n\n*Description adapted from the institution's course catalog at the time of study.*",
+      "competencies": [
+        "navigation-systems"
       ]
     },
-
     {
       "id": "ohio-university-ee-5713",
       "title": "Communication Engineering",
@@ -851,7 +1028,8 @@
       "term": "Spring 2022",
       "credentials": [
         "ohio-university-ms-electrical-engineering"
-      ]
+      ],
+      "description": "Fundamentals of communication system engineering at the physical layer: probability and stochastic processes for communication systems including noise, analog communication systems and their performance, baseband and carrier-modulated digital communications, and basic link budget analysis.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
     {
       "id": "ohio-university-emgt-6010",
@@ -862,9 +1040,9 @@
       "term": "Spring 2022",
       "credentials": [
         "ohio-university-ms-electrical-engineering"
-      ]
+      ],
+      "description": "Development of critical thinking as a professional communicator: asking appropriate questions to understand, develop, and produce effective communication through purpose, concepts, information sources, assumptions, inferences, implications, and points of view.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     },
-
     {
       "id": "zane-state-college-eeet-2600",
       "title": "Electronics Technician Certification",
@@ -874,7 +1052,8 @@
       "term": "Spring 2023",
       "credentials": [
         "zane-state-college-associate-of-science"
-      ]
+      ],
+      "description": "Review of the core elements of electronics in preparation for Certified Electronics Technician (Associate level) status with the Electronics Technicians Association International: safety, DC and AC circuits, components, semiconductors, power supplies, amplifiers, radio and RF propagation, digital logic, microprocessors, diagnostics and test equipment, soldering and PCB repair, and technical writing.\n\n*Description adapted from the institution's course catalog at the time of study.*"
     }
   ]
 }

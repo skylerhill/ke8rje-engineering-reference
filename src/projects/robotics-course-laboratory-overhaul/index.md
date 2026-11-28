@@ -22,7 +22,7 @@ Modernization of robotics curriculum and laboratory resources to improve the tec
 
 ## Engineering Challenge
 
-Robotics education requires laboratory equipment that can support both fundamental concepts and realistic industrial automation applications.
+Robotics education requires laboratory equipment that can support both fundamental concepts and realistic [industrial automation](/competencies/industrial-automation/) applications.
 
 The modernization effort therefore required evaluating the capabilities of the existing curriculum and laboratory, identifying technical and instructional needs, and determining how new equipment and laboratory activities could support those needs within available program resources.
 
@@ -70,7 +70,7 @@ Laboratory activities and equipment configurations were developed with considera
 
 The modernization supported broader continuous-improvement efforts within the engineering technology program.
 
-Curriculum and laboratory resources were evaluated in the context of program learning objectives and ABET Engineering Technology Accreditation Commission criteria, helping connect investments in laboratory capability to measurable educational outcomes.
+Curriculum and laboratory resources were evaluated in the context of program learning objectives and [ABET Engineering Technology Accreditation Commission criteria](/standards/abet-etac/), helping connect investments in laboratory capability to measurable educational outcomes.
 
 ## Engineering Responsibilities
 

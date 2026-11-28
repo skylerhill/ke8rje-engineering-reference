@@ -8,7 +8,7 @@ entity: institution
 location: "Athens, Ohio"
 ---
 
-Ohio University provided my graduate engineering education, including a Master of Science in Electrical Engineering and a Graduate Certificate in Electronic Navigation.
+Ohio University provided my graduate engineering education, including a [Master of Science in Electrical Engineering](/credentials/ohio-university-ms-electrical-engineering/) and a [Graduate Certificate in Electronic Navigation](/credentials/ohio-university-graduate-certificate-electronic-navigation/).
 
 ## Graduate Engineering Education
 

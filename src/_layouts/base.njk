@@ -1,25 +1,31 @@
+{% set ref = collections.all | reference %}
+{% set node = ref.node(page.url) %}
+{% set activeSection = section or ref.section(node) %}
+{% set metaDescription = (ref.summary(node) if node else description) or site.description %}
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ title }} | KE8RJE Engineering Reference</title>
+    <title>{% if page.url == "/" %}{{ site.author }} · {{ site.title }}{% else %}{{ ref.documentTitle(node) if node else title }} · {{ site.title }}{% endif %}</title>
+    <meta name="description" content="{{ metaDescription | truncate(200) }}">
+    <meta name="author" content="{{ site.author }}">
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="/assets/css/main.css">
 </head>
 
-<body>
+<body class="{{ bodyClass or ('page-' + node.collection if node else '') }}">
 
-<header>
-    <h1>KE8RJE Engineering Reference</h1>
-</header>
+<a class="skip-link" href="#content">Skip to content</a>
 
-<main>
+{% include "components/header.njk" %}
+
+<main id="content" class="site-main">
 {{ content | safe }}
 </main>
 
-<footer>
-    © 2026 Skyler Hill
-</footer>
+{% include "components/footer.njk" %}
 
 </body>
 

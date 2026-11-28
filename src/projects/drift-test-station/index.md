@@ -64,7 +64,7 @@ Troubleshooting required circuit-level analysis as well as systems-level evaluat
 
 ## Verification and Validation
 
-Verification and validation activities demonstrated that the replacement system reproduced the required functions of the legacy station and satisfied the defined electrical and functional requirements.
+[Verification and validation activities](/competencies/verification-validation/) demonstrated that the replacement system reproduced the required functions of the legacy station and satisfied the defined electrical and functional requirements.
 
 Testing included evaluation of power and control behavior, electrical interfaces, generated and measured signals, system operation, and repeatability. Engineering results and design documentation were maintained to support technical reviews and configuration-controlled implementation.
 

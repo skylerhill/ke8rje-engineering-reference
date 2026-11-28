@@ -1,0 +1,18 @@
+---
+title: Publications
+lede: Peer-reviewed and published technical work, most recent first.
+layout: listing.njk
+section: publications
+permalink: /publications/
+eleventyExcludeFromCollections: true
+---
+{% set ref = collections.all | reference %}
+
+<ol class="citation-list">
+    {% for publication in ref.list("publications") %}
+    <li>
+        <p class="citation">{{ ref.citation(publication) | safe }}</p>
+        <p class="meta"><a href="{{ publication.url }}">Publication details and associated research</a></p>
+    </li>
+    {% endfor %}
+</ol>

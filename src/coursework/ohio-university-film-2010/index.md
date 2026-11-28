@@ -12,3 +12,6 @@ term: Fall 2014
 study: ohio-university-non-degree-2014
 ---
 
+Studies in the history of world cinema from 1895 to the present, with weekly screenings of silent and sound, American and international films.
+
+*Description adapted from the institution's course catalog at the time of study.*

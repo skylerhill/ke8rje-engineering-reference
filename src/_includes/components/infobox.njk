@@ -1,0 +1,32 @@
+{#
+    Entity metadata summary.
+
+    rows: from ref.infobox(node); each row has a label and one of
+          link (entity node), href + text (external link), html, or text
+    ref:  the reference graph
+#}
+{% macro infobox(rows, ref) %}
+{% if rows and rows.length %}
+<aside class="infobox" aria-label="Summary">
+    <dl>
+        {% for row in rows %}
+        <div class="infobox__row">
+            <dt>{{ row.label }}</dt>
+            <dd>
+                {%- if row.link -%}
+                <a href="{{ row.link.url }}">{{ ref.displayTitle(row.link) if row.link.collection == "coursework" else row.link.data.title }}</a>
+                {%- if row.link.collection == "studies" %} <span class="meta">({{ ref.shortDates(row.link) }})</span>{% endif -%}
+                {%- elif row.href -%}
+                <a href="{{ row.href }}" rel="external">{{ row.text }}</a>
+                {%- elif row.html -%}
+                {{ row.html | safe }}
+                {%- else -%}
+                {{ row.text }}
+                {%- endif -%}
+            </dd>
+        </div>
+        {% endfor %}
+    </dl>
+</aside>
+{% endif %}
+{% endmacro %}

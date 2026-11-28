@@ -213,9 +213,20 @@ async function writeEntityFile(
         }
     );
 
+    /*
+     * Optional fields end without a newline. When every optional list after
+     * them is empty, the closing delimiter would otherwise be appended to
+     * the last field ("year: 2018---"), producing invalid front matter.
+     */
+
+    const normalized = markdown.replace(
+        /([^\n])---\n\n/,
+        "$1\n---\n\n"
+    );
+
     await fs.writeFile(
         entityFile,
-        markdown,
+        normalized,
         "utf8"
     );
 
@@ -1160,6 +1171,26 @@ async function createPublication(rl) {
         "Publication year (optional): "
     );
 
+    const authors = (await rl.question(
+        "Authors, comma-separated, in published order (optional): "
+    ))
+        .split(",")
+        .map((name) => name.trim())
+        .filter(Boolean)
+        .map(yamlScalar);
+
+    const venue = await rl.question(
+        "Venue, e.g. conference or journal name (optional): "
+    );
+
+    const pages = await rl.question(
+        "Pages, e.g. 3852-3857 (optional): "
+    );
+
+    const doi = await rl.question(
+        "DOI, e.g. 10.1109/IECON.2018.8591510 (optional): "
+    );
+
     const projects =
         await getEntities("projects");
 
@@ -1186,9 +1217,21 @@ layout: entity
 permalink: /publications/${id}/
 
 id: ${id}
-entity: publication${buildOptionalField(
+entity: publication${buildListFrontMatter(
+    "authors",
+    authors
+)}${buildOptionalField(
     "year",
     year
+)}${buildOptionalField(
+    "venue",
+    venue
+)}${buildOptionalField(
+    "pages",
+    pages
+)}${buildOptionalField(
+    "doi",
+    doi
 )}${buildListFrontMatter(
     "projects",
     projectIds

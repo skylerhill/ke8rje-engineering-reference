@@ -1,0 +1,38 @@
+---
+title: Coursework Record
+lede: Every course in the academic record, grouped by institution and by the credential or study period it belongs to, in chronological order.
+layout: listing.njk
+section: education
+crumbs:
+  - label: Home
+    url: /
+  - label: Education
+    url: /education/
+permalink: /coursework/
+eleventyExcludeFromCollections: true
+---
+{% from "components/related-pages.njk" import courseTable %}
+{% set ref = collections.all | reference %}
+
+{% set tree = ref.courseworkTree() %}
+
+<nav class="toc" aria-label="Institutions">
+    <ul>
+        {% for entry in tree %}
+        <li><a href="#{{ entry.institution.id }}">{{ entry.institution.data.title }}</a></li>
+        {% endfor %}
+    </ul>
+</nav>
+
+{% for entry in tree %}
+<section aria-labelledby="{{ entry.institution.id }}">
+    <h2 id="{{ entry.institution.id }}"><a href="{{ entry.institution.url }}">{{ entry.institution.data.title }}</a></h2>
+    {% for branch in entry.records %}
+    <h3>
+        <a href="{{ branch.record.url }}">{{ branch.record.data.title }}</a>
+        <span class="meta">{{ ref.shortDates(branch.record) }} · {{ branch.courses.length }} {{ "course" if branch.courses.length == 1 else "courses" }}</span>
+    </h3>
+    {{ courseTable(branch.courses, ref) }}
+    {% endfor %}
+</section>
+{% endfor %}

@@ -17,7 +17,7 @@ Served as adjunct faculty in Electrical and Electronic Engineering Technology, p
 
 I taught engineering technology coursework with an emphasis on connecting electrical theory to practical engineering applications.
 
-Instruction included electrical and electronic concepts, circuit analysis, measurement, troubleshooting, and the operation of electrical and electromechanical systems.
+Instruction included electrical and electronic concepts, [circuit analysis](/competencies/circuit-analysis/), measurement, troubleshooting, and the operation of electrical and electromechanical systems.
 
 ## Laboratory Instruction
 
@@ -31,4 +31,4 @@ Laboratory instruction emphasized safe work practices, systematic troubleshootin
 
 I worked directly with students to develop practical problem-solving skills and reinforce fundamental engineering concepts through demonstrations, laboratory exercises, and individual technical assistance.
 
-The adjunct role established the foundation for my later full-time faculty responsibilities at Zane State College, where my work expanded into broader curriculum development, laboratory modernization, program leadership, and accreditation activities.
+The adjunct role established the foundation for my later [full-time faculty responsibilities](/positions/zane-state-college-instructor/) at Zane State College, where my work expanded into broader curriculum development, laboratory modernization, program leadership, and accreditation activities.

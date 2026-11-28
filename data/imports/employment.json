@@ -49,11 +49,15 @@
     },
     {
       "id": "boeing-systems-engineer",
-      "title": "Systems Engineer",
+      "title": "Systems Engineer / Project Lead",
       "employer": "boeing",
       "location": "Heath, Ohio",
       "start": "2023-06",
-      "description": "Supports modernization of mission-critical electrical test equipment used to verify guidance and control systems, with work spanning requirements, electrical design, reverse engineering, systems integration, verification and validation, model-based systems engineering, and multidisciplinary coordination."
+      "description": "Supports modernization of mission-critical electrical test equipment used to verify guidance and control systems, with work spanning requirements, electrical design, reverse engineering, systems integration, verification and validation, model-based systems engineering, and multidisciplinary coordination.",
+      "standards": [
+        "mil-std-882e"
+      ],
+      "end": "2026-11"
     }
   ]
 }

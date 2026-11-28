@@ -1,0 +1,73 @@
+/* ==========================================================================
+   Utilities and print
+   ========================================================================== */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+@media print {
+    :root {
+        --c-bg: #ffffff;
+        --c-surface: #ffffff;
+        --c-panel: #ffffff;
+        --c-text: #000000;
+        --c-muted: #444444;
+        --c-rule: #cccccc;
+        --c-rule-strong: #888888;
+        --c-link: #000000;
+        --c-link-visited: #000000;
+        --c-accent: #000000;
+    }
+
+    body {
+        font-size: 10.5pt;
+    }
+
+    .site-header,
+    .site-footer,
+    .breadcrumbs,
+    .skip-link,
+    .no-print {
+        display: none !important;
+    }
+
+    .site-main {
+        max-width: none;
+        padding: 0;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    .cv {
+        max-width: none;
+    }
+
+    .cv-item,
+    .cv-projects li,
+    .relations__group,
+    tr {
+        break-inside: avoid;
+    }
+
+    h2,
+    h3,
+    h4 {
+        break-after: avoid;
+    }
+
+    .infobox {
+        position: static !important;
+    }
+}
+
+@page {
+    margin: 16mm 16mm 18mm;
+}

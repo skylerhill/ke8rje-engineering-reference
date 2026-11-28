@@ -1,0 +1,175 @@
+---
+title: Curriculum Vitae
+description: Curriculum vitae of Skyler Hill, generated from the KE8RJE Engineering Reference.
+layout: base.njk
+bodyClass: page-cv
+permalink: /cv/
+eleventyExcludeFromCollections: true
+---
+{#
+    Curriculum vitae generated entirely from canonical content. Nothing here
+    is written by hand: adding or editing an entity updates the CV on the
+    next build. Each entry links to its full documentation.
+#}
+{% from "components/breadcrumbs.njk" import breadcrumbs %}
+{% set ref = collections.all | reference %}
+
+{{ breadcrumbs([{ label: "Home", url: "/" }], title) }}
+
+<article class="cv">
+
+    <header class="cv__header">
+        <h1>{{ site.author }}{% if site.postNominal %}, {{ site.postNominal }}{% endif %}</h1>
+        <p class="cv__roles">{{ site.roles }}</p>
+        <ul class="cv__contact inline-list">
+            <li><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
+            <li><a href="{{ site.contact.phoneLink }}">{{ site.contact.phone }}</a></li>
+            <li><a href="{{ site.contact.linkedin }}" rel="external">{{ site.contact.linkedinLabel }}</a></li>
+        </ul>
+        <p class="cv__note">
+            Generated from the <a href="/">{{ site.title }}</a>, where each entry below is documented in full.
+        </p>
+        <p class="cv__actions no-print">
+            <button class="button" type="button" onclick="window.print()">Print or save as PDF</button>
+        </p>
+    </header>
+
+    <section class="cv__section" aria-labelledby="cv-experience">
+        <h2 id="cv-experience">Professional Experience</h2>
+
+        {% for employer in ref.list("employers") %}
+        <section class="cv-org">
+            <h3 class="cv-heading">
+                <a href="{{ employer.url }}">{{ employer.data.title }}</a>
+                <span class="cv-dates">{{ ref.shortDates(employer) }}</span>
+            </h3>
+            <p class="meta">{{ employer.data.location }}{% if employer.data.industry %} · {{ employer.data.industry }}{% endif %}</p>
+
+            {% for position in ref.positionsAt(employer) %}
+            <div class="cv-item">
+                <h4 class="cv-heading">
+                    <a href="{{ position.url }}">{{ position.data.title }}</a>
+                    <span class="cv-dates">{{ ref.shortDates(position) }}</span>
+                </h4>
+                <p>{{ ref.summary(position) }}</p>
+
+                {% set projects = ref.projectsFor(position) %}
+                {% if projects.length %}
+                <ul class="cv-projects">
+                    {% for project in projects %}
+                    <li><a href="{{ project.url }}">{{ project.data.title }}</a>: {{ ref.summary(project) }}</li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </section>
+        {% endfor %}
+    </section>
+
+    <section class="cv__section" aria-labelledby="cv-education">
+        <h2 id="cv-education">Education</h2>
+
+        {% for credential in ref.list("credentials") %}
+        {% set institution = ref.one(credential, "institution") %}
+        <div class="cv-item">
+            <h3 class="cv-heading">
+                <a href="{{ credential.url }}">{{ credential.data.title }}</a>
+                <span class="cv-dates">{{ ref.shortDates(credential) }}</span>
+            </h3>
+            <p class="meta">
+                {% if institution %}{{ institution.data.title }}, {{ institution.data.location }}{% endif %}
+                {% if credential.data.concentration %} · Concentration: {{ credential.data.concentration }}{% endif %}
+            </p>
+        </div>
+        {% endfor %}
+
+        {% if ref.count("studies") %}
+        <h3 class="minor">Non-Degree Study</h3>
+        <ul class="cv-list">
+            {% for study in ref.list("studies") %}
+            {% set institution = ref.one(study, "institution") %}
+            {% set courses = ref.group(study, "coursework") %}
+            <li>
+                <a href="{{ study.url }}">{{ institution.data.title if institution else study.data.title }}</a>
+                <span class="cv-dates">{{ ref.shortDates(study) }}</span>
+                {% if courses %}<span class="meta">{{ courses.items.length }} {{ "course" if courses.items.length == 1 else "courses" }}</span>{% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+
+        <p class="meta">The full record of {{ ref.count("coursework") }} courses is available in the <a href="/coursework/">coursework record</a>.</p>
+    </section>
+
+    {% if ref.count("certifications") %}
+    <section class="cv__section" aria-labelledby="cv-certifications">
+        <h2 id="cv-certifications">Licenses and Certifications</h2>
+        <ul class="cv-list">
+            {% for certification in ref.list("certifications") %}
+            {% set detail = certification.data.license_number and ("License No. " + certification.data.license_number) or (certification.data.call_sign and ("Call sign " + certification.data.call_sign)) %}
+            <li>
+                <a href="{{ certification.url }}">{{ certification.data.title }}</a>
+                <span class="meta">{{ certification.data.issuer }}{% if certification.data.issuer and detail %} · {% endif %}{{ detail }}</span>
+                {% if certification.data.issued %}<span class="cv-dates">{{ certification.data.issued | month }}</span>{% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+
+    {% if ref.count("publications") %}
+    <section class="cv__section" aria-labelledby="cv-publications">
+        <h2 id="cv-publications">Publications</h2>
+        <ol class="citation-list">
+            {% for publication in ref.list("publications") %}
+            <li><p class="citation">{{ ref.citation(publication) | safe }}</p></li>
+            {% endfor %}
+        </ol>
+    </section>
+    {% endif %}
+
+    {% for group in ref.projectGroups() %}
+    {% if group.key != "professional" %}
+    <section class="cv__section" aria-labelledby="cv-{{ group.key }}">
+        <h2 id="cv-{{ group.key }}">{{ group.label }} Projects</h2>
+        <ul class="cv-projects">
+            {% for project in group.items %}
+            {% set institution = ref.one(project, "institution") %}
+            <li>
+                <a href="{{ project.url }}">{{ project.data.title }}</a>{% if institution %} ({{ institution.data.title }}){% endif %}: {{ ref.summary(project) }}
+            </li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+    {% endfor %}
+
+    <section class="cv__section" aria-labelledby="cv-competencies">
+        <h2 id="cv-competencies">Engineering Competencies</h2>
+        <ul class="inline-list">
+            {% for competency in ref.list("competencies") %}
+            <li><a href="{{ competency.url }}">{{ competency.data.title }}</a></li>
+            {% endfor %}
+        </ul>
+    </section>
+
+    <section class="cv__section" aria-labelledby="cv-software">
+        <h2 id="cv-software">Software and Tools</h2>
+        <ul class="inline-list">
+            {% for item in ref.list("software") %}
+            <li><a href="{{ item.url }}">{{ item.data.title }}</a></li>
+            {% endfor %}
+        </ul>
+    </section>
+
+    <section class="cv__section" aria-labelledby="cv-standards">
+        <h2 id="cv-standards">Standards Referenced</h2>
+        <ul class="inline-list">
+            {% for standard in ref.list("standards") %}
+            <li><a href="{{ standard.url }}">{{ standard.data.title }}</a></li>
+            {% endfor %}
+        </ul>
+    </section>
+
+</article>

@@ -13,6 +13,12 @@ software:
   - git
   - github
   - visual-studio-code
+documentation: in-progress
+planned_topics:
+  - the recognition pipeline
+  - dataset strategy
+  - validation workflow
+  - application architecture
 ---
 
-Personal computer-vision and software-engineering project for automating the identification, classification, and cataloging of trading cards from images. Placeholder for the evolving recognition pipeline, dataset strategy, validation workflow, and application architecture.
+Personal computer-vision and software-engineering project for automating the identification, classification, and cataloging of trading cards from images.

@@ -13,3 +13,6 @@ credentials:
   - ohio-university-ms-electrical-engineering
 ---
 
+Fundamentals of light propagation in solid media, passive devices such as waveguides and optical fiber, and modern active optoelectronic devices, emphasizing the physical theory needed to understand LEDs, laser diodes, photodetectors, and photovoltaics and their construction and applications.
+
+*Description adapted from the institution's course catalog at the time of study.*

@@ -17,7 +17,7 @@ Supported engineering and manufacturing activities through CAD drafting, plant d
 
 My work involved creating and revising technical drawings used to document plant equipment, utilities, and infrastructure.
 
-AutoCAD was used to translate engineering information and field conditions into drawings that could be used by engineering, maintenance, and manufacturing personnel.
+[AutoCAD](/software/autocad/) was used to translate engineering information and field conditions into drawings that could be used by engineering, maintenance, and manufacturing personnel.
 
 The work required attention to drawing accuracy, dimensional and spatial relationships, existing documentation practices, and consistency between engineering records and the physical facility.
 
@@ -41,10 +41,10 @@ The work demonstrated the importance of engineering documentation as part of the
 
 Drawing and record updates required maintaining identifiable and controlled engineering information.
 
-This introduced practical configuration-management concepts, including revision control, consistency between related records, and preservation of the relationship between technical documentation and the installed physical system.
+This introduced practical [configuration-management concepts](/competencies/configuration-management/), including revision control, consistency between related records, and preservation of the relationship between technical documentation and the installed physical system.
 
 ## Engineering Responsibilities
 
-My responsibilities included AutoCAD drafting, drawing revision, interpretation of existing engineering information, field documentation, utility mapping, organization of technical records, and support of engineering documentation and configuration activities.
+My responsibilities included AutoCAD drafting, drawing revision, interpretation of existing engineering information, field documentation, [utility mapping](/projects/utility-mapping-inventory-system/), organization of technical records, and support of engineering documentation and configuration activities.
 
 The position provided early professional experience applying engineering technology skills within an operating industrial facility and established a foundation in CAD, technical documentation, existing-system analysis, and configuration-controlled engineering information.

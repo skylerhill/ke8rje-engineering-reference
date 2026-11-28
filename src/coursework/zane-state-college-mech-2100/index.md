@@ -13,3 +13,6 @@ credentials:
   - zane-state-college-ats-electro-mechanical-engineering-technology
 ---
 
+Economic analysis of engineering projects and decisions: time value of money, cost estimation, equipment comparison, break-even analysis, replacement, and risk analysis.
+
+*Description adapted from the institution's course catalog at the time of study.*

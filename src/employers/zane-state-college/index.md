@@ -14,7 +14,7 @@ I taught Electrical and Electronic Engineering Technology at Zane State College 
 
 My work focused on applied electrical and electronic engineering education, combining engineering theory with hands-on laboratory experience.
 
-Instruction covered subjects including DC and AC circuits, electronics, sensors and instrumentation, electrical machines and transformers, industrial controls, programmable logic controllers, robotics, physics laboratories, and hydraulic and pneumatic systems.
+Instruction covered subjects including DC and AC circuits, electronics, sensors and instrumentation, [electrical machines](/competencies/electric-machines/) and transformers, industrial controls, [programmable logic controllers](/competencies/programmable-logic-controllers/), [robotics](/competencies/robotics/), physics laboratories, and hydraulic and pneumatic systems.
 
 A major emphasis of my teaching was connecting analytical concepts to practical engineering hardware, troubleshooting, measurement, automation, and laboratory experimentation.
 
@@ -24,7 +24,7 @@ Beyond classroom instruction, I developed and modernized engineering technology 
 
 This work included course development, laboratory planning, equipment evaluation and selection, development of instructional materials, and adaptation of technical coursework for multiple delivery formats.
 
-Representative efforts included modernization of robotics curriculum and laboratory resources, development of hybrid and virtual engineering technology instruction, and support of multidisciplinary capstone design projects.
+Representative efforts included [modernization of robotics curriculum and laboratory resources](/projects/robotics-course-laboratory-overhaul/), [development of hybrid and virtual engineering technology instruction](/projects/course-hybridization-virtualization/), and support of [multidisciplinary capstone design projects](/projects/engineering-technology-capstone-program/).
 
 ## Program Leadership
 
@@ -34,7 +34,7 @@ This included curriculum planning, coordination of engineering technology course
 
 ## Accreditation
 
-I contributed to accreditation activities for engineering technology programs, including work associated with ABET Engineering Technology Accreditation Commission criteria.
+I contributed to accreditation activities for engineering technology programs, including work associated with [ABET Engineering Technology Accreditation Commission criteria](/standards/abet-etac/).
 
 These efforts required evaluation and documentation of curriculum, student outcomes, assessment processes, laboratory resources, continuous improvement, and other evidence used to demonstrate that the programs satisfied applicable accreditation requirements.
 

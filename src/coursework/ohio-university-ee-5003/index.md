@@ -13,3 +13,6 @@ credentials:
   - ohio-university-ms-electrical-engineering
 ---
 
+Introduction to the computational tools used throughout graduate engineering study: array manipulation, matrix computations, computer graphics, symbolic manipulation, programming language constructs, and advanced data types, together with computer-based modeling, simulation, and analysis of dynamic systems.
+
+*Description adapted from the institution's course catalog at the time of study.*

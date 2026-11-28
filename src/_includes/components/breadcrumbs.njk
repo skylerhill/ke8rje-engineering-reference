@@ -1,0 +1,18 @@
+{#
+    Breadcrumb trail.
+
+    crumbs:  ancestors as [{ label, url }], starting with Home
+    current: title of the current page
+#}
+{% macro breadcrumbs(crumbs, current) %}
+{% if crumbs and crumbs.length %}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+        {% for crumb in crumbs %}
+        <li><a href="{{ crumb.url }}">{{ crumb.label }}</a></li>
+        {% endfor %}
+        <li><span aria-current="page">{{ current }}</span></li>
+    </ol>
+</nav>
+{% endif %}
+{% endmacro %}

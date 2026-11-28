@@ -10,9 +10,11 @@ credential_type: Master of Science
 field: Electrical Engineering
 start: 2020-05
 end: 2022-04
+concentration: Autonomous Unmanned Vehicles
+gpa: 3.972 / 4.000
 ---
 
-Master of Science in Electrical Engineering from Ohio University.
+Master of Science in Electrical Engineering from Ohio University, with a concentration in Autonomous Unmanned Vehicles, completed alongside the [Graduate Certificate in Electronic Navigation](/credentials/ohio-university-graduate-certificate-electronic-navigation/).
 
 ## Academic Focus
 

@@ -1,20 +1,26 @@
 {
   "name": "ke8rje-engineering-reference",
   "version": "1.0.0",
-  "description": "",
+  "description": "Personal engineering reference and knowledge base built with Eleventy.",
   "main": "index.js",
-"scripts": {
-  "add": "node scripts/add-content.js",
-  "import": "node scripts/import-content.js",
-  "validate": "node scripts/validate-content.js",
-  "build": "eleventy",
-  "serve": "eleventy --serve"
-},
+  "scripts": {
+    "add": "node scripts/add-content.js",
+    "import": "node scripts/import-content.js",
+    "validate": "node scripts/validate-content.js",
+    "build": "eleventy",
+    "verify": "node scripts/verify-site.js",
+    "check": "npm run validate && npm run build && npm run verify",
+    "serve": "eleventy --serve"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.6"
+    "@11ty/eleventy": "^3.1.6",
+    "gray-matter": "^4.0.3"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }

@@ -13,3 +13,6 @@ credentials:
   - zane-state-college-ats-electro-mechanical-engineering-technology
 ---
 
+Internal stresses and deformation in members due to externally applied loads, and use of the results to design members that safely support the imposed loads.
+
+*Description adapted from the institution's course catalog at the time of study.*

@@ -11,5 +11,10 @@ credits: "3"
 term: Fall 2021
 credentials:
   - ohio-university-ms-electrical-engineering
+competencies:
+  - navigation-systems
 ---
 
+Principles and theory of operation of electronic navigation systems with emphasis on avionics: aircraft instrumentation, VOR, DME, inertial navigation, ILS, MLS, GPS, and air traffic control.
+
+*Description adapted from the institution's course catalog at the time of study.*

@@ -14,7 +14,7 @@
       "source": "academic-credentials.json"
     },
     "credentials/ohio-university-ms-electrical-engineering/index.md": {
-      "hash": "b5b83161f65dfbafb0400b5b2b0c4a5ebf265d57e63e4a2a40a46571dff6233e",
+      "hash": "5e5d045bef30161b4ca23e26c5756fd69dc1bd2868905c5667c8333c3767e790",
       "source": "academic-credentials.json"
     },
     "credentials/ohio-university-graduate-certificate-electronic-navigation/index.md": {
@@ -26,27 +26,27 @@
       "source": "academic-credentials.json"
     },
     "studies/ohio-state-university-non-degree-2013-2014/index.md": {
-      "hash": "739c44079afe53372d4e7c2412a7774f287a340881b34e4fafc9cd3f1709316f",
+      "hash": "0c57141c32210cd673ed53c42b1c9197ae420cfedee5bdb94c550010899593a3",
       "source": "academic-studies.json"
     },
     "studies/ohio-university-non-degree-2014/index.md": {
-      "hash": "6f09a2acba8bbd60df55ff20aee30d154a61b25966a8eb6bf1fc2ac95b440832",
+      "hash": "45f6ad555ccbd266c28d52e98e7e87b07102e6a143eada5615703fae6af6c737",
       "source": "academic-studies.json"
     },
     "studies/zane-state-college-non-degree-2017/index.md": {
-      "hash": "ecf2740cd9d98256878a609255b02f637457190311a30053caf2bb0304cd3f03",
+      "hash": "4d275256907030eeff7d9d0d85774e441c916f374e7817c91bae06b9af0ff486",
       "source": "academic-studies.json"
     },
     "studies/university-of-cincinnati-non-degree-2018/index.md": {
-      "hash": "2791b20c063cd428e2737480d8463205dc4021fd9430e5fa79500c3a070f851d",
+      "hash": "16ebe00643d8a3a471674625820f3f3e4aad0dc61b4c228ff15bad221d890721",
       "source": "academic-studies.json"
     },
     "studies/central-ohio-technical-college-non-degree-2018/index.md": {
-      "hash": "849de46ba36bf539d5d117930ef2c24923caed433cfedb732bbac6a3b0259782",
+      "hash": "9c06321c802aec2c34b893e934be2af92625aed1d844ad823d08583b6c3bc274",
       "source": "academic-studies.json"
     },
     "studies/zane-state-college-non-degree-2020/index.md": {
-      "hash": "59b89421034e6d801a8e4e5ec569d2d43643f68d7b9615fedc69d9fe0b6c9687",
+      "hash": "a2ee8323d67b224028e120488ccf785e8473e392be3c4ea79544f95af7722831",
       "source": "academic-studies.json"
     },
     "competencies/systems-engineering/index.md": {
@@ -222,327 +222,327 @@
       "source": "competencies.json"
     },
     "coursework/zane-state-college-cad-105/index.md": {
-      "hash": "a51714e9c166dd0fe71cca665f424a849a7223c6ae9d1380bfcac801560fc85f",
+      "hash": "4590d25e30a631349805c29979fe17e04c648bfb197d4b7af419a758acfaf93e",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-chm-101/index.md": {
-      "hash": "0189c765f31e069efc46ded19ef6f4b2655fe3786f8f5a2a6d900e2147bbe64c",
+      "hash": "7734f7d52303b6aeb8689362c201cc0f886ff9d0a24e7b97981b5ed71b52ca4c",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-cmt-103/index.md": {
-      "hash": "a290febf63883d2e17658b0175139fa8b9f4ccd33c9efe84e1bac045f1e5dedd",
+      "hash": "be54b98ed7287bc91f9c2d500fb333715f61a8c55f4a5a92e6d2faeb4e7a5a3c",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-egt-109/index.md": {
-      "hash": "db914e11d45dc47e65746331959a8a2c360196eaa8b7989732eb416927599c01",
+      "hash": "0508f3557547ddb348ed4926b8f8267ea697139f432e93ff8cc7c6ee74fa6b72",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-egt-295/index.md": {
-      "hash": "b548170ec64c40d19a2219338bae0a8555f579d6cc2a93658bb2bea56e0d0a24",
+      "hash": "cd31c7204cf655ae0803143d81cfbc46f6169917d2039694141b8a793b39d2d0",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-eng-150/index.md": {
-      "hash": "9069b40a331fee193283a0b844fdce5b7828e2c8d01d4280ca33d9aa58c54c08",
+      "hash": "0bce7ab153acc7ffcbc16ede3b5ef2f529689c6879ea78fb81c3dd47f866d9cd",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-ids-101/index.md": {
-      "hash": "5b890b1d8385164b8cd5be4b71dff7bf020ee18147e28c919f5726a7dbabed62",
+      "hash": "91381365206bca028708b4cb5f5135f20bf09c23816355792a06e68d1ed51f12",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-mth-113/index.md": {
-      "hash": "6eb74bbc1d5c2e92472c07fe0dfc7499173bf3d0645199b08e916bc66c61ff45",
+      "hash": "105000d4e55bf105127cc73d51cd30ceadd2311c28eb5235b1574f7d1947a2db",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-cad-141/index.md": {
-      "hash": "65b4b632a1bcb7dc3f2b5360155e836dbf37512f65ae09dd279962ce3dfd0aa9",
+      "hash": "94ce02f3e636a71f279a954906bac27a06472bdeaedb86b8132fd7956cecaed1",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-eng-180/index.md": {
-      "hash": "e19a813927976eb5ad7a3108a0f13f5623558177bd0552e406bdeeddd9440817",
+      "hash": "cc221a89677da4f9d631434c847ed1180884dc81e262303478afbc9be789b4c3",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-mth-124/index.md": {
-      "hash": "459feb5873e24965450fa631be7021023beeb2265a10c86ca04ed3e5ab4c15b6",
+      "hash": "dafed9a74ff3efc956b0768d370046b9248b91c59036bb4e7af3b27b01892e12",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-phy-201/index.md": {
-      "hash": "3a7d1b1c969bd7fa0a532a53aff7f5236622173a42feaafbdc995f2ba055fd53",
+      "hash": "be53457931e34c7972c200a1e5966f45e2e1f016ef3405c7386313a86e764226",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-pol-101/index.md": {
-      "hash": "2bb898ab87bddd41dc57fdbdae825101d08cb2e048170f027b6982f6c6dd2bee",
+      "hash": "1c66225715db71108f3571b0a6cccba30efe976c0970abdf325fb07a94b9a222",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-bus-151/index.md": {
-      "hash": "6b85bbb8441ce18eda04dee06a783c6228e05fef9416ec20142609ed3888c857",
+      "hash": "8f10955c110aba1705b7985488b066e2a1b3b123f52202159c24d37bc1bd4a28",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-com-261/index.md": {
-      "hash": "68fca75dc5417944c2ef89de0ac0e98cfe09f9c96081bdbee5be7a7fbf33b029",
+      "hash": "9c9538566e7684aca255696d2b6cea8eeb35b9623128d01b8b13f7aa5d1936b0",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-met-210/index.md": {
-      "hash": "1d36016d992830276d4fbeb66888ee5d3c0ce30c85913d2f49856909601a7b66",
+      "hash": "ed8768b35fe5ff0db52e2f74051f3b14936de1288b0338811d96fd3c6171af77",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-mth-125/index.md": {
-      "hash": "fc7b15a6e9fa913ff259927024219f447551dcebc15c539edd0b2fd182f125bb",
+      "hash": "019a678295bf89b35d2834d43a6a87bdbcb4ecc9d665b32607656f013de51f1a",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-phy-202/index.md": {
-      "hash": "dd930540907726eca59be66f8f22d476827d34f8c8b4c831619800354ecb069a",
+      "hash": "7b01ac4340f6ac7ea4c737b69a032448b263b34611a7efc6d5a34ddb8337b6bd",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-eeet-1110/index.md": {
-      "hash": "bdfab4cb68f13464ee792fb38e1de29d24c2f7f5aabbe454910a31de0c4cc66c",
+      "hash": "4185052e7cbadf72f1dc7bf673a9cdf726d6a64f8664b0b3dd49777390b3baa6",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-math-2510/index.md": {
-      "hash": "e0166c6e143239f51754eceaedfd641fdd3892aa9f68a833284d543c4bfba2f4",
+      "hash": "7a1fe8e834e43a6a71afa811fcfa5c3c7359ee94a8efc89a431f0d47380d624b",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-mech-2100/index.md": {
-      "hash": "c81caed4a5e6a55495620811db739a1ddf81f1413a2bfd492ebba1c248bfac07",
+      "hash": "c0ca180edd69d5cdda06364eb0c07376782f8ea5a9a18ca9d0131a6f0df6be29",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-mech-2200/index.md": {
-      "hash": "375fcd9d45608f242bd5406023462cbd7d369467c2fbf0ba39d1bd9341af0af5",
+      "hash": "6b1cc1ceb7ccd6f1495156c22ffd4b7076452211686bb508ccefba0036c6aed3",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-mech-2500/index.md": {
-      "hash": "e1763355993bc53e8f03ca0c37c73e9a87dba1f6bc7de83fc0f53905b0112c45",
+      "hash": "7bcf6133f799ba6bc707092460925972a10434368f4b888f6bb0c68ceff96515",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-eeet-1130/index.md": {
-      "hash": "4e4d2e7c6e170354ed75988847475f1ccdaed4309e5ebf395051ff8eada33fa8",
+      "hash": "3908b22c37abb4d1bed848c8371140a260d125893fc064c2e309271e7ca51ebb",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-engl-2470/index.md": {
-      "hash": "7a6f7c75e3738e26d44feabecaab55eaea6f3b31f900b5bee6ebcecd8494e056",
+      "hash": "29846dd4e1f9e41df7e3ea4cb815e4b4a7ea7ccf7bf20e550a4d155fea4c7dd7",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-mech-1200/index.md": {
-      "hash": "3c4276d202af78d1c1faa7f8ce0718d3f28cb3518b973b72786ca47ae0e03ec5",
+      "hash": "46e00d711ea921c8a469d944fb0070774f7b624fe37ab1fc6bceb6de5dd3636d",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-mech-2300/index.md": {
-      "hash": "1cda436ad67c5fd5c84363becc8b404fb8bd1d9ea48db934dc5ead3b6a065db5",
+      "hash": "241fbf99a3bbcf253f5459db1d0bebc9354d71ef9ce3ad589a2265eba90176c7",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-mech-2400/index.md": {
-      "hash": "24e1e289662d6659f0f27059742ad70737dc6c2612df178c7670524c71e83b6a",
+      "hash": "6a930311391531285028c81af2d671fffa0d2516b230bc7b6f6a0dd953ee9fba",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-mech-2800/index.md": {
-      "hash": "45aec9cfba0e99928a23b9f536a2791bf4802214839b0ba6557006ea07453c18",
+      "hash": "c4a29ea6421a14fa83707eae312b957f481a8b99ae6ce113c166cea9714f97cf",
       "source": "coursework.json"
     },
     "coursework/ohio-state-university-engr-1110/index.md": {
-      "hash": "306c0d53e0e3765676fad12077cac5c4aee3bc25cda14e6d76a911b08e3650b9",
+      "hash": "aa9e23c0f4362ec7d35b9a2f13ece40b1143646c766a1fbfd05af03850cb7585",
       "source": "coursework.json"
     },
     "coursework/ohio-state-university-math-1151/index.md": {
-      "hash": "e05023681819a7f3943d03e92a96ea44954212a09b1dfeabd55aaf389ae116f6",
+      "hash": "d0b3056228315ecb920f929ae6257e6bcb205ba1df12c9afe4d0afe927164400",
       "source": "coursework.json"
     },
     "coursework/ohio-state-university-phys-1250/index.md": {
-      "hash": "298a72ce57bf530a8c5e4feb1e7e489a37fc6cf9e81a4c49b4bb19fa7270cfda",
+      "hash": "ef52b3b8d57076055f577e93e8c506d6fcb40b471c819a36e65048466212d752",
       "source": "coursework.json"
     },
     "coursework/ohio-state-university-engr-1181/index.md": {
-      "hash": "190f5604ea17334e83a6c688699957acd4ba118df92a45dd85212ef11b095666",
+      "hash": "fa411d5d023038f657eb47daa2914f0b31475ee909c920d5f2aea9dce989c05f",
       "source": "coursework.json"
     },
     "coursework/ohio-state-university-engr-1120/index.md": {
-      "hash": "ad05502351ed511412bf499e74bcd340792b9bdbb3ee2982ee6e8ab435816915",
+      "hash": "9e9738d13b86bd33803adccb565d2d419709b6e4137f07216f738295a1a9ce8c",
       "source": "coursework.json"
     },
     "coursework/ohio-state-university-chem-1250/index.md": {
-      "hash": "ffafaa4f970e48215b29e95adc9f478a5d4d35d222a37d555e87c830f756c87b",
+      "hash": "bd05872195715858c3c68de496593f813c7cf7ce65fa68cab514ed380f9607e5",
       "source": "coursework.json"
     },
     "coursework/ohio-state-university-engr-1182/index.md": {
-      "hash": "81b5fdf30dc12e795ef127c812b15eb1b1a975286483256d119d6e235a146a80",
+      "hash": "c4f3b42f7255e82dd264c7db8f007b868ac1b72ef43d9500cf4ec9e9c45d8961",
       "source": "coursework.json"
     },
     "coursework/ohio-state-university-engr-1221/index.md": {
-      "hash": "4cce255f7b16d2e8b70fd0c6272ff8a491aacc791c47b5b84e5bc4054a718914",
+      "hash": "aff27a21ea36eaada585344e3606d5cf2c362087a6978fff6fac55f0daa29b1c",
       "source": "coursework.json"
     },
     "coursework/ohio-university-film-2010/index.md": {
-      "hash": "9a2340c3b500120cf6b27d8bb186c497a225604bcaa6c47b5fdb5c46690d3872",
+      "hash": "ebcd2670c189a7497daf4dad9b68d4143002600201c0ee4edc09ec69ea39bc87",
       "source": "coursework.json"
     },
     "coursework/ohio-university-hist-1210/index.md": {
-      "hash": "545a02881b3faf10f2ea1b8e50a4e994ed3e27b673849c070cd47bcf7009dbc4",
+      "hash": "21a21dc6f970c208fa6e4e37afb8f18c84a6cd75f18fae4c83fa02c7ae947994",
       "source": "coursework.json"
     },
     "coursework/ohio-university-hist-1330/index.md": {
-      "hash": "7db12d2010fc01b886baacd4beeaea13f77a71708e6d7bb2cf9786fb56122808",
+      "hash": "5772f1867ac865b691d587d862f7a698b7842c1490a60179847dde200922606c",
       "source": "coursework.json"
     },
     "coursework/ohio-university-phil-1300/index.md": {
-      "hash": "41e6ae6a11ee6d6a4ffe98e11e1fb1b0a12e40fbc0c84c8e86067bc23fdc0bf1",
+      "hash": "0f93dea0707aa6be92c69af0a0603d6a9ebef9e93c276451382a99d8f58c9b4e",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-bmca-1070/index.md": {
-      "hash": "0d8fa15c86a64800188824d671cfcc17c1b6c78ea28bbcb739548ec9c4e79e49",
+      "hash": "cf475f3e6102c4efdcee1c2a7c7b6bfd899b58baba515a1b09be3ba7da1b6b6d",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-eeet-1230/index.md": {
-      "hash": "9c44b8febcc7d26b2bd452e8e20657299ef073fef97308ee50a3d5fd42581ffd",
+      "hash": "42f4231a7589373937b0144aa48903390389e18840eb2e23b388d8fdb6181766",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-engl-2500/index.md": {
-      "hash": "3faeb0a3c2a0e71f84df0cf6d0ce65d9a476cddc060b5851a2a8110facc99131",
+      "hash": "c922ea2c0cc5ca3d12bff8df80a4e13d70d30a16ad20c061f0d518c74c86294c",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-math-2520/index.md": {
-      "hash": "95962284c55f9622167a838ed2825941f06cc52e1f05a0674d434f54605c9871",
+      "hash": "b66bb060456a0bf35d1b4e49c3aad512b5cc43b9c1d63405b21c67fbcf2af670",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-eeet-2150/index.md": {
-      "hash": "c0cdfdf9747d79f3fbb717126193bdc03535fb4822e6787a4a0e2cf618bb5fd7",
+      "hash": "32e692d23e73acaccaaf926f565565da48c8d6df287f3eee2622c117e59ac90a",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-eeet-2210/index.md": {
-      "hash": "b0407e857863e2986073ca3a8f6ad64a3b541e6a8da77c271774ff932a9bb5b0",
+      "hash": "720cdff17ceeaf97687ec13fdc47f406ca82620a0e9a2ee62bec56420787be2f",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-eeet-2450/index.md": {
-      "hash": "03fabda135ab189722eaa874bd8ed626e0c344b62a5f64aa7b86caed1a5fc679",
+      "hash": "1576d0dbe5ffcc1aac36dbd53da4b67ad884fa94662faee43d176e40ca421f6f",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-eeet-2510/index.md": {
-      "hash": "95b15fe436eddacb49cd399dbe6720824bed54cf53fa90784eb9e561bde90fbb",
+      "hash": "463a5f325bf95da18f471539f5c5414b096af9041bee8c8e6086a2217454cd7a",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-phys-2020/index.md": {
-      "hash": "c99812ca92673d35b65e59694cba3ea864c341ab746e1ae6eeb9d4b77d703549",
+      "hash": "a39666e3d1980626dd1fe3ef33a15208230003bd38975436c1c06075295fc5db",
       "source": "coursework.json"
     },
     "coursework/miami-university-ent-316/index.md": {
-      "hash": "09f1a05e5dec713aea92d6d1d009bda53c1cdeeb7bbf4896d2797e18703ada03",
+      "hash": "d0a264461a3938655425d64ece7c2579c8465eccb07847b06c1f6ba8e6d1f5bd",
       "source": "coursework.json"
     },
     "coursework/miami-university-ent-407/index.md": {
-      "hash": "ebd5ec9d3d6c1b645515d9c2729fe48099a17ea6f79caf840da052232be18a6d",
+      "hash": "7d7b0f69051fc150102dc8af730a4016eea4218e76c6522aad00c032b3b996f2",
       "source": "coursework.json"
     },
     "coursework/miami-university-sta-301/index.md": {
-      "hash": "e07bf13612edaa0741ab008fda2808a8f5a8adf4870c8af366af20e360c4eeff",
+      "hash": "fe7d746a9b6f75b18614acc9e74a22f1e4c33fdc67baefa50daeb0db9467fce3",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-mech-1300/index.md": {
-      "hash": "0f10e8e0426faa059ac83b4961de1dfc1542d38726a2bf505e7e8dbe49558fb0",
+      "hash": "07fd4730959888dcef201534de6bc434726f6dd4e8ea59ea1d58453faad4085d",
       "source": "coursework.json"
     },
     "coursework/miami-university-mth-231/index.md": {
-      "hash": "b7b1e8dea45eea9faec8c19695d7e23520c51336a7d69f1ffcac7c60db9a1e04",
+      "hash": "a3583c51dd22bf222fda007a1fc7aef029a93554839d9a7950d07e7090f1ca5c",
       "source": "coursework.json"
     },
     "coursework/miami-university-phy-111/index.md": {
-      "hash": "8da01c1bba71dba55cfce53dcecea6504465e846375673c9b4b83f423ba951a5",
+      "hash": "832294b70243abc878fc3ebb34dd84f71af7f5fe173c96db566121f77be448ef",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-chem-1010/index.md": {
-      "hash": "3f2051ffbe229d4c2c6a03f7354a3f87f040d9f372c667be9a6cb9873cabbe96",
+      "hash": "fea7358ddd84e684bc7808e3dc99ca8a84559884e5cb9926f6f28ebc3272f51c",
       "source": "coursework.json"
     },
     "coursework/miami-university-ath-390z/index.md": {
-      "hash": "abacd2435d1327468864f85ba88316b35b337aa83e297f0f9aff02bf53be5c7c",
+      "hash": "c2e82bc94807a685aecda120e92d8caa8e66772393a3af0b2d9afd4f781fb465",
       "source": "coursework.json"
     },
     "coursework/miami-university-ent-311/index.md": {
-      "hash": "d69d1784e5d4b42baac214489a66c13bf708ee30808c0656c836758b1f9ad88a",
+      "hash": "8140befac35867925549eef8fce7a279c8a1ea93f58aa01efc2486aab29536ef",
       "source": "coursework.json"
     },
     "coursework/miami-university-ent-401/index.md": {
-      "hash": "0666ff8c52127aecc5eee7b103d26ccfacd61ac3c98a7ea77c5d31e6a35733c5",
+      "hash": "658863171e8fd0669fe3a777beee89aac65a816cbba743e0657b0f5e4d0a3de3",
       "source": "coursework.json"
     },
     "coursework/miami-university-ent-418/index.md": {
-      "hash": "027c9b9ef4009e820262272654166836664b7e84daa32c6330970112755684ea",
+      "hash": "f85b1d6f996e427f4ffd4d8dc9f90e9a123345d712f8ee9f5a49f027d55ac36b",
       "source": "coursework.json"
     },
     "coursework/miami-university-ent-497/index.md": {
-      "hash": "d77215af3e95dff33a12739bc362a0e6b38d29a36e532b7d44403b07f7a0523a",
+      "hash": "3b0eb93a1de6a749d0ac2b82bf5c92aba8ae1a1494dc3386119c6d3caddff62a",
       "source": "coursework.json"
     },
     "coursework/miami-university-ent-402/index.md": {
-      "hash": "0ba01fec585294e1a062fe94430b7eb57fd8c60c4400838f1711f801fa51e493",
+      "hash": "bd78cd54e1784b0278294420673ed76575417a1fd190287c6f0f937037936b27",
       "source": "coursework.json"
     },
     "coursework/miami-university-ent-498/index.md": {
-      "hash": "af4486e693b225b9c22e21f9c63e99025806638d9bd49a90de9134960cad1c04",
+      "hash": "bc9323c70bebc566dcc8c7e6d36e11da851398cba552df35aae426529f8deb38",
       "source": "coursework.json"
     },
     "coursework/university-of-cincinnati-math-2073/index.md": {
-      "hash": "f0e76601d034bbaca9fa52f73b294e59a0d65cae6b5e87538b6d8a484e8f7c8d",
+      "hash": "fc73f31e81102b55f593f542d9dd3866fd4c41b93f45a4f2ced3bcb6c39abb6a",
       "source": "coursework.json"
     },
     "coursework/central-ohio-technical-college-mech-202/index.md": {
-      "hash": "d0deb961693026701ececfecf5efb0fcf5071f718bd8267c4a60f136206c2b66",
+      "hash": "94024e83b51dfa3a84d65d044ec431898ef3444c88361ba56bb41985fea09478",
       "source": "coursework.json"
     },
     "coursework/ohio-university-ee-5003/index.md": {
-      "hash": "6345e4ea7b7a8a9a6e9b2ca8705ad40bf5fec01c8e14659e2e3bc08fc93d9a17",
+      "hash": "11d0b10731059edb5d2c8b4eefa0ec7f3a2bf7417e16c496f7eae16d2bc66344",
       "source": "coursework.json"
     },
     "coursework/ohio-university-ee-6283/index.md": {
-      "hash": "bae6e07be52791249c40cfd96666b724a4809d6a7f5433c67c607834d5608861",
+      "hash": "182b3baa5e346f81d433d8beddfe3acc5017040135a7efe792f3b5d411e1ad41",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-alte-1800/index.md": {
-      "hash": "cc1960ef61001725e68407cfbc1d5ba483ab00a86dcd179fe20cd0bf24c426fb",
+      "hash": "9955ce527eca9312b95c53fe0ef2bfde221b8d5586585afa1efefa5938bc3dc6",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-alte-2200/index.md": {
-      "hash": "bc02c75e75fc9e89ac1b7bba8ca215a8470a4bf9aeecb2cb986f877371c3a756",
+      "hash": "fdbe1df5e42b8f504c419270a8b423076684b228464fbb34b6a1487d73cfb92e",
       "source": "coursework.json"
     },
     "coursework/ohio-university-ee-6033/index.md": {
-      "hash": "05e2acfdf35e5615e021e8eb6732b3ab683125ca4aef71f7c1320a086980024d",
+      "hash": "2724b63d526e9ed6b0603a638c090c03c3e531842ef5b52cd421320b9123b1ec",
       "source": "coursework.json"
     },
     "coursework/ohio-university-ee-5673/index.md": {
-      "hash": "8564e70fb64cb69b361456f8a750961777f1d20ea28e6fe5b5973ca837fa579f",
+      "hash": "7a1fcda1d8baee887d7ccfb3c15a7b7498cc08f83cd37083492d103b824aed3d",
       "source": "coursework.json"
     },
     "coursework/ohio-university-ee-5403/index.md": {
-      "hash": "61b2550fa4b1228697548c3f73b9b4b46bdcd82173f67937ac7fec4fd33f9337",
+      "hash": "895fa93ed8cfef1ca0e05290d514f270f1b20b7e727aacbca4ab337c8ae1d7e0",
       "source": "coursework.json"
     },
     "coursework/ohio-university-ee-6053/index.md": {
-      "hash": "88720bb402c9b056b85396e1bc60f5f4517acd4fffab3720dce57246badc0588",
+      "hash": "267237342abeba8ce1e9650cc0307cab20a428dd9f056537e58a28c96c548a5c",
       "source": "coursework.json"
     },
     "coursework/ohio-university-ee-6063/index.md": {
-      "hash": "fecf064091bd751be300ec2d7bb9422247a23cfce0f1750e60577b2704aa7905",
+      "hash": "b0fba2667262c1526310831126be66e0ca4956970963c1dc30e51c601f3495ea",
       "source": "coursework.json"
     },
     "coursework/ohio-university-ee-6103/index.md": {
-      "hash": "8643e3249d7a9867b93b6ad3374a2d55af99207141a30895262fc3f80e249727",
+      "hash": "bd2599153a4a76e7344ab223d1c96e98dff3a9da008b80a9eb8495e4da05956d",
       "source": "coursework.json"
     },
     "coursework/ohio-university-ee-5313/index.md": {
-      "hash": "b170a2d0dbe9ae3248f1bb9213d88df393e5a1d6abe1ea97449a25ca3527f45a",
+      "hash": "7c27c08227c8a4aa74adce7c9204c1b29805cd3e503565383370df5d0121cdf0",
       "source": "coursework.json"
     },
     "coursework/ohio-university-ee-5853/index.md": {
-      "hash": "f6afafe50c90ad058319e4a7baeaf23434c5616a36aad79609c049891d249c88",
+      "hash": "a267ff349092807f780b88539c9c4d2270d98ca951b77c5b30c03799d52fba1d",
       "source": "coursework.json"
     },
     "coursework/ohio-university-ee-5713/index.md": {
-      "hash": "d892b17587ff61f1b1df149614f57e80a82629e333325fa01b3b962d87ec6433",
+      "hash": "d47df61671ceb2fcdc37e8a89e9f3130ebea72eb3c492670e912ae5991f1ef83",
       "source": "coursework.json"
     },
     "coursework/ohio-university-emgt-6010/index.md": {
-      "hash": "f8ac7b79793f0a65b5d9317e9d74da93638e7e1fa8bd9ed6431562ca764c2fd1",
+      "hash": "18bb429e73d02486e03b042f0e028acc593c5f4d07e8381e3578aff2ba1c13f5",
       "source": "coursework.json"
     },
     "coursework/zane-state-college-eeet-2600/index.md": {
-      "hash": "956d9dbca750902f262322ee5c0cb79870397b756488cc8c5e92403778f09a52",
+      "hash": "70359d315def33325364c056c87aaccb14729e0e630dba126e3e55d759ab180e",
       "source": "coursework.json"
     },
     "employers/ohio-state-university/index.md": {
@@ -574,19 +574,19 @@
       "source": "employment.json"
     },
     "positions/boeing-systems-engineer/index.md": {
-      "hash": "00c4ef878cdf812f6b224fcd84af99c2625100462557430f8b35d33dc0ea66a3",
+      "hash": "05477468c9ae1adc5dce50045d059cb471eb85cc734ef04dde85cf010701a387",
       "source": "employment.json"
     },
     "projects/gyro-balancer-test-station/index.md": {
-      "hash": "e2197eae2bb7209cfbcbb1efca7965f6e09f1049441dc115ca22befb3f712f5f",
+      "hash": "88ca37628ec48f1894b5e8823d1dbf17e09554fb2e21f9c225bcf560e2a95665",
       "source": "projects.json"
     },
     "projects/drift-test-station/index.md": {
-      "hash": "66050c7feb1c027f6a37ed3845706feb2e07f3eaeb4ac7033380764dccecad3b",
+      "hash": "0ba6dc2ed378d46258397d1a8e10b89cfaa46b1a9f6fa0bf9d5be6e2c311a206",
       "source": "projects.json"
     },
     "projects/impedance-test-station/index.md": {
-      "hash": "d1f827e8d3ff7ee97da5c15a9a54a052d8e318a970dfc5198f124fee50c6f04b",
+      "hash": "e2fe278c07d4043d2653fb9d5a0d6409ed51b83ccd0ad69c03aac7eb468c0543",
       "source": "projects.json"
     },
     "projects/utility-mapping-inventory-system/index.md": {
@@ -606,15 +606,15 @@
       "source": "projects.json"
     },
     "projects/industrial-iot-monitoring-system/index.md": {
-      "hash": "01d61e985e56a315f344a3d0b5c7fe650a786d4d466008ceddd718636143fbb7",
+      "hash": "29013dbd7b3d80a8937697671a0d3dbfde093d9140532d58cf2613279b48f898",
       "source": "projects.json"
     },
     "projects/advanced-energy-vehicle/index.md": {
-      "hash": "4ecc7d0b3c0d36df6e1b0968770fabc57e36df464b47cebf6367541f7274dc14",
+      "hash": "9e5612f36501b4271986caad10e9d4876a7fbb666dbaa5d25505c3660db0cf81",
       "source": "projects.json"
     },
     "projects/rv-2sq-robotic-welding-attachment/index.md": {
-      "hash": "86f84bf63b58e84d38cfb29aef912c66ea7d356bd33552e4127886131cc24041",
+      "hash": "044c65f80478cf6b1a2dc12c5011d2a58985251c4ca5b5060c6cfcd23089993e",
       "source": "projects.json"
     },
     "projects/navigation-gps-ins-engineering/index.md": {
@@ -622,19 +622,19 @@
       "source": "projects.json"
     },
     "projects/cpp-sensor-processing-ci/index.md": {
-      "hash": "b0bdffc907a28793d582996825159fd18d879b0263a638606a6f01643c3c976b",
+      "hash": "97d743414fa2b2d370e3020b7e2ae37e486e45448e8287bed7e2ff0d65495a4d",
       "source": "projects.json"
     },
     "projects/trading-card-cataloging-recognition-system/index.md": {
-      "hash": "90e8c0f0589891607cfde854ea54cd9de2a9151839f809ee52b22436004e77e0",
+      "hash": "65993643466d4020a0bcd3289efbd87dda73f2cf691ebdbb6b53601a513b761a",
       "source": "projects.json"
     },
     "projects/custom-aquarium-stand-sump-system/index.md": {
-      "hash": "c5d44979dab2d3d5fff019ab81cdffe089905535c5231d87849ff235a9f6d72b",
+      "hash": "23fdd0ef322b31a0150672e861d1abcb2b8227f396b9c96ea4f4060b6fbfb1c3",
       "source": "projects.json"
     },
     "projects/modular-circuit-handbook/index.md": {
-      "hash": "f761e6df6873c79eefce235c307ce775522313fb896086f430b68fa9b136aa6e",
+      "hash": "860efb52d4b8f3769d5e61d6700533f8b2f8c817381fd0117c10edd086f516a7",
       "source": "projects.json"
     },
     "projects/engineering-reference-website/index.md": {

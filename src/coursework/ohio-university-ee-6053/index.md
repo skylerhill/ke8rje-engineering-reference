@@ -11,5 +11,15 @@ credits: "3"
 term: Spring 2021
 credentials:
   - ohio-university-ms-electrical-engineering
+competencies:
+  - satellite-navigation
+  - navigation-systems
+software:
+  - matlab
+projects:
+  - navigation-gps-ins-engineering
 ---
 
+Theoretical development of spread-spectrum ranging and positioning with space-based transmitters: ephemerides, broadcast signal structure, ranging observables, absolute and relative positioning methodologies, and error source characterization and mitigation, using MATLAB.
+
+*Description adapted from the institution's course catalog at the time of study.*

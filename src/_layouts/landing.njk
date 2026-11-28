@@ -1,31 +1,83 @@
 ---
 layout: base.njk
+bodyClass: page-home
 ---
+{% set ref = collections.all | reference %}
 
-<section class="hero">
-
+<section class="home-intro">
     {{ content | safe }}
 
+    {% set current = ref.currentPositions() %}
+    {% if current.length %}
+    <p class="home-current">
+        <span class="eyebrow">Currently</span>
+        {% for position in current %}
+        {% set employer = ref.one(position, "employer") %}
+        <a href="{{ position.url }}">{{ position.data.title }}</a>{% if employer %}, <a href="{{ employer.url }}">{{ employer.data.title }}</a>{% endif %}
+        <span class="meta">since {{ position.data.start | month }}</span>{% if not loop.last %}; {% endif %}
+        {% endfor %}
+    </p>
+    {% endif %}
+
+    <p class="home-actions">
+        <a class="button" href="/cv/">Curriculum vitae</a>
+        <a class="button button--quiet" href="/employers/">Professional experience</a>
+    </p>
 </section>
 
-<section>
-
-    <h2>Explore</h2>
-
-    <ul>
-
-        <li><a href="/education/">Education</a></li>
-
-        <li><a href="/employers/">Employment</a></li>
-
-        <li><a href="/projects/">Projects</a></li>
-
-        <li><a href="/competencies/">Competencies</a></li>
-
-        <li><a href="/software/">Software</a></li>
-
-        <li><a href="/standards/">Standards</a></li>
-
-    </ul>
-
+<section class="home-sections" aria-labelledby="explore">
+    <h2 id="explore">Explore the reference</h2>
+    <dl class="section-list">
+        {% for section in ref.navSections() %}
+        <div class="section-list__item">
+            <dt><a href="{{ section.url }}">{{ section.label }}</a></dt>
+            <dd>
+                {{ section.description }}
+                <span class="meta">{{ ref.sectionStats(section.key) }}</span>
+            </dd>
+        </div>
+        {% endfor %}
+    </dl>
 </section>
+
+<div class="home-columns">
+
+    <section aria-labelledby="timeline-experience">
+        <h2 id="timeline-experience">Experience</h2>
+        <ol class="timeline">
+            {% for position in ref.list("positions") %}
+            {% set employer = ref.one(position, "employer") %}
+            <li>
+                <span class="timeline__dates">{{ ref.shortDates(position) }}</span>
+                <a href="{{ position.url }}">{{ position.data.title }}</a>
+                {% if employer %}<span class="meta">{{ employer.data.title }}</span>{% endif %}
+            </li>
+            {% endfor %}
+        </ol>
+    </section>
+
+    <section aria-labelledby="timeline-education">
+        <h2 id="timeline-education">Education</h2>
+        <ol class="timeline">
+            {% for credential in ref.list("credentials") %}
+            {% set institution = ref.one(credential, "institution") %}
+            <li>
+                <span class="timeline__dates">{{ ref.shortDates(credential) }}</span>
+                <a href="{{ credential.url }}">{{ credential.data.title }}</a>
+                {% if institution %}<span class="meta">{{ institution.data.title }}</span>{% endif %}
+            </li>
+            {% endfor %}
+        </ol>
+    </section>
+
+</div>
+
+{% set quoted = ref.get("projects", "advanced-energy-vehicle") %}
+{% if quoted %}
+<figure class="pullquote">
+    <blockquote>
+        <p>The performance of an engineered system depends not only on the design of its individual components, but on the interactions among those components when the complete system is integrated and tested.</p>
+    </blockquote>
+    <figcaption>From <a href="{{ quoted.url }}">{{ quoted.data.title }}</a></figcaption>
+</figure>
+{% endif %}

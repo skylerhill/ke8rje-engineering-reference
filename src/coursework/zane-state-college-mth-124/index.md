@@ -13,3 +13,6 @@ credentials:
   - zane-state-college-ats-electro-mechanical-engineering-technology
 ---
 
+Algebra and an introduction to trigonometry: equations and formulas, functions and graphs, right-triangle trigonometry, systems of linear equations, fractional and quadratic equations, radians, and vectors.
+
+*Description adapted from the institution's course catalog at the time of study.*

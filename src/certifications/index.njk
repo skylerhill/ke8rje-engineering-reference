@@ -1,0 +1,24 @@
+---
+title: Certifications
+lede: Professional certifications, with the issuing organization and associated competencies.
+layout: listing.njk
+section: certifications
+permalink: /certifications/
+eleventyExcludeFromCollections: true
+---
+{% set ref = collections.all | reference %}
+
+{% set certifications = ref.list("certifications") %}
+
+{% if certifications.length %}
+<ul class="rel-list">
+    {% for certification in certifications %}
+    <li class="rel rel--dated">
+        <a href="{{ certification.url }}">{{ certification.data.title }}</a>
+        <span class="meta">{{ certification.data.issuer }}{% if certification.data.issued %} · {{ certification.data.issued | month }}{% endif %}</span>
+    </li>
+    {% endfor %}
+</ul>
+{% else %}
+<p>No certifications are documented yet.</p>
+{% endif %}

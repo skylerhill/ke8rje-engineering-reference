@@ -11,3 +11,4 @@ start: 2017-01
 end: 2017-08
 ---
 
+Supplemental coursework at Zane State College during 2017 in industrial materials and introductory chemistry.

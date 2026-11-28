@@ -1,0 +1,12 @@
+---
+title: Engineering Standards
+lede: Military, industry, safety, and accreditation standards referenced in documented engineering work. Listing a standard records that it informed the work; it does not represent a certification of compliance.
+layout: listing.njk
+section: standards
+permalink: /standards/
+eleventyExcludeFromCollections: true
+---
+{% from "components/taxonomy-table.njk" import taxonomyTable %}
+{% set ref = collections.all | reference %}
+
+{{ taxonomyTable(ref.list("standards"), ref, "Projects") }}

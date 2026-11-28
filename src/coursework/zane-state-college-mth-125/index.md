@@ -13,3 +13,6 @@ credentials:
   - zane-state-college-ats-electro-mechanical-engineering-technology
 ---
 
+Trigonometry and advanced algebra: oblique triangles, graphs of trigonometric functions, complex numbers, logarithms, determinants, higher-degree equations and systems, and the analytic geometry of the line, circle, and parabola.
+
+*Description adapted from the institution's course catalog at the time of study.*

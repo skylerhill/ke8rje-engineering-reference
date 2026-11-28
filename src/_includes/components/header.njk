@@ -1,0 +1,10 @@
+<header class="site-header">
+    <div class="site-header__inner">
+        <a class="site-brand" href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>
+            <span class="site-brand__call">{{ site.shortTitle }}</span>
+            <span class="site-brand__name">{{ site.author }}</span>
+            <span class="site-brand__tag">Engineering Reference</span>
+        </a>
+        {% include "components/navigation.njk" %}
+    </div>
+</header>
