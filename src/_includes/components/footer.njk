@@ -6,9 +6,11 @@
         </p>
         <p class="site-footer__links">
             {{ email(site) }}
-            <a href="{{ site.contact.linkedin }}" rel="external">LinkedIn</a>
+            {% for profile in site.profiles %}
+            <a href="{{ profile.url }}" rel="external me">{{ profile.label }}</a>
+            {% endfor %}
             <a href="/cv/">Curriculum Vitae</a>
-            <a href="{{ site.repository }}" rel="external">Source</a>
+            <a href="{{ site.repository }}" rel="external">Site source</a>
         </p>
     </div>
 </footer>

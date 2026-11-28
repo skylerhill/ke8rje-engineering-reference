@@ -292,6 +292,16 @@ body {
     margin-top: var(--space-5);
 }
 
+.profile-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-4);
+    margin-top: var(--space-4);
+    font-family: var(--font-ui);
+    font-size: var(--text-sm);
+}
+
 .glance {
     background: var(--c-bg);
     border: 1px solid var(--c-rule);

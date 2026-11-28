@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#9a4314"/>
+  <path d="M8 16h48M8 32h48M8 48h48M16 8v48M32 8v48M48 8v48" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <text x="32" y="43" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="30" font-weight="700" fill="#ffffff">K8</text>
+</svg>

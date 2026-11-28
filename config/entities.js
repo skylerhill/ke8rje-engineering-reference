@@ -81,7 +81,9 @@ const SECTIONS = {
  * index:    URL of the collection index page
  * sort:     ordering used everywhere the collection is listed ("rank" sorts
  *           by an optional numeric "rank" field, then by title)
- * metadata: scalar front-matter fields shown in the page infobox
+ * metadata: scalar front-matter fields shown in the page infobox; format
+ *           "month" renders YYYY-MM, "url" renders an external link whose
+ *           text is "text" (or the URL's host and path)
  */
 
 const COLLECTIONS = {
@@ -115,7 +117,9 @@ const COLLECTIONS = {
         section: "projects",
         index: "/projects/",
         sort: "title",
-        metadata: []
+        metadata: [
+            { field: "repository", label: "Source code", format: "url" }
+        ]
     },
     competencies: {
         entity: "competency",
@@ -208,8 +212,11 @@ const COLLECTIONS = {
             { field: "examination", label: "Examination" },
             { field: "license_number", label: "License number" },
             { field: "call_sign", label: "Call sign" },
+            { field: "exam_passed", label: "Exam passed", format: "month" },
             { field: "issued", label: "Issued", format: "month" },
-            { field: "status", label: "Status" }
+            { field: "status", label: "Status" },
+            { field: "verification", label: "Verification", format: "url", text: "NCEES result record" },
+            { field: "license_lookup", label: "License lookup", format: "url", text: "State board license search" }
         ]
     },
     publications: {

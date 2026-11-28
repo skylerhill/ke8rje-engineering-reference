@@ -5,6 +5,7 @@ permalink: /projects/engineering-reference-website/
 
 id: engineering-reference-website
 entity: project
+repository: https://github.com/skylerhill/ke8rje-engineering-reference
 competencies:
   - software-engineering
   - continuous-integration

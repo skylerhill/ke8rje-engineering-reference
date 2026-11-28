@@ -25,11 +25,21 @@ module.exports = {
      * number is published.
      */
     contact: {
-        emailUser: "contact",
+        emailUser: "skyler",
         emailDomain: "ke8rje.com",
         linkedin: "https://www.linkedin.com/in/skylerhill/",
         linkedinLabel: "linkedin.com/in/skylerhill"
     },
+
+    /* Public profiles, shown in the header area, footer, and CV. */
+    profiles: [
+        { label: "LinkedIn", url: "https://www.linkedin.com/in/skylerhill/" },
+        { label: "GitHub", url: "https://github.com/skylerhill" },
+        { label: "GitLab", url: "https://gitlab.com/skylerhill" }
+    ],
+
+    /* Canonical address, used for link previews and search metadata. */
+    url: "https://ke8rje.com",
     roles: "Systems Engineer · Electrical Engineer · Educator",
     location: "Central Ohio",
     description:

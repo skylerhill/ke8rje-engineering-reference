@@ -2,6 +2,7 @@
 layout: base.njk
 bodyClass: page-home
 ---
+{% from "components/email.njk" import email %}
 {% set ref = collections.all | reference %}
 {% set current = ref.currentPositions() %}
 {% set license = ref.list("certifications")[0] %}
@@ -20,6 +21,13 @@ bodyClass: page-home
                 <a class="button" href="/cv/">Curriculum vitae</a>
                 <a class="button button--quiet" href="/employers/">Professional experience</a>
             </p>
+
+            <ul class="profile-links">
+                <li>{{ email(site) }}</li>
+                {% for profile in site.profiles %}
+                <li><a href="{{ profile.url }}" rel="external me">{{ profile.label }}</a></li>
+                {% endfor %}
+            </ul>
         </div>
 
         <aside class="glance" aria-labelledby="glance-title">

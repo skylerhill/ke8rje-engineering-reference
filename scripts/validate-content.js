@@ -58,7 +58,7 @@ const LAYOUT_DIRECTORY = path.join(
 
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
-const DATE_FIELDS = ["start", "end", "issued"];
+const DATE_FIELDS = ["start", "end", "issued", "exam_passed"];
 
 const DOCUMENTATION_STATES = ["in-progress"];
 

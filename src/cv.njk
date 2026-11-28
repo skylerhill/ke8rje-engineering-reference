@@ -24,7 +24,10 @@ eleventyExcludeFromCollections: true
         <p class="cv__roles">{{ site.roles }}</p>
         <ul class="cv__contact inline-list">
             <li>{{ email(site) }}</li>
-            <li><a href="{{ site.contact.linkedin }}" rel="external">{{ site.contact.linkedinLabel }}</a></li>
+            <li><a href="{{ site.url }}">{{ site.url | replace("https://", "") }}</a></li>
+            {% for profile in site.profiles %}
+            <li><a href="{{ profile.url }}" rel="external me">{{ profile.url | replace("https://", "") | replace("www.", "") }}</a></li>
+            {% endfor %}
         </ul>
         <p class="cv__note">
             Generated from the <a href="/">{{ site.title }}</a>, where each entry below is documented in full.

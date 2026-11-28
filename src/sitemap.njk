@@ -1,0 +1,16 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+{% set ref = collections.all | reference -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for url in ref.indexUrls() %}
+    <url><loc>{{ site.url }}{{ url }}</loc></url>
+{%- endfor %}
+{%- for item in collections.all %}
+{%- if item.url and item.data.entity %}
+    <url><loc>{{ site.url }}{{ item.url }}</loc></url>
+{%- endif %}
+{%- endfor %}
+</urlset>
