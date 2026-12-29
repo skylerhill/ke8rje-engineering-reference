@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Generic gyroscope in gimbal rings">
+<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#fff" stroke-opacity=".055"/></pattern></defs>
+<rect width="640" height="400" fill="#17324a"/><rect width="640" height="400" fill="url(#g)"/>
+<g fill="none" stroke="#d3e2ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M60 350H580" stroke="#6f93b0" stroke-width="1.5"/><path d="M320 40V345" stroke="#6f93b0" stroke-width="1.5" stroke-dasharray="10 6 2 6"/>
+<path d="M230 350H410L388 326H252Z" fill="#1e4160"/><path d="M320 326V312"/>
+<circle cx="320" cy="190" r="122"/><circle cx="320" cy="190" r="112" stroke="#6f93b0" stroke-width="1.5"/>
+<g transform="rotate(-24 320 190)"><ellipse cx="320" cy="190" rx="98" ry="98" /><ellipse cx="320" cy="190" rx="89" ry="89" stroke="#6f93b0" stroke-width="1.5"/>
+<path d="M320 92V288"/><ellipse cx="320" cy="198" rx="72" ry="20" fill="#1e4160"/><path d="M248 184V198M392 184V198"/><ellipse cx="320" cy="184" rx="72" ry="20" fill="#1e4160" stroke="#f0a46c"/><ellipse cx="320" cy="184" rx="16" ry="5" stroke="#f0a46c"/><path d="M262 172A72 20 0 0 1 356 166" stroke="#f0a46c" stroke-width="4"/></g>
+<circle cx="198" cy="190" r="6" fill="#1e4160"/><circle cx="442" cy="190" r="6" fill="#1e4160"/>
+<path d="M60 110H150M60 150H130M60 190H150M60 230H130M60 270H150" stroke="#6f93b0" stroke-width="1.5"/><path d="M75 90V290" stroke="#6f93b0" stroke-width="1.5"/>
+<path d="M490 190Q500 150 510 190T530 190T550 190T570 190T590 190" stroke="#f0a46c"/><path d="M480 190H600M485 140V240" stroke="#6f93b0" stroke-width="1.5"/>
+</g></svg>

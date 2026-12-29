@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Textbook bridge measurement circuit">
+<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#fff" stroke-opacity=".055"/></pattern></defs>
+<rect width="640" height="400" fill="#17324a"/><rect width="640" height="400" fill="url(#g)"/>
+<g fill="none" stroke="#d3e2ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path transform="translate(320 60) rotate(135.00)" d="M0 0H63.0l6 -10 12 20 12 -20 12 20 12 -20 12 20 6 -10H198.0" /><path transform="translate(320 60) rotate(45.00)" d="M0 0H63.0l6 -10 12 20 12 -20 12 20 12 -20 12 20 6 -10H198.0" /><path transform="translate(180 200) rotate(45.00)" d="M0 0H63.0l6 -10 12 20 12 -20 12 20 12 -20 12 20 6 -10H198.0" /><path transform="translate(460 200) rotate(135.00)" d="M0 0H63.0l6 -10 12 20 12 -20 12 20 12 -20 12 20 6 -10H198.0" stroke="#f0a46c"/>
+<path d="M180 200H288M352 200H460"/><circle cx="320" cy="200" r="32" fill="#1e4160"/><path d="M302 210A20 20 0 0 1 338 210" stroke="#6f93b0" stroke-width="1.5"/><path d="M320 214L331 188" stroke="#f0a46c"/>
+<path d="M320 60V36H80V176M320 340V364H80V224"/><circle cx="80" cy="200" r="24" fill="#1e4160"/><path d="M66 200Q73 182 80 200T94 200" stroke="#f0a46c"/>
+<g fill="#d3e2ee"><circle cx="320" cy="60" r="4"/><circle cx="180" cy="200" r="4"/><circle cx="460" cy="200" r="4"/><circle cx="320" cy="340" r="4"/></g>
+<path d="M500 250V130M500 250H610" stroke="#6f93b0" stroke-width="1.5"/><path d="M506 236C540 230 545 150 560 150S580 230 606 236" stroke="#f0a46c"/>
+</g></svg>

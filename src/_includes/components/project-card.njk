@@ -1,0 +1,21 @@
+{#
+    Featured project card for the home page.
+
+    lead: true for the first, full-width card
+#}
+{% macro projectCard(project, ref, lead) %}
+{% set employer = ref.employerOf(project) %}
+<li class="card{% if lead %} card--lead{% endif %}">
+    {% if project.data.image %}
+    <img class="card__image" src="{{ project.data.image }}" alt="{{ project.data.image_alt }}" width="640" height="400">
+    {% endif %}
+    <div class="card__body">
+        {% if employer %}<p class="eyebrow">{{ employer.data.title }}</p>{% endif %}
+        <h3><a href="{{ project.url }}">{{ project.data.title }}</a></h3>
+        {% if project.data.highlight %}
+        <p class="highlight"><strong>{{ project.data.highlight.value }}</strong> {{ project.data.highlight.label }}</p>
+        {% endif %}
+        <p class="card__text">{{ project.data.tagline or ref.summary(project) }}</p>
+    </div>
+</li>
+{% endmacro %}

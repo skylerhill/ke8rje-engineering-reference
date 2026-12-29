@@ -1,12 +1,13 @@
 {#
-    Primary navigation. Sections whose collections are all empty are
-    omitted. The active section is marked with aria-current.
+    Primary navigation: the sections marked "primary" in config/entities.js,
+    then Reference (everything else) and the CV. The active section is
+    marked with aria-current.
 
     Expects: ref, activeSection, page
 #}
 <nav class="site-nav" aria-label="Primary">
     <ul>
-        {% for section in ref.navSections() %}
+        {% for section in ref.primarySections() %}
         <li>
             <a href="{{ section.url }}"
                {%- if section.key == activeSection %} aria-current="{{ 'page' if page.url == section.url else 'true' }}"{% endif %}>
@@ -14,6 +15,9 @@
             </a>
         </li>
         {% endfor %}
+        <li>
+            <a href="/reference/"{% if ref.inReference(activeSection) %} aria-current="{{ 'page' if page.url == '/reference/' else 'true' }}"{% endif %}>Reference</a>
+        </li>
         <li class="site-nav__cv">
             <a href="/cv/"{% if page.url == "/cv/" %} aria-current="page"{% endif %}>CV</a>
         </li>

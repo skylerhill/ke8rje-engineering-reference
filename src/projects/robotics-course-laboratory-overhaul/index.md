@@ -16,6 +16,10 @@ competencies:
   - technical-leadership
 standards:
   - abet-etac
+featured: 4
+tagline: "Modernized a college robotics course and lab around industrial equipment that students program and troubleshoot themselves."
+image: /assets/images/projects/robot-cell.svg
+image_alt: "Generic drawing of a robot arm above a small conveyor"
 ---
 
 Modernization of robotics curriculum and laboratory resources to improve the technical capability, relevance, and hands-on experience of the engineering technology program. The project combined curriculum development with evaluation, selection, planning, and implementation of industrial robotics equipment and supporting laboratory resources.

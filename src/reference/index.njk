@@ -1,0 +1,12 @@
+---
+title: Reference
+lede: Every employer, position, project, course, competency, and publication on this site is connected. Start anywhere and follow the links to see how one piece of work relates to the rest.
+layout: listing.njk
+section: reference
+permalink: /reference/
+eleventyExcludeFromCollections: true
+---
+{% from "components/section-tiles.njk" import sectionTiles %}
+{% set ref = collections.all | reference %}
+
+{{ sectionTiles(ref.referenceSections(), ref) }}

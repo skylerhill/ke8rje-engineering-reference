@@ -34,6 +34,10 @@ standards:
   - mil-hdbk-808
   - nfpa-70
   - nfpa-79
+featured: 2
+tagline: "Redesigned the precision signal conditioning behind a legacy measurement station, from schematic to verified hardware."
+image: /assets/images/projects/impedance-bridge.svg
+image_alt: "Generic drawing of a textbook bridge measurement circuit"
 ---
 
 Modernization of a legacy impedance test station requiring reconstruction of existing circuitry, development of replacement electrical hardware, and verification that the modernized system preserved the required measurement performance. A significant portion of the effort involved the design, analysis, and troubleshooting of [precision signal-conditioning circuitry](/competencies/signal-conditioning/).

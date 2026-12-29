@@ -91,6 +91,9 @@ validation, and verification pick it up without template changes.
 - Dates use `YYYY-MM`. An ongoing role omits `end` (or uses `end: Present`).
 - `documentation: in-progress` with an optional `planned_topics` list marks a
   page whose write-up is not finished; readers see a short notice.
+- Projects: `featured` (1, 2, 3…) puts a project on the home page in that
+  order. `tagline`, `image`, `image_alt`, and `highlight` (`value` and
+  `label`) fill its card and the top of its page.
 - Publications: `authors` (list), `venue`, `year`, `pages`, `doi`.
 - Certifications: `issuer`, `issued`.
 

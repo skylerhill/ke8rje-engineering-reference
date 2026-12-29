@@ -22,18 +22,23 @@
  * Top-level sections shown in the site header. Several collections can share
  * one section; for example, Education contains institutions, credentials,
  * non-degree studies, and coursework.
+ *
+ * Sections marked "primary" have their own item in the header. The rest are
+ * gathered on the /reference/ page, under the header's Reference item.
  */
 
 const SECTIONS = {
-    experience: {
-        label: "Experience",
-        url: "/employers/",
-        description: "Employers and positions, from technical support through faculty leadership and aerospace systems engineering."
-    },
     projects: {
         label: "Projects",
         url: "/projects/",
+        primary: true,
         description: "Professional, academic, research, and independent engineering projects, each documented in detail."
+    },
+    experience: {
+        label: "Experience",
+        url: "/employers/",
+        primary: true,
+        description: "Employers and positions, from technical support through faculty leadership and aerospace systems engineering."
     },
     competencies: {
         label: "Competencies",
@@ -43,6 +48,7 @@ const SECTIONS = {
     education: {
         label: "Education",
         url: "/education/",
+        primary: true,
         description: "Degrees, a graduate certificate, non-degree study, and the complete coursework record."
     },
     publications: {

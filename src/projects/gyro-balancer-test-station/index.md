@@ -31,6 +31,13 @@ standards:
   - mil-hdbk-808
   - nfpa-70
   - nfpa-79
+featured: 1
+tagline: "Replaced an aging analog station with digital acquisition and control, without changing how it behaves for the equipment under test."
+image: /assets/images/projects/gyroscope.svg
+image_alt: "Generic drawing of a gyroscope in gimbal rings"
+highlight:
+  value: "20 min → 10 s"
+  label: per balancing measurement
 ---
 
 Modernization of a legacy electrical test station used for precision gyro balancing operations. The project replaced an aging analog implementation with a modern digital automated test architecture while preserving the required behavior and interfaces of the legacy system.

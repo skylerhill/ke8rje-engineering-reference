@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Generic six-axis robot arm in a teaching cell">
+<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#fff" stroke-opacity=".055"/></pattern></defs>
+<rect width="640" height="400" fill="#17324a"/><rect width="640" height="400" fill="url(#g)"/>
+<g fill="none" stroke="#d3e2ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M50 350H590"/><path d="M150 350V322H270V350" fill="#1e4160"/><rect x="172" y="292" width="76" height="30" rx="4" fill="#1e4160"/>
+<path d="M188 262L228 132L262 142L236 276Z" fill="#1e4160"/><path d="M246 116L396 92L402 124L254 158Z" fill="#1e4160"/>
+<circle cx="211" cy="268" r="28" fill="#1e4160"/><circle cx="211" cy="268" r="10" stroke="#f0a46c"/><circle cx="245" cy="136" r="26" fill="#1e4160"/><circle cx="245" cy="136" r="9" stroke="#f0a46c"/>
+<circle cx="404" cy="108" r="19" fill="#1e4160"/><circle cx="404" cy="108" r="6" stroke="#f0a46c"/><path d="M394 126V164H414V126M384 164H424M388 164V190M420 164V190" />
+<rect x="386" y="194" width="36" height="32" fill="#1e4160" stroke="#f0a46c"/><path d="M404 236V262" stroke="#f0a46c" stroke-dasharray="4 7"/>
+<rect x="330" y="274" width="230" height="22" rx="11" fill="#1e4160"/><circle cx="341" cy="285" r="4"/><circle cx="395" cy="285" r="4"/><circle cx="450" cy="285" r="4"/><circle cx="505" cy="285" r="4"/><circle cx="549" cy="285" r="4"/><path d="M360 296V350M530 296V350"/>
+<rect x="470" y="242" width="36" height="32" fill="#1e4160"/><path d="M70 350V60M70 100H120M70 60H120V350" stroke="#6f93b0" stroke-width="1.5"/><path d="M250 60A110 110 0 0 1 440 60" stroke="#6f93b0" stroke-width="1.5" stroke-dasharray="6 6"/>
+</g></svg>

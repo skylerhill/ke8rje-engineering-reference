@@ -1,0 +1,18 @@
+{#
+    Tiles linking to site sections.
+
+    sections: from ref.navSections(), primarySections(), or referenceSections()
+#}
+{% macro sectionTiles(sections, ref) %}
+<ul class="tiles">
+    {% for section in sections %}
+    <li>
+        <a class="tile" href="{{ section.url }}">
+            <span class="tile__label">{{ section.label }}</span>
+            <span class="tile__text">{{ section.description }}</span>
+            <span class="tile__meta">{{ ref.sectionStats(section.key) }}</span>
+        </a>
+    </li>
+    {% endfor %}
+</ul>
+{% endmacro %}
