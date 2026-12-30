@@ -19,6 +19,8 @@ Manufacturing test connects design, production and quality. It defines how each 
 
 The role covers acceptance test procedures for safety-of-flight systems, test equipment and automation, analysis of results and failures, and training the technicians who carry out the tests.
 
+I support hardware-in-the-loop ground testing, where simulated flight inputs exercise flight-critical and mission-critical procedures run by the aircraft's onboard computers.
+
 ## How It Connects to Earlier Work
 
 At [Boeing](/employers/boeing/) I developed new [automated test equipment](/competencies/automated-test-equipment/) for defense systems already in service. Here, I apply the same discipline to a new aircraft in production.
