@@ -128,7 +128,7 @@ Fix 4 changed the chart, not the position. Until the third fix, the reference st
 
 ## The Result
 
-<figure><img src="/assets/images/projects/differential-gps-error.svg" alt="Position error over 30 minutes. One receiver alone stays near 5 meters, with one brief spike to 9 meters. With the reference station the error stays below 0.7 meters." width="880" height="376" loading="lazy"><figcaption class="caption">Distance from the surveyed location, using the corrected code. The spike is a satellite coming into view.</figcaption></figure>
+<figure><img src="/assets/images/projects/differential-gps-error.svg" alt="Position error over 30 minutes. One receiver alone stays near 5 meters, with one brief spike to 9 meters. With the reference station the error stays below 0.7 meters." width="880" height="376" loading="lazy"><figcaption class="caption">Distance from the surveyed location, using the corrected code. The spike is a satellite coming into view. The first 10 seconds, while the program starts up, are left out.</figcaption></figure>
 
 One receiver alone was typically off by 5.1 meters, almost all of it in height. With the reference station, the error stayed under 0.7 meters for the full 30 minutes.
 
