@@ -22,7 +22,7 @@ Boeing's site in Heath, Ohio repairs guidance systems, including the Minuteman I
 
 The test equipment was mission-critical, and much of its hardware was obsolete or increasingly difficult to support. Replacing it meant designing modern systems that met the same electrical and functional requirements, then proving that they did.
 
-I worked in both systems and electrical engineering, from requirements and design through integration and [verification](/competencies/verification-validation/). On the [Impedance Test Station](/projects/impedance-test-station/), I was also the project lead.
+I worked in both systems and electrical engineering, from requirements and design through integration and [verification](/competencies/verification-validation/). I was the lead engineer on the [Impedance Test Station](/projects/impedance-test-station/), and led the other two projects below for a time.
 
 ## Selected Projects
 
