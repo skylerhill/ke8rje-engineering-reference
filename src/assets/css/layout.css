@@ -31,9 +31,11 @@ body {
     color: var(--c-band-text);
 }
 
-.site-header a:hover,
-.site-footer a:hover {
-    color: var(--c-band-accent);
+@media (hover: hover) {
+    .site-header a:hover,
+    .site-footer a:hover {
+        color: var(--c-band-accent);
+    }
 }
 
 .site-header a:focus-visible,

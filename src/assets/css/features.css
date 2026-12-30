@@ -113,8 +113,10 @@ figure .caption {
     color: var(--c-band-text);
 }
 
-.facts a:hover {
-    color: var(--c-band-accent);
+@media (hover: hover) {
+    .facts a:hover {
+        color: var(--c-band-accent);
+    }
 }
 
 @media (min-width: 52rem) {

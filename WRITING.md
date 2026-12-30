@@ -12,6 +12,12 @@ How pages on this site should sound. Follow it for every new page and edit.
   term when it is the right one, and explain it if a reader may not know it.
 - Short sentences and short paragraphs. Vary them.
 
+## Capitals
+
+- Section headings: first word only ("The challenge").
+- Names keep their capitals everywhere: projects, job titles and degrees
+  ("Drift Test Station").
+
 ## Credit
 
 - Lead with what was designed, led, solved or proven, then the result.

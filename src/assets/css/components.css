@@ -272,10 +272,12 @@
     transition: border-color 0.15s ease, transform 0.15s ease;
 }
 
-.tile:hover {
-    color: var(--c-text);
-    border-color: var(--c-accent);
-    transform: translateY(-2px);
+@media (hover: hover) {
+    .tile:hover {
+        color: var(--c-text);
+        border-color: var(--c-accent);
+        transform: translateY(-2px);
+    }
 }
 
 .tile__label {
@@ -340,10 +342,12 @@
     cursor: pointer;
 }
 
-.button:hover {
-    color: var(--c-surface);
-    background: var(--c-link-hover);
-    border-color: var(--c-link-hover);
+@media (hover: hover) {
+    .button:hover {
+        color: var(--c-surface);
+        background: var(--c-link-hover);
+        border-color: var(--c-link-hover);
+    }
 }
 
 .button--quiet,
@@ -353,10 +357,12 @@
     border-color: var(--c-rule-strong);
 }
 
-.button--quiet:hover {
-    color: var(--c-text);
-    background: var(--c-panel);
-    border-color: var(--c-rule-strong);
+@media (hover: hover) {
+    .button--quiet:hover {
+        color: var(--c-text);
+        background: var(--c-panel);
+        border-color: var(--c-rule-strong);
+    }
 }
 
 /* Notices and references */
