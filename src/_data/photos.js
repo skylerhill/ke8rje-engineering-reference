@@ -89,12 +89,12 @@ module.exports = {
         "license": "",
         "licenseUrl": ""
     },
-    "robot-controller": {
-        "src": "/assets/images/photos/robot-controller.jpg",
+    "control-module": {
+        "src": "/assets/images/photos/control-module.jpg",
         "width": 1400,
-        "height": 835,
-        "alt": "A robot controller front panel with a red display reading P.DEMO, start and stop buttons, a mode key and a red emergency stop",
-        "caption": "The robot controller in the Zane State lab, December 2018. My photo.",
+        "height": 934,
+        "alt": "Skyler Hill holding a circuit card at a wall of electrical control panels while a student in safety glasses watches",
+        "caption": "With a student in the Drop In Control Module, a donated electrical control house used as a classroom. Photo from Zane State College.",
         "credit": "",
         "license": "",
         "licenseUrl": ""

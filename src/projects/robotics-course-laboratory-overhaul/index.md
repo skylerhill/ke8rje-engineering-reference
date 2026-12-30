@@ -68,13 +68,22 @@ The tool on the end can be changed, which changes what the robot can do. A gripp
 </figure>
 </div>
 
-The teach pendant moves the robot by hand and runs programs a step at a time. The gripper and the suction cup both run on compressed air, which is filtered and regulated at the wall.
+The teach pendant moves the robot by hand and runs programs a step at a time. The controller runs the finished program.
 
 <div class="photo-row photo-row--pendant">
 <figure>
 <img src="/assets/images/photos/robot-pendant.jpg" alt="A handheld teach pendant with axis keys, a small screen, an enable key and a red emergency stop" width="880" height="1100" loading="lazy">
 <figcaption class="caption">Teach pendant.</figcaption>
 </figure>
+<figure>
+<img src="/assets/images/photos/robot-controller.jpg" alt="A robot controller front panel with a red display reading P.DEMO, start and stop buttons, a mode key and a red emergency stop" width="1400" height="835" loading="lazy">
+<figcaption class="caption">Robot controller, with a demo program loaded.</figcaption>
+</figure>
+</div>
+
+The gripper and the suction cup both run on compressed air, which is filtered and regulated at the wall.
+
+<div class="photo-row">
 <figure>
 <img src="/assets/images/photos/robot-air-supply.jpg" alt="Copper air piping on a blue wall with a shutoff valve, filter, pressure regulator and gauge, feeding two black hoses" width="1360" height="800" loading="lazy">
 <figcaption class="caption">Shutoff, filter and regulator for the air supply.</figcaption>
