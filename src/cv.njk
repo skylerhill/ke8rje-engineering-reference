@@ -136,7 +136,7 @@ eleventyExcludeFromCollections: true
     {% for group in ref.projectGroups() %}
     {% if group.key != "professional" %}
     <section class="cv__section" aria-labelledby="cv-{{ group.key }}">
-        <h2 id="cv-{{ group.key }}">{{ group.label }} Projects</h2>
+        <h2 id="cv-{{ group.key }}">{{ group.label }}{% if group.key != "additional" %} Projects{% endif %}</h2>
         <ul class="cv-projects">
             {% for project in group.items %}
             {% set institution = ref.one(project, "institution") %}
