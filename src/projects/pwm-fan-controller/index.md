@@ -13,7 +13,7 @@ brief:
   - label: Problem
     text: My indoor greenhouse needed cooling fans with adjustable speed, without a power brick for each one.
   - label: What I did
-    text: Designed, assembled and soldered a small 555-timer board that runs two PC fans from one supply.
+    text: Designed, assembled and soldered a small 556-timer board that runs two PC fans from one supply.
   - label: What I'd change
     text: The voltage converter. It was cheap, and it was noisy.
 ---
@@ -24,7 +24,7 @@ A small circuit board that runs two PC fans from a single power brick and sets t
 
 ## How it works
 
-A 555 timer makes the PWM signal that sets the fan speed, and the potentiometer adjusts it. Both fans share one power brick.
+A 556 chip (two 555 timers in one package) makes the PWM signal that sets the fan speed, and the potentiometer adjusts it. Both fans share one power brick.
 
 ## What went wrong
 
