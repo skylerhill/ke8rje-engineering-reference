@@ -35,7 +35,7 @@ The worst case for any message is waiting for the longest less urgent message to
 
 For the message already on the bus, I used how often it repeats instead of how long it takes to send. I also counted waiting time over the whole deadline, when only the time actually spent waiting matters.
 
-The errors went both ways. The slowest message looked like it took 848 milliseconds when the answer is 22. The most urgent ones looked faster than they are, which is the dangerous direction.
+The errors went both ways. The least urgent message looked like it took 848 milliseconds when the answer is 22. The most urgent ones looked faster than they are, which is the dangerous direction.
 
 ## The Answer
 
