@@ -33,6 +33,8 @@ How pages on this site should sound. Follow it for every new page and edit.
 
 ## Photos
 
+End every caption with a period, including the photo credit.
+
 Set `photo` in a page's front matter to a name from `src/_data/photos.js`.
 The robot photo, `robot-placeholder`, is a stand-in until there are photos of
 the Zane State lab.
