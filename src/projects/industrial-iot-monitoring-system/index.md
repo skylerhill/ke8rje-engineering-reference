@@ -79,11 +79,19 @@ A needle takes time to move too, so it couldn't show the exact peak, but it let 
 
 **The clear box wasn't clear to infrared.** The polycarbonate enclosure appeared to block the infrared light the temperature sensor needed. A material you can see through can still stop the longer wavelengths that heat gives off. I researched plastics that let them pass, and polyethylene looked like the best choice.
 
-**The temperature sensor saw too much.** It reads the average of everything in its view. Beyond about six inches, that included whatever was around the machine. We got a sensor with a narrower view to try, and proposed a copper tube to block the rest.
+**The temperature sensor saw too much.** The infrared sensor talked to our boards, but its reading barely changed unless I put a finger right next to it. We suspected a bad sensor, the wiring and the drivers. Then we asked about the target: was it too close, too far, too bright, too dark or too shiny?
+
+The sensor was doing what it was built to do. It has no lens, so it takes in everything in front of it, a full half-sphere. A 6-inch target 6 inches away fills only about a fifth of what it senses. At 2 feet, that drops below 2 percent, and the rest is the room.
+
+We needed to narrow the view without starving the sensor of light. We bought a sensor with a narrower view to try, and we experimented with small copper tubing, because copper reflects infrared. None of this made it into the finished boxes before our deadline, so our report recommended a lens or a tube as the next step.
+
+I don't remember how much the tubing helped, so I went back and checked the idea. It's sound, with limits. A shiny tube narrows the view some, because light coming in at steep angles bounces more and loses a little each time. A black tube narrows it more but passes less light.
+
+The copper also has to stay clean, since tarnished copper absorbs most infrared, and it has to stay close to the sensor's own temperature, or the sensor reads the tube. If I picked this up again, I would test it against a target of known temperature, with and without the tube.
 
 **The radio struggled indoors.** At the Kellogg's plant, block walls and winding corridors got in its way. We hadn't tried higher power or slower, longer-range settings yet, so our report recommended testing those next.
 
-We solved the first two. For the other three, we found the cause or a likely one and proposed what to try, but the project ended before we could prove a fix.
+We solved the first two. For the other three, we found the cause or a likely one, but the project ended before a fix was finished and proven.
 
 ## Can You Trust the Reading?
 
