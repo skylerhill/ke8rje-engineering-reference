@@ -115,6 +115,10 @@ Because the surveyed location is the zero point, `xhat` is the error. Column 1 i
 
 This is the mistake that hid the others. The chart showed tens of meters when the real error was more than 90 kilometers. Checking against the surveyed location first would have made that obvious.
 
+### Smaller Chart Fixes
+
+Going through the other charts turned up a few labeling mistakes. The sky plot gave elevation in meters instead of degrees, and one legend matched the wrong lines to the satellites. Three charts were also scaled for the old errors, so the corrected results looked like flat lines until the axes were tightened.
+
 ## What Each Fix Did
 
 | Version | Typical error |
@@ -131,6 +135,12 @@ Fix 4 changed the chart, not the position. Until the third fix, the reference st
 <figure><img src="/assets/images/projects/differential-gps-error.svg" alt="Position error over 30 minutes. One receiver alone stays near 5 meters, with one brief spike to 9 meters. With the reference station the error stays below 0.7 meters." width="880" height="376" loading="lazy"><figcaption class="caption">Distance from the surveyed location, using the corrected code. The spike is a satellite coming into view. The first 10 seconds, while the program starts up, are left out.</figcaption></figure>
 
 One receiver alone was typically off by 5.1 meters, almost all of it in height. With the reference station, the error stayed under 0.7 meters for the full 30 minutes.
+
+<figure><img src="/assets/images/projects/differential-gps-directions.svg" alt="Six charts of east, north and up error over 30 minutes. With one receiver alone, east and north stay near zero and up stays near minus 5 meters. With the reference station, all three stay near zero." width="880" height="505" loading="lazy"><figcaption class="caption">The same results by direction. One receiver alone reads about 5 meters too low. The reference station removes that.</figcaption></figure>
+
+The numbers were checked two ways. The corrected code was run in GNU Octave, a free program that runs MATLAB code, and a separate calculation in Python gave the same 5.1 and 0.3 meters.
+
+All 17 charts from the corrected code are in [this PDF](/assets/files/differential-gps-figures.pdf).
 
 The receivers were very close together, which is the best case. The benefit shrinks as they move apart.
 
