@@ -14,7 +14,7 @@ standards:
 photo: missile-gallery
 ---
 
-I designed mission-critical electrical test systems for guidance and control hardware, and advanced from individual contributor to project lead. I worked as both a systems engineer and an electrical engineer, and led a team of three engineers and two technicians.
+I designed mission-critical electrical test systems for guidance and control hardware, and advanced from individual contributor to project lead. I worked as both a systems engineer and an electrical engineer, and led project teams of engineers and technicians.
 
 ## Scope
 
@@ -24,7 +24,7 @@ These systems replaced mission-critical test equipment whose hardware was obsole
 
 ## Project leadership
 
-As project lead, I assigned and reviewed the team's work, made project-level technical decisions, and mentored engineers early in their careers.
+As project lead, I assigned and reviewed each team's work, made project-level technical decisions, and mentored engineers early in their careers.
 
 I was the primary presenter at engineering review boards and at preliminary, critical, test readiness and technical design reviews. I also led peer reviews and followed their findings through to agreement.
 

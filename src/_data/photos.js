@@ -123,8 +123,8 @@ module.exports = {
         "src": "/assets/images/photos/missile-gallery.jpg",
         "width": 1203,
         "height": 660,
-        "alt": "Tall missiles standing upright in a dark museum gallery",
-        "caption": "The missile gallery at the National Museum of the U.S. Air Force in Dayton. My photo.",
+        "alt": "A Minuteman III missile with a green band, standing between other tall missiles in a dark museum gallery",
+        "caption": "A Minuteman III, with the green band, at the National Museum of the U.S. Air Force in Dayton. My photo.",
         "credit": "",
         "license": "",
         "licenseUrl": ""

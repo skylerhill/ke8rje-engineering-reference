@@ -45,13 +45,13 @@ brief:
     text: "Holding accuracy against noise, loading and interference across the whole station."
 ---
 
-A new electrical design for a precision impedance test station. I led the project and designed its [signal-conditioning](/competencies/signal-conditioning/) assembly, the analog circuitry that sets the accuracy of the signals the test depends on.
+A new electrical design for a precision impedance test station. I led the project, with a team of four engineers, and designed its [signal-conditioning](/competencies/signal-conditioning/) assembly, the analog circuitry that sets the accuracy of the signals the test depends on.
 
 ## Background
 
 **The product:** a precision inertial assembly that helps the Minuteman III guidance system hold an accurate heading before launch. It does its job while the missile waits on alert, so it has to stay accurate for long stretches of time.
 
-**What was tested:** the assembly's electrical behavior. Hardware like this depends on its electrical parts as much as its mechanical ones. An impedance measurement can show a problem in a coil, winding or connection without taking the assembly apart. That only works if the station is more accurate than the hardware it checks.
+**What was tested:** the electronic level sensors inside it. They do the job of a carpenter's bubble level, but they report tilt as an electrical signal. Tilt changes the sensor's impedance, so an accurate impedance measurement shows whether the sensor can be trusted. A small error in the station would look like a tilt that isn't there.
 
 ## The challenge
 

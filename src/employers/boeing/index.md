@@ -22,7 +22,7 @@ Boeing's site in Heath, Ohio repairs guidance systems, including the Minuteman I
 
 The test equipment was mission-critical, and much of its hardware was obsolete or increasingly difficult to support. Replacing it meant designing modern systems that met the same electrical and functional requirements, then proving that they did.
 
-I led a team of three engineers and two technicians, and worked in both systems and electrical engineering, from requirements and design through integration and [verification](/competencies/verification-validation/).
+I led project teams of engineers and technicians, and worked in both systems and electrical engineering, from requirements and design through integration and [verification](/competencies/verification-validation/).
 
 ## Selected projects
 
