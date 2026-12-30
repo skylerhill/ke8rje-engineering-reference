@@ -209,6 +209,45 @@ figure .caption {
     }
 }
 
+.snapshots {
+    display: grid;
+    gap: 2.5rem;
+    margin-bottom: 3.5rem;
+}
+
+.snapshots img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.snapshots h3 {
+    margin-top: 1rem;
+}
+
+.snapshots p {
+    margin-top: var(--space-2);
+}
+
+@media (min-width: 40rem) {
+    .snapshots {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 64rem) {
+    .snapshots article {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+        align-items: start;
+    }
+
+    .snapshots h3 {
+        margin-top: 0;
+    }
+}
+
 .asides {
     list-style: none;
     display: grid;
