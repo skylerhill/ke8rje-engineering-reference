@@ -75,4 +75,4 @@ Verification covered the electrical outputs, signal conditioning, interfaces and
 
 ## My Role
 
-Project lead. I started as an individual contributor and moved into the lead role. My engineering work covered circuit analysis, requirements, analog and signal-conditioning design, component selection, EMI/EMC analysis, integration, troubleshooting, verification and engineering documentation.
+Lead engineer. I started as an individual contributor and moved into the lead role. My engineering work covered circuit analysis, requirements, analog and signal-conditioning design, component selection, EMI/EMC analysis, integration, troubleshooting, verification and engineering documentation.

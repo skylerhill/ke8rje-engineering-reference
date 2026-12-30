@@ -1,5 +1,5 @@
 ---
-title: Systems Engineer / Project Lead
+title: Systems Engineer
 layout: entity
 permalink: /positions/boeing-systems-engineer/
 
@@ -14,7 +14,7 @@ standards:
 photo: missile-gallery
 ---
 
-I designed mission-critical electrical test systems for guidance and control hardware, and advanced from individual contributor to project lead. I worked as both a systems engineer and an electrical engineer, and led project teams of engineers and technicians.
+I designed mission-critical electrical test systems for guidance and control hardware. I worked as both a systems engineer and an electrical engineer, and was the lead engineer on one of the projects.
 
 ## Scope
 
@@ -24,9 +24,11 @@ These systems replaced mission-critical test equipment whose hardware was obsole
 
 ## Project Leadership
 
-As project lead, I assigned and reviewed each team's work, made project-level technical decisions, and mentored engineers early in their careers.
+I was the lead engineer on the [Impedance Test Station](/projects/impedance-test-station/), on a team of four. I started as an individual contributor and moved into the lead role. I also led the gyro balancer and drift station projects for a time.
 
-I was the primary presenter at engineering review boards and at preliminary, critical, test readiness and technical design reviews. I also led peer reviews and followed their findings through to agreement.
+As a lead, I assigned and reviewed the team's work, made project-level technical decisions, and mentored engineers early in their careers.
+
+On each project, I was a primary presenter at engineering review boards and at preliminary, critical, test readiness and technical design reviews. I also led peer reviews and followed their findings through to agreement.
 
 For suppliers, I wrote the statements of work and served as the technical authority for accepting deliverables, corrective actions, onsite checkout and hardware selection.
 
