@@ -9,7 +9,7 @@ location: "Zanesville, Ohio"
 start: 2022-08
 end: 2023-06
 employer: zane-state-college
-photo: robot-placeholder
+photo: robot-controller
 ---
 
 I directed the engineering technology programs at Zane State and continued to teach in them. I was responsible for curriculum, labs, budgets, program assessment, accreditation work and industry collaboration.

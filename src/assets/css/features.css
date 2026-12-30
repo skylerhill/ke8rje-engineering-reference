@@ -406,6 +406,41 @@ figure .caption {
     }
 }
 
+/* Photos inside a page's text */
+.photo-row {
+    display: grid;
+    gap: 1.25rem;
+    margin: 1.75rem 0;
+}
+
+.photo-row.photo-row figure {
+    margin: 0;
+}
+
+.photo-row--three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.photo-row img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* A 4:5 photo beside a 17:10 one, at the same height */
+.photo-row--pendant {
+    grid-template-columns: minmax(0, 8fr) minmax(0, 17fr);
+    gap: 0.75rem;
+}
+
+@media (min-width: 34rem) {
+    .photo-row--three,
+    .photo-row--pendant {
+        gap: 1.25rem;
+    }
+}
+
 .asides {
     list-style: none;
     display: grid;

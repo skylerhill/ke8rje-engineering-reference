@@ -23,7 +23,7 @@ brief:
     text: "Compared and chose equipment, planned the lab and updated the course."
   - label: The Balance
     text: "Capability, safety, cost, floor space and how useful it was for teaching."
-photo: robot-placeholder
+photo: robot-arm
 ---
 
 A modernized robotics course and lab for Zane State. I evaluated and selected the industrial equipment, planned the lab, and developed the course around it.
@@ -39,6 +39,47 @@ A robot is only part of a teaching lab. The controller, the programming software
 ## The Course
 
 The labs tie the theory to a real robot. Students program it, configure it, test it, and troubleshoot what doesn't work.
+
+## The Robot Cell
+
+These photos are from December 2018. The robot is a Mitsubishi SCARA, a type built for fast pick-and-place work. It sits inside a clear guarded enclosure with a conveyor, a machine vision camera and its own pneumatic valves.
+
+<div class="photo-row">
+<figure>
+<img src="/assets/images/photos/robot-cell.jpg" alt="A white robot arm carrying a plate of pneumatic valves, blue air lines and a terminal strip, beside a conveyor and a yellow machine vision camera" width="1400" height="1114" loading="lazy">
+<figcaption class="caption">The cell, with the camera on the left, the conveyor below it, and the valves mounted on the arm.</figcaption>
+</figure>
+</div>
+
+The tool on the end can be changed, which changes what the robot can do. A gripper picks up parts by their edges, and a suction cup lifts flat ones. With a pen fitted, the robot draws its path on paper, so a mistake in the program is easy to see.
+
+<div class="photo-row photo-row--three">
+<figure>
+<img src="/assets/images/photos/robot-gripper.jpg" alt="A cylindrical three-jaw pneumatic gripper with two blue air lines" width="880" height="1099" loading="lazy">
+<figcaption class="caption">Three-jaw pneumatic gripper.</figcaption>
+</figure>
+<figure>
+<img src="/assets/images/photos/robot-suction-cup.jpg" alt="A small black suction cup on the end of the robot shaft" width="880" height="1100" loading="lazy">
+<figcaption class="caption">Suction cup.</figcaption>
+</figure>
+<figure>
+<img src="/assets/images/photos/robot-pen.jpg" alt="A ballpoint pen held in a wooden dowel that is fastened to the robot shaft with a hose clamp" width="880" height="1100" loading="lazy">
+<figcaption class="caption">Pen in a wooden holder.</figcaption>
+</figure>
+</div>
+
+The teach pendant moves the robot by hand and runs programs a step at a time. The gripper and the suction cup both run on compressed air, which is filtered and regulated at the wall.
+
+<div class="photo-row photo-row--pendant">
+<figure>
+<img src="/assets/images/photos/robot-pendant.jpg" alt="A handheld teach pendant with axis keys, a small screen, an enable key and a red emergency stop" width="880" height="1100" loading="lazy">
+<figcaption class="caption">Teach pendant.</figcaption>
+</figure>
+<figure>
+<img src="/assets/images/photos/robot-air-supply.jpg" alt="Copper air piping on a blue wall with a shutoff valve, filter, pressure regulator and gauge, feeding two black hoses" width="1360" height="800" loading="lazy">
+<figcaption class="caption">Shutoff, filter and regulator for the air supply.</figcaption>
+</figure>
+</div>
 
 ## The Lab
 
