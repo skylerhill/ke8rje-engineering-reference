@@ -92,6 +92,26 @@ module.exports = {
         "license": "",
         "licenseUrl": ""
     },
+    "control-panel": {
+        "src": "/assets/images/photos/control-panel.jpg",
+        "width": 1400,
+        "height": 603,
+        "alt": "A white panel with bundled wiring and a row of black controller modules, beside a column of colored pushbuttons",
+        "caption": "An industrial control panel.",
+        "credit": "Photo by Shixart1985",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "tig-torch": {
+        "src": "/assets/images/photos/tig-torch.jpg",
+        "width": 1400,
+        "height": 603,
+        "alt": "A handheld TIG welding torch on a table, beside a ceramic nozzle, tungsten electrodes and other parts",
+        "caption": "A handheld TIG welding torch and its parts.",
+        "credit": "Photo by TTLightningRod, public domain, cropped",
+        "license": "",
+        "licenseUrl": ""
+    },
     "y-bridge": {
         "src": "/assets/images/photos/y-bridge.jpg",
         "width": 1244,

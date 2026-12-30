@@ -11,9 +11,8 @@ competencies:
   - mechanical-design
   - engineering-fabrication
 documentation: in-progress
-image: /assets/images/projects/robot-cell.svg
-image_alt: "Generic drawing of a robot work cell"
-image_caption: "A six-axis robot arm, the same type as the RV-2SQ, in a work cell. An illustration, not the welding attachment."
+photo: tig-torch
+photo_caption: "A handheld TIG welding torch and its parts. This isn't the robot attachment."
 ---
 
 A welding attachment for a Mitsubishi RV-2SQ industrial robot.
