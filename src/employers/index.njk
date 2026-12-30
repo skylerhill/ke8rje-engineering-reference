@@ -15,7 +15,8 @@ eleventyExcludeFromCollections: true
 
 {% for employer in ref.list("employers") %}
 <section class="entry" aria-labelledby="employer-{{ employer.id }}">
-    <header class="entry__header">
+    <header class="entry__header{% if icons[employer.id] %} entry__header--icon{% endif %}">
+        {% if icons[employer.id] %}<svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">{{ icons[employer.id] | safe }}</svg>{% endif %}
         <h2 id="employer-{{ employer.id }}"><a href="{{ employer.url }}">{{ employer.data.title }}</a></h2>
         <p class="meta">{{ ref.subtitle(employer) }}</p>
     </header>

@@ -1,5 +1,5 @@
 ---
-title: "Engineering Technology Course Hybridization & Virtualization"
+title: "Course Hybridization & Virtualization"
 layout: entity
 permalink: /projects/course-hybridization-virtualization/
 

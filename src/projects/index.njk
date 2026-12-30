@@ -26,7 +26,8 @@ eleventyExcludeFromCollections: true
     <p class="meta">{{ group.description }}</p>
     <ul class="rel-list project-grid">
         {% for project in group.items %}
-        <li class="rel rel--described">
+        <li class="rel rel--described{% if icons[project.id] %} rel--icon{% endif %}">
+            {% if icons[project.id] %}<svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">{{ icons[project.id] | safe }}</svg>{% endif %}
             <a href="{{ project.url }}">{{ project.data.title }}</a>
             {% set context = ref.subtitle(project) %}
             {% if context %}<span class="meta">{{ context }}</span>{% endif %}

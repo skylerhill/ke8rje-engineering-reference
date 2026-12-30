@@ -490,3 +490,53 @@
         grid-template-columns: repeat(5, minmax(0, 1fr));
     }
 }
+
+/* Line drawings beside each project and employer (src/_data/icons.js) */
+
+.icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.icon__line {
+    stroke: var(--c-text);
+}
+
+.icon__accent {
+    stroke: var(--c-accent);
+}
+
+.project-grid .rel--icon,
+.entry__header--icon {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: var(--space-3);
+    align-content: start;
+}
+
+.rel--icon > .icon {
+    grid-row: span 3;
+}
+
+.rel--icon > :not(.icon),
+.entry__header--icon > :not(.icon) {
+    grid-column: 2;
+}
+
+.rel--icon > a {
+    justify-self: start;
+}
+
+.entry__header--icon {
+    column-gap: var(--space-4);
+}
+
+.entry__header--icon > .icon {
+    grid-row: span 2;
+    width: 3.5rem;
+    height: 3.5rem;
+}
