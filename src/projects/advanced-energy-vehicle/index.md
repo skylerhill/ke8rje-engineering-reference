@@ -60,4 +60,4 @@ The vehicle recorded data on every run, and we downloaded it afterward. The bigg
 
 ## My Role
 
-I organized the team and handled planning and administration. My teammates led the programming, data analysis and technical writing.
+I organized the team and handled planning and administration. Adam Tyler led the programming, Jeff Light handled the data analysis, and Drew Merry helped with the code and managed our documents. All three worked on the technical writing.
