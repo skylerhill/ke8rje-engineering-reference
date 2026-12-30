@@ -10,6 +10,8 @@ code: ENGR 1221
 credits: "2"
 term: Spring 2014
 study: ohio-state-university-non-degree-2013-2014
+projects:
+  - skydiver-simulation
 software:
   - matlab
 ---
