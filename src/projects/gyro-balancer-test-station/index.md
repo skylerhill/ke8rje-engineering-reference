@@ -50,6 +50,10 @@ image_alt: "Generic drawing of a gyroscope"
 
 A new digital test system for balancing precision gyros. I was the electrical subject matter expert on the project. The new system replaced analog measurement and control, and cut one balancing measurement from about 20 minutes to about 10 seconds.
 
+## Why balance matters
+
+A gyro holds its direction because its rotor is spinning. If the rotor is even slightly out of balance, the gyro drifts, and in a guidance system that drift becomes a navigation error. Balancing removes the error at its source.
+
 ## The challenge
 
 The equipment being tested wasn't changing. The new system had to give it the same power, signals and protection as the original, even though the measurement and control behind them would be completely different.

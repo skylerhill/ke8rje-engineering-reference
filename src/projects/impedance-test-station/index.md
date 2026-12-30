@@ -47,6 +47,10 @@ brief:
 
 A new electrical design for a precision impedance test station. I led the project and designed its [signal-conditioning](/competencies/signal-conditioning/) assembly, the analog circuitry that sets the accuracy of the signals the test depends on.
 
+## Why impedance matters
+
+Precision inertial hardware depends on its electrical parts as much as its mechanical ones. An impedance measurement can show a problem in a coil, winding or connection without taking the assembly apart. That only works if the station is more accurate than the hardware it checks.
+
 ## The challenge
 
 The measurement was precise enough that small electrical differences mattered, and the original analog circuits used obsolete parts. Substituting modern ones wouldn't have preserved the performance. I analyzed the original circuits to establish what they had to do, then wrote requirements for a design that could be maintained.

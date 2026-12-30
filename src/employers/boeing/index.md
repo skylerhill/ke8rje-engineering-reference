@@ -14,6 +14,10 @@ photo: launch-control-trainer
 
 I joined Boeing in June 2023 as a [Systems Engineer](/positions/boeing-systems-engineer/) and advanced to project lead, designing electrical test systems for guidance and control hardware.
 
+## The hardware
+
+Boeing's site in Heath, Ohio repairs guidance systems, including the Minuteman III's. That missile entered service in 1970. Keeping hardware like that accurate for decades takes test equipment you can trust.
+
 ## The work
 
 The test equipment was mission-critical, and much of its hardware was obsolete or increasingly difficult to support. Replacing it meant designing modern systems that met the same electrical and functional requirements, then proving that they did.

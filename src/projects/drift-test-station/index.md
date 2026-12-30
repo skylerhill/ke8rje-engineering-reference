@@ -45,6 +45,10 @@ brief:
 
 A new electrical design for a precision drift test station. As the electrical engineer on the project, I designed custom power supply and control circuits for the functions that commercial equipment couldn't provide.
 
+## Why drift matters
+
+Every gyro drifts a little, and a guidance system can only be as accurate as its gyros. Drift has to be measured before a gyro can be trusted. The station has to detect very small changes without adding any of its own.
+
 ## The challenge
 
 Drift testing is sensitive to small changes in excitation, control and measurement. Some of the original circuits had no commercial equivalent, so I first had to establish, at the circuit and system level, exactly what the test needed from them.
