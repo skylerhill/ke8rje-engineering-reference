@@ -43,7 +43,8 @@ the Zane State lab.
    I did, and the result or the hard part.
 2. An opening of one to three sentences. It also appears in lists and on the
    CV, so it has to make sense alone and state the main accomplishment.
-3. Sections with plain headings: the challenge, the design, integration and
+3. Sections with plain headings: background (the product and what was tested or
+   built, described without part numbers for defense work), the challenge, the design, integration and
    verification, my role.
 4. About 200 to 350 words. A photo or drawing when there is one.
 

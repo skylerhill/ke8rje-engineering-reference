@@ -47,9 +47,11 @@ brief:
 
 A new electrical design for a precision impedance test station. I led the project and designed its [signal-conditioning](/competencies/signal-conditioning/) assembly, the analog circuitry that sets the accuracy of the signals the test depends on.
 
-## Why impedance matters
+## Background
 
-Precision inertial hardware depends on its electrical parts as much as its mechanical ones. An impedance measurement can show a problem in a coil, winding or connection without taking the assembly apart. That only works if the station is more accurate than the hardware it checks.
+**The product:** the guidance system of the Minuteman III missile.
+
+**What was tested:** the electrical behavior of a precision inertial assembly inside it. Hardware like this depends on its electrical parts as much as its mechanical ones. An impedance measurement can show a problem in a coil, winding or connection without taking the assembly apart. That only works if the station is more accurate than the hardware it checks.
 
 ## The challenge
 

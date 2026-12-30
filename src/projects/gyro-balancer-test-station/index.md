@@ -50,9 +50,11 @@ image_alt: "Generic drawing of a gyroscope"
 
 A new digital test system for balancing precision gyros. I was the electrical subject matter expert on the project. The new system replaced analog measurement and control, and cut one balancing measurement from about 20 minutes to about 10 seconds.
 
-## Why balance matters
+## Background
 
-A gyro holds its direction because its rotor is spinning. If the rotor is even slightly out of balance, the gyro drifts, and in a guidance system that drift becomes a navigation error. Balancing removes the error at its source.
+**The product:** the guidance system of the Minuteman III missile. At its center is a platform that has to stay steady while everything around it moves, and gyros are what hold it there.
+
+**What was tested:** the spinning rotor inside one of those gyros. A gyro holds its direction because its rotor is spinning. If the rotor is even slightly out of balance, the gyro drifts, and that drift becomes a navigation error. Balancing removes the error at its source.
 
 ## The challenge
 

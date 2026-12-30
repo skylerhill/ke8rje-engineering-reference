@@ -45,9 +45,11 @@ brief:
 
 A new electrical design for a precision drift test station. As the electrical engineer on the project, I designed custom power supply and control circuits for the functions that commercial equipment couldn't provide.
 
-## Why drift matters
+## Background
 
-Every gyro drifts a little, and a guidance system can only be as accurate as its gyros. Drift has to be measured before a gyro can be trusted. The station has to detect very small changes without adding any of its own.
+**The product:** the guidance system of the Minuteman III missile. Before launch, it has to know exactly which way it's pointing.
+
+**What was tested:** a precision gyro that helps set that direction. Every gyro drifts a little, and any drift adds error to the heading. The station measures how much, so it has to detect very small changes without adding any of its own.
 
 ## The challenge
 
