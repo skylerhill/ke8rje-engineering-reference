@@ -24,7 +24,10 @@ bodyClass: page-home
             {% if site.portrait %}
             <figure class="hero__portrait">
                 <img src="{{ site.portrait }}" alt="Portrait of {{ site.author }}" width="400" height="400">
-                <figcaption>{{ site.author }}</figcaption>
+                <figcaption>
+                    <strong>{{ site.author }}</strong>
+                    <span>Test engineer, former professor and drone builder</span>
+                </figcaption>
             </figure>
             {% endif %}
         </div>
