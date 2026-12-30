@@ -428,6 +428,11 @@ figure .caption {
     height: auto;
 }
 
+/* Low-resolution photos: do not stretch them */
+.photo-row--small {
+    max-width: 34rem;
+}
+
 /* A 4:5 photo beside a 17:10 one, at the same height */
 .photo-row--pendant {
     grid-template-columns: minmax(0, 8fr) minmax(0, 17fr);
