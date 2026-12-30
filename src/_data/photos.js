@@ -82,6 +82,26 @@ module.exports = {
         "license": "",
         "licenseUrl": ""
     },
+    "amg-vanadium-aerial": {
+        "src": "/assets/images/photos/amg-vanadium-aerial.jpg",
+        "width": 1800,
+        "height": 772,
+        "alt": "Aerial view of an industrial plant with long furnace buildings, storage sheds and conveyors beside a railroad line",
+        "caption": "The AMG Vanadium plant in Cambridge, Ohio, from the air in May 2023.",
+        "credit": "U.S. Department of Agriculture and U.S. Geological Survey",
+        "license": "Public domain",
+        "licenseUrl": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+    },
+    "amg-vanadium-plant": {
+        "src": "/assets/images/photos/amg-vanadium-plant.jpg",
+        "width": 1200,
+        "height": 515,
+        "alt": "Aerial view of plant buildings joined by elevated conveyors and ducts, with offices and a parking lot on the left",
+        "caption": "The AMG Vanadium plant in Cambridge, Ohio, from the air in May 2023.",
+        "credit": "U.S. Department of Agriculture and U.S. Geological Survey",
+        "license": "Public domain",
+        "licenseUrl": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+    },
     "zane-state-bench": {
         "src": "/assets/images/photos/zane-state-bench.jpg",
         "width": 310,

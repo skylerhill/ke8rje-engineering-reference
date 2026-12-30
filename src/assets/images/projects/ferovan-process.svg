@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560" role="img" font-family="Arial, Helvetica, sans-serif"><title>How spent refinery catalyst becomes FEROVAN</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#d3e2ee"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#f0a46c"/></marker></defs>
+<rect width="640" height="560" fill="#17324a"/>
+<rect x="30" y="20" width="280" height="68" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="170.0" y="49" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Spent refinery catalyst</text>
+<text x="170.0" y="71" fill="#d3e2ee" font-size="16" text-anchor="middle">Holds vanadium and other metals</text>
+<rect x="30" y="128" width="280" height="68" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="170.0" y="157" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">1. Roaster</text>
+<text x="170.0" y="179" fill="#d3e2ee" font-size="16" text-anchor="middle">Burns off carbon and sulfur</text>
+<rect x="30" y="236" width="280" height="68" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="170.0" y="265" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">2. First arc furnace</text>
+<text x="170.0" y="287" fill="#d3e2ee" font-size="16" text-anchor="middle">Melts the roasted catalyst</text>
+<rect x="30" y="360" width="280" height="68" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="170.0" y="389" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">3. Second arc furnace</text>
+<text x="170.0" y="411" fill="#d3e2ee" font-size="16" text-anchor="middle">Turns the oxide into metal</text>
+<rect x="30" y="472" width="280" height="68" rx="4" fill="#1e4160" stroke="#f0a46c" stroke-width="2"/>
+<text x="170.0" y="501" fill="#f0a46c" font-size="18" font-weight="600" text-anchor="middle">FEROVAN</text>
+<text x="170.0" y="523" fill="#f0a46c" font-size="16" text-anchor="middle">Iron and vanadium, for steel</text>
+<path d="M170 88V124" fill="none" stroke="#d3e2ee" stroke-width="2" marker-end="url(#m)"/>
+<path d="M170 196V232" fill="none" stroke="#d3e2ee" stroke-width="2" marker-end="url(#m)"/>
+<path d="M170 304V356" fill="none" stroke="#d3e2ee" stroke-width="2" marker-end="url(#m)"/>
+<path d="M170 428V468" fill="none" stroke="#f0a46c" stroke-width="2" marker-end="url(#o)"/>
+<text x="184" y="336" fill="#d3e2ee" font-size="16">Slag carrying the vanadium</text>
+<rect x="400" y="128" width="210" height="68" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="505.0" y="157" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">LimeAdd</text>
+<text x="505.0" y="179" fill="#d3e2ee" font-size="16" text-anchor="middle">Lime that caught sulfur</text>
+<rect x="400" y="236" width="210" height="68" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="505.0" y="265" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">FeNiMoly</text>
+<text x="505.0" y="287" fill="#d3e2ee" font-size="16" text-anchor="middle">Iron, nickel, molybdenum</text>
+<rect x="400" y="360" width="210" height="68" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="505.0" y="389" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Revan</text>
+<text x="505.0" y="411" fill="#d3e2ee" font-size="16" text-anchor="middle">Leftover slag, for steel</text>
+<path d="M310 162H396" fill="none" stroke="#d3e2ee" stroke-width="2" marker-end="url(#m)"/>
+<path d="M310 270H396" fill="none" stroke="#d3e2ee" stroke-width="2" marker-end="url(#m)"/>
+<path d="M310 394H396" fill="none" stroke="#d3e2ee" stroke-width="2" marker-end="url(#m)"/>
+</svg>

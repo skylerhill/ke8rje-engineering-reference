@@ -9,9 +9,8 @@ location: "Cambridge, Ohio"
 start: 2014-10
 end: 2015-03
 employer: amg-vanadium
-image: /assets/images/projects/utility-map.svg
-image_alt: "Generic drawing of a plant utility map with buildings, tanks and pipe runs"
-image_caption: "A utility map, like the ones I drew in AutoCAD. An illustration, not a real AMG Vanadium drawing."
+photo: amg-vanadium-plant
+photo_caption: "The buildings, conveyors and ducts at the Cambridge plant in May 2023. My drawings covered equipment and utilities here."
 ---
 
 I made and updated CAD drawings at a working industrial plant, and helped get its equipment and drawing records in order.
