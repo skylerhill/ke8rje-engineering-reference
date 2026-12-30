@@ -31,49 +31,41 @@ standards:
   - mil-hdbk-808
   - nfpa-70
   - nfpa-79
-featured: 1
-tagline: "Replaced an aging analog station with digital acquisition and control, without changing how it behaves for the equipment under test."
-image: /assets/images/projects/gyroscope.svg
-image_alt: "Generic drawing of a gyroscope in gimbal rings"
-highlight:
-  value: "20 min → 10 s"
-  label: per balancing measurement
+brief:
+  - label: Problem
+    text: The station measured with analog circuits built from parts that had gone obsolete.
+  - label: What I did
+    text: Worked out how it behaved, then rebuilt the measurement and control side around digital data acquisition.
+  - label: Result
+    text: One balancing measurement went from about 20 minutes to about 10 seconds.
+comparison:
+  before: Old station
+  before_value: 20 min
+  after: New station
+  after_value: 10 s
+  share: 0.83%
 ---
 
-Modernization of a legacy electrical test station used for precision gyro balancing operations. The project replaced an aging analog implementation with a modern digital automated test architecture while preserving the required behavior and interfaces of the legacy system.
+A rebuild of the electronics in an old test station that balances precision gyros, done without changing how it behaves for the equipment being tested.
 
-## Engineering Challenge
+## The old station
 
-The existing test station relied on obsolete hardware and legacy analog circuitry for measurement and control. Modernization required reconstructing the behavior of the existing equipment from available technical documentation and physical hardware, defining the required electrical interfaces, and developing a replacement capable of reproducing the necessary test functions with modern components.
+I started with what was there: schematics, wiring, interfaces, the operating sequence, and the hardware itself. The drawings alone weren't enough to say how the station behaved, so I [reverse engineered](/competencies/reverse-engineering/) the rest.
 
-A major engineering constraint was maintaining compatibility with the equipment under test while replacing portions of the original analog implementation with digitally controlled and measured hardware.
+One rule shaped everything after that. The equipment being tested wasn't changing, so whatever I built had to look the same to it as the old station did.
 
-## Engineering Approach
+## The rebuild
 
-The modernization effort began with [reverse engineering](/competencies/reverse-engineering/) and analysis of the legacy test station. Existing schematics, wiring, interfaces, operating sequences, and test requirements were evaluated to establish the functional and electrical behavior that the replacement system needed to reproduce.
+That work turned into written requirements, and the requirements picked the parts. Commercial hardware and digital data acquisition took over from the obsolete analog sections. The excitation, measurement, control and protection interfaces were redesigned around them.
 
-System and electrical requirements were developed from this analysis and used to guide component selection, interface design, signal generation, measurement, control, and system integration.
+Three things stayed as they were: 400 Hz power, speed feedback and DC braking.
 
-The replacement architecture incorporated modern commercial hardware and digital data-acquisition and control capabilities in place of obsolete portions of the original analog system. Electrical interfaces were designed to provide the required excitation, measurement, control, and protection functions while maintaining compatibility with the existing test process.
+## Proving it
 
-## Integration and Troubleshooting
+We brought it up one piece at a time and compared each piece with what the old station did. When the numbers disagreed, I traced the signal back until I knew why.
 
-The redesigned electrical system was integrated incrementally and evaluated against expected test-station behavior. Troubleshooting included tracing signals through the system, comparing measured behavior with design expectations, evaluating interface conditions, and resolving discrepancies discovered during integration.
+That was most of the job at Boeing, really: figuring out whether a piece of hardware was actually misbehaving, or whether the test around it was making assumptions that didn't hold up anymore.
 
-This work required coordination between requirements, electrical design, test equipment, instrumentation, software-controlled hardware, and the physical system being tested.
+## My part
 
-## Verification and Validation
-
-Verification activities were performed to demonstrate that the modernized station satisfied its defined electrical and functional requirements. Testing included evaluation of generated and measured signals, interface behavior, system operation, and repeatability.
-
-Engineering documentation and verification evidence were maintained under configuration control to support design reviews, system qualification, and continued operation of the equipment.
-
-## Results
-
-The digital acquisition approach reduced the time required for a balancing measurement from approximately twenty minutes to approximately ten seconds, while preserving the station's 400 Hz power, speed feedback, and DC braking functions.
-
-## Engineering Responsibilities
-
-My responsibilities included legacy-system reconstruction, requirements development, electrical design, component evaluation and selection, interface definition, system integration, troubleshooting, verification and validation, and preparation of engineering documentation.
-
-The project required systems-level consideration of how electrical hardware, instrumentation, [automated test equipment](/competencies/automated-test-equipment/), software-controlled interfaces, and the equipment under test interacted as a complete test system.
+Reverse engineering, requirements, electrical design, part selection, integration, troubleshooting, and the verification testing and paperwork that went with it.

@@ -32,8 +32,6 @@ standards:
   - mil-hdbk-808
   - nfpa-70
   - nfpa-79
-featured: 3
-tagline: "Rebuilt a sensitive legacy station with custom power and control circuits that standard equipment could not match."
 image: /assets/images/projects/drift-trace.svg
 image_alt: "Generic drawing of an instrument rack showing a slowly drifting signal"
 ---

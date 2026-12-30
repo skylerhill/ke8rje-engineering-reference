@@ -29,6 +29,8 @@ Development and evaluation of wireless embedded sensor nodes for [Industrial Int
 
 The research combined custom electronics, embedded systems, environmental and vibration sensing, wireless communication, calibration, experimental testing, and engineering analysis. The work contributed to a peer-reviewed paper presented at [IEEE IECON 2018](/publications/industrial-monitoring-troubleshooting-lora/).
 
+<figure><img src="/assets/images/photos/sensor-team.jpg" alt="Josh Lentz, Benjamin Schott and Skyler Hill at a table working on small wireless sensor boards, with a pump on a stand and two laptops" width="1600" height="767" loading="lazy"><figcaption class="caption">Josh Lentz, Benjamin Schott and me (left to right), working on the LoRa sensor boards at Miami, March 2018.</figcaption></figure>
+
 ## Engineering Research Objective
 
 Industrial equipment troubleshooting commonly requires technicians or engineers to collect measurements directly at the equipment being investigated.

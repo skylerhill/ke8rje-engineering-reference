@@ -14,6 +14,7 @@ layout: base.njk
     config/entities.js. Nothing here is specific to a single entity.
 #}
 {% from "components/breadcrumbs.njk" import breadcrumbs %}
+{% from "components/compare.njk" import compare %}
 {% from "components/infobox.njk" import infobox %}
 {% from "components/related-pages.njk" import relatedPages %}
 {% set ref = collections.all | reference %}
@@ -31,6 +32,18 @@ layout: base.njk
         <p class="entity__subtitle">{{ subtitle }}</p>
         {% endif %}
     </header>
+
+    {% if brief %}
+    <div class="brief">
+        {% for item in brief %}
+        <section><h2>{{ item.label }}</h2><p>{{ item.text }}</p></section>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    {% if comparison %}
+    {{ compare(comparison) }}
+    {% endif %}
 
     {% if image or highlight %}
     <div class="showcase">

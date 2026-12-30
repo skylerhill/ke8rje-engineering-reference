@@ -34,8 +34,6 @@ standards:
   - mil-hdbk-808
   - nfpa-70
   - nfpa-79
-featured: 2
-tagline: "Redesigned the precision signal conditioning behind a legacy measurement station, from schematic to verified hardware."
 image: /assets/images/projects/impedance-bridge.svg
 image_alt: "Generic drawing of a textbook bridge measurement circuit"
 ---

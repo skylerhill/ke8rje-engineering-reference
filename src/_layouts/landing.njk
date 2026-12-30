@@ -2,136 +2,180 @@
 layout: base.njk
 bodyClass: page-home
 ---
-{% from "components/email.njk" import email %}
-{% from "components/project-card.njk" import projectCard %}
-{% from "components/section-tiles.njk" import sectionTiles %}
+{#
+    Home page. The words are written here because they are tied to the
+    layout; roles, licenses, degrees, and counts come from the content.
+#}
+{% from "components/compare.njk" import compare %}
 {% set ref = collections.all | reference %}
-{% set current = ref.currentPositions() %}
-{% set license = ref.list("certifications")[0] %}
+{% set current = ref.currentPositions()[0] %}
+{% set employer = ref.one(current, "employer") if current else null %}
 {% set degree = ref.highestCredential() %}
+{% set school = ref.one(degree, "institution") if degree else null %}
 
 <section class="hero">
-    <div class="wrap hero__inner">
-
-        <div class="hero__intro{% if site.portrait %} hero__intro--portrait{% endif %}">
-            {% if site.portrait %}
-            <img class="portrait" src="{{ site.portrait }}" alt="Portrait of {{ site.author }}" width="144" height="144">
-            {% endif %}
-            {{ content | safe }}
-
-            <p class="home-actions">
-                <a class="button" href="/projects/">See my projects</a>
-                <a class="button button--quiet" href="/cv/">Curriculum vitae</a>
-            </p>
-
-            <ul class="profile-links">
-                <li>{{ email(site) }}</li>
-                {% for profile in site.profiles %}
-                <li><a href="{{ profile.url }}" rel="external me">{{ profile.label }}</a></li>
-                {% endfor %}
-            </ul>
+    <img class="hero__photo" src="/assets/images/photos/yfq44.jpg" alt="A gray YFQ-44A uncrewed aircraft parked inside a test chamber under amber lights" width="1113" height="742" fetchpriority="high">
+    <div class="hero__text">
+        <div class="wrap">
+            <h1>I work on the equipment that tests aircraft and guidance systems.</h1>
+            <p>Right now that means Fury, Anduril's uncrewed fighter, in Ashville, Ohio. Before that I spent three years rebuilding old test stations at Boeing, and eight years teaching at Zane State College.</p>
         </div>
+    </div>
+    <p class="caption">YFQ-44A in a test chamber, 2025. U.S. Air Force photo</p>
+</section>
 
-        <aside class="glance" aria-labelledby="glance-title">
-            <p class="eyebrow" id="glance-title">At a glance</p>
-            <dl class="glance__facts">
-                {% for position in current %}
-                {% set employer = ref.one(position, "employer") %}
-                <div>
-                    <dt>Current role</dt>
-                    <dd>
-                        <a href="{{ position.url }}">{{ position.data.title }}</a>
-                        {% if employer %}<span class="meta">{{ employer.data.title }} · since {{ position.data.start | month }}</span>{% endif %}
-                    </dd>
-                </div>
-                {% endfor %}
-                {% if license %}
-                <div>
-                    <dt>Licensure</dt>
-                    <dd>
-                        Professional Engineer
-                        <span class="meta">
-                            {%- for item in ref.list("certifications") %}{% if item.data.title.startsWith("Professional Engineer") %}{% if not loop.first %} · {% endif %}<a href="{{ item.url }}">{{ item.data.title | replace("Professional Engineer (", "") | replace(")", "") }}</a>{% endif %}{% endfor -%}
-                        </span>
-                        <span class="meta">Not licensed in Ohio</span>
-                    </dd>
-                </div>
-                {% endif %}
-                {% if degree %}
-                {% set school = ref.one(degree, "institution") %}
-                <div>
-                    <dt>Education</dt>
-                    <dd><a href="{{ degree.url }}">{{ degree.data.title }}</a>{% if school %}<span class="meta">{{ school.data.title }}</span>{% endif %}</dd>
-                </div>
-                {% endif %}
-                <div>
-                    <dt>Based in</dt>
-                    <dd>{{ site.location }}</dd>
-                </div>
-            </dl>
-            <ul class="glance__stats">
-                <li><a href="/projects/"><strong>{{ ref.count("projects") }}</strong> projects</a></li>
-                <li><a href="/competencies/"><strong>{{ ref.count("competencies") }}</strong> competencies</a></li>
-                <li><a href="/coursework/"><strong>{{ ref.count("coursework") }}</strong> courses</a></li>
-                <li><a href="/certifications/"><strong>{{ ref.count("certifications") }}</strong> credentials</a></li>
-            </ul>
-        </aside>
-
+<section class="facts" aria-label="At a glance">
+    <div class="wrap">
+        {% if site.portrait %}<img src="{{ site.portrait }}" alt="Portrait of {{ site.author }}" width="76" height="76">{% endif %}
+        <dl>
+            {% if current %}
+            <div>
+                <dt>Now</dt>
+                <dd><a href="{{ current.url }}">{{ current.data.title }}</a>{% if employer %}<span>{{ employer.data.title }}, since {{ current.data.start | month }}</span>{% endif %}</dd>
+            </div>
+            {% endif %}
+            <div>
+                <dt>License</dt>
+                <dd><a href="/certifications/">Professional Engineer in Texas and California</a><span>Not licensed in Ohio</span></dd>
+            </div>
+            {% if degree %}
+            <div>
+                <dt>Degree</dt>
+                <dd><a href="{{ degree.url }}">{{ degree.data.title }}</a>{% if school %}<span>{{ school.data.title }}</span>{% endif %}</dd>
+            </div>
+            {% endif %}
+            <div>
+                <dt>Home</dt>
+                <dd>{{ site.location }}</dd>
+            </div>
+        </dl>
     </div>
 </section>
 
-<div class="wrap">
-
-    {% set featured = ref.featuredProjects() %}
-    {% if featured.length %}
-    <section class="home-sections" aria-labelledby="selected-work">
-        <h2 id="selected-work">Selected work</h2>
-        <ul class="cards">
-            {% for project in featured %}
-            {{ projectCard(project, ref, loop.first) }}
-            {% endfor %}
-        </ul>
-        <p class="more"><span class="meta">Drawings are generic illustrations, not the actual equipment.</span> <a href="/projects/">All {{ ref.count("projects") }} projects</a></p>
-    </section>
-    {% endif %}
-
-    <div class="home-columns">
-
-        <section aria-labelledby="timeline-experience">
-            <h2 id="timeline-experience">Experience</h2>
-            <ol class="timeline">
-                {% for position in ref.list("positions") %}{% if loop.index <= 4 %}
-                {% set employer = ref.one(position, "employer") %}
-                <li>
-                    <span class="timeline__dates">{{ ref.shortDates(position) }}</span>
-                    <a href="{{ position.url }}">{{ position.data.title }}</a>
-                    {% if employer %}<span class="meta">{{ employer.data.title }}</span>{% endif %}
-                </li>
-                {% endif %}{% endfor %}
-            </ol>
-            <p class="more"><a href="/employers/">Full experience</a></p>
-        </section>
-
-        <section aria-labelledby="timeline-education">
-            <h2 id="timeline-education">Education</h2>
-            <ol class="timeline">
-                {% for credential in ref.list("credentials") %}{% if loop.index <= 4 %}
-                {% set institution = ref.one(credential, "institution") %}
-                <li>
-                    <span class="timeline__dates">{{ ref.shortDates(credential) }}</span>
-                    <a href="{{ credential.url }}">{{ credential.data.title }}</a>
-                    {% if institution %}<span class="meta">{{ institution.data.title }}</span>{% endif %}
-                </li>
-                {% endif %}{% endfor %}
-            </ol>
-            <p class="more"><a href="/education/">All education and coursework</a></p>
-        </section>
-
+<section class="block">
+    <div class="wrap">
+        <div class="block__label"><h2>Boeing, 2023 to 2026</h2></div>
+        <div class="split">
+            <figure>
+                <img src="/assets/images/photos/guidance.jpg" alt="Open Minuteman III guidance system in a museum case, showing circuit boards, wiring harnesses and a gimbaled platform inside a round frame" loading="lazy">
+                <figcaption class="caption">A Minuteman III guidance system, on display at the Smithsonian. Photo by Tim Evanson, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="external license">CC BY-SA 2.0</a>, resized</figcaption>
+            </figure>
+            <div>
+                <p class="big">You can replace almost everything in an old test station. You can't change the answer it gives.</p>
+                <p>Boeing's site in Heath, Ohio repairs guidance systems, the Minuteman III's among them. I was a systems engineer and project lead there, with a team of three engineers and two technicians, replacing the electronics inside aging test stations.</p>
+                <p>A new station has to measure the way the old one did, and the paperwork for the old one was often incomplete. So a lot of the job was tracing wires, reading old schematics, and measuring the real hardware to find out how it behaved.</p>
+                <p>One job came with legacy FORTRAN. Instead of rewriting all of it, we redesigned the hardware interfaces, isolated the obsolete logic, and proved the rest still worked.</p>
+            </div>
+        </div>
     </div>
+</section>
 
-    <section class="home-sections" aria-labelledby="explore">
-        <h2 id="explore">Explore the reference</h2>
-        {{ sectionTiles(ref.referenceSections(), ref) }}
-    </section>
+<section class="band">
+    <div class="wrap">
+        <p class="big">Balancing a gyro used to take 20 minutes. Now it takes about 10 seconds.</p>
+        {{ compare({ before: "Old station", before_value: "20 min", after: "New station", after_value: "10 s", share: "0.83%" }) }}
+        <div class="band__text">
+            <p>The bars are to scale. The old station did its measuring with analog circuits. I replaced that with digital data acquisition and kept the 400 Hz power, the speed feedback and the DC braking.</p>
+            <p><a href="/projects/gyro-balancer-test-station/">How the gyro balancer rebuild went</a></p>
+        </div>
+    </div>
+</section>
 
-</div>
+<section class="block">
+    <div class="wrap">
+        <div class="split split--photo-wide">
+            <figure>
+                <img src="/assets/images/photos/lcr.jpg" alt="A bench power supply with two needle meters stacked on an LCR meter, test leads plugged into the front" loading="lazy">
+                <figcaption class="caption">An LCR meter and a bench power supply in a school lab. Photo by djhughman, <a href="https://creativecommons.org/licenses/by/2.0/" rel="external license">CC BY 2.0</a>, resized</figcaption>
+            </figure>
+            <div>
+                <h2 class="visually-hidden">More test stations</h2>
+                <h3><a href="/projects/impedance-test-station/">Impedance test station</a></h3>
+                <p>Most of this one came down to a single signal-conditioning assembly. I worked through the original at the schematic level, redesigned it, and dealt with the things that throw off a precision voltage: loading, grounding, noise.</p>
+                <h3><a href="/projects/drift-test-station/">Drift test station</a></h3>
+                <p>Off-the-shelf equipment couldn't produce everything this station needs. I designed the power supply and control circuits and fit them in around commercial hardware.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="block">
+    <div class="wrap">
+        <div class="block__label"><h2>Zane State, 2015 to 2023</h2></div>
+        <div class="split">
+            <figure>
+                <img src="/assets/images/photos/sensor-team.jpg" alt="Josh Lentz, Benjamin Schott and Skyler Hill at a table working on small wireless sensor boards, with a pump on a stand and two laptops" width="1600" height="767" loading="lazy">
+                <figcaption class="caption">Josh Lentz, Benjamin Schott and me, working on LoRa sensor boards at Miami, March 2018</figcaption>
+            </figure>
+            <div>
+                <p class="big">I taught circuits, motors, PLCs and robotics, then ran the program.</p>
+                <p>I started as an adjunct in 2015, went full time in 2019, and became program director in 2022. I also <a href="/projects/robotics-course-laboratory-overhaul/">rebuilt the robotics course and its lab</a>, so students could program, test and troubleshoot on industrial hardware.</p>
+                <p>While finishing my bachelor's at Miami, I worked on <a href="/projects/industrial-iot-monitoring-system/">wireless sensors for factory equipment</a>. That became a paper at IEEE IECON 2018.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="block">
+    <div class="wrap">
+        <div class="block__label"><h2>Off the clock</h2></div>
+        <div class="snapshots">
+            <article>
+                <img src="/assets/images/photos/johnny-5.jpg" alt="A man pointing at a nearly life-size Johnny 5 robot with tank tracks, camera eyes and exposed wiring" width="960" height="1200" loading="lazy">
+                <div>
+                    <h3>Johnny 5</h3>
+                    <p>My friend John Saunders built a working Johnny 5, the robot from <em>Short Circuit</em>. Electrical noise was interfering with the controls, and I helped him troubleshoot it. The fix was ferrite beads, flyback diodes on the relays, and more cable shielding.</p>
+                    <p><a href="https://saundersmachineworks.com/blogs/nyc-cnc/j5" rel="external">John's page about the build</a></p>
+                </div>
+            </article>
+            <article>
+                <img src="/assets/images/photos/crater.jpg" alt="A man in a blue hard hat, ear protection and safety glasses crouching at the bottom of a deep dirt crater" width="960" height="1200" loading="lazy">
+                <div>
+                    <h3>A very big hole</h3>
+                    <p>In June 2026 I took a two-day high explosives class, taught by a certified blaster in Pennsylvania. This hole is from the class.</p>
+                </div>
+            </article>
+            <article>
+                <img src="/assets/images/photos/drone-crop.jpg" alt="A small carbon fiber quadcopter with pink and blue propellers sitting on a kitchen scale" width="960" height="1200" loading="lazy">
+                <div>
+                    <h3><a href="/projects/lightweight-fpv-drone/">An ultralight drone</a></h3>
+                    <p>A 6-inch FPV drone built for long flights. I modified an open-source frame, had it cut in carbon fiber, and got it to 226 grams before the battery.</p>
+                </div>
+            </article>
+            <article>
+                <img src="/assets/images/photos/fan-controller.jpg" alt="A palm-sized green circuit board with a control knob, held in a hand" width="960" height="1200" loading="lazy">
+                <div>
+                    <h3><a href="/projects/pwm-fan-controller/">A fan controller</a></h3>
+                    <p>My own circuit board, made to cool an indoor greenhouse. It runs two PC fans from one power brick. The converter I picked was cheap and noisy, so there's a version 2 in my head.</p>
+                </div>
+            </article>
+        </div>
+        <ul class="asides">
+            <li><h3>Ham radio</h3><p>KE8RJE is my call sign. I got licensed to fly FPV drones legally, and stayed for the listening: shortwave, long-distance stations, and SDRs around the world that let me hear far past Ohio.</p></li>
+            <li><h3><a href="/projects/custom-aquarium-stand-sump-system/">An aquarium stand</a></h3><p>A furniture-style stand for a freshwater setup: a 40-gallon long for the fish, and a 40-gallon breeder below as the sump. The filtering and maintenance happen down there, so the fish get left alone.</p></li>
+            <li><h3><a href="/projects/trading-card-cataloging-recognition-system/">A trading card sorter</a></h3><p>Software that identifies trading cards from photos and catalogs them.</p></li>
+            <li><h3><a href="/projects/modular-circuit-handbook/">A circuit handbook</a></h3><p>A reference book in progress: reusable circuits, with schematics and explanations.</p></li>
+        </ul>
+        <figure class="postcard">
+            <img src="/assets/images/photos/et-highway.jpg" alt="Skyler Hill standing under the sticker-covered Extraterrestrial Highway sign, pointing up, with desert mountains behind" width="1600" height="863" loading="lazy">
+            <figcaption class="caption">The Extraterrestrial Highway in Nevada, on my way to visit Area 51</figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="block">
+    <div class="wrap">
+        <div class="block__label"><h2>Everything else</h2></div>
+        <p class="block__intro">There are {{ ref.count("projects") }} projects, {{ ref.count("coursework") }} courses and {{ ref.count("competencies") }} skills on this site, all linked to each other. If you want to check something, it's in here.</p>
+        <p class="link-row">
+            <a href="/projects/">All projects</a>
+            <a href="/employers/">Experience</a>
+            <a href="/competencies/">Competencies</a>
+            <a href="/software/">Software</a>
+            <a href="/standards/">Standards</a>
+            <a href="/publications/">Publications</a>
+            <a href="/certifications/">Licenses and certifications</a>
+            <a href="/coursework/">Coursework</a>
+        </p>
+    </div>
+</section>
