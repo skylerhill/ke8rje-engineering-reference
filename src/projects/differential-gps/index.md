@@ -18,10 +18,10 @@ brief:
   - label: What I Did
     text: Wrote it in MATLAB in 2021, then went back in 2026 to find and fix four mistakes.
   - label: Result
-    text: The typical position error dropped from 6.6 meters with one receiver to 0.3 meters with two.
+    text: The typical position error dropped from 5.1 meters with one receiver to 0.3 meters with two.
 ---
 
-A program that uses one GPS receiver to correct another, cutting the typical position error from 6.6 meters to 0.3 meters. I wrote the original in MATLAB in 2021 for a graduate course in [satellite navigation](/coursework/ohio-university-ee-6053/) at Ohio University. The first version didn't work, so I went back in 2026, found out why, and fixed it.
+A program that uses one GPS receiver to correct another, cutting the typical position error from 5.1 meters to 0.3 meters. I wrote the original in MATLAB in 2021 for a graduate course in [satellite navigation](/coursework/ohio-university-ee-6053/) at Ohio University. The first version didn't work, so I went back in 2026, found out why, and fixed it.
 
 ## How It Works
 
@@ -41,26 +41,97 @@ My original results were wrong, and the paper I wrote said so. The error I chart
 
 In 2026 I went back to find out why, using Claude, an AI assistant, to help trace the code and rerun the data.
 
-The first step was to reproduce the 2021 charts from the same recordings. Once those matched, each part of the calculation could be checked against the surveyed locations and fixed one at a time. That turned up four mistakes:
+The first step was to reproduce the 2021 charts from the same recordings. Once those matched, each part of the calculation could be checked against the surveyed locations. That turned up four mistakes. Only a few lines had to change.
 
-1. **Corrections calculated but never used.** The program worked out each satellite's clock error and the delay from the atmosphere, then solved for position with the original, uncorrected distances. For some satellites, the clock error alone is worth more than 100 kilometers.
-2. **The wrong starting point.** The reference station's corrections were based on the position it had calculated for itself, not its surveyed location. Its own error was built into every correction, so it couldn't help the other receiver.
-3. **A reversed sign.** The corrections were added in the wrong direction, which doubles the error instead of removing it.
-4. **A misleading chart.** It showed how far each solution moved from the last one, not its distance from the true location. The real error was more than 90 kilometers the whole time.
+### 1. Corrections Calculated but Never Used
 
-The chart is the mistake that hid the others. It showed errors of tens of meters, when the real error was more than a thousand times larger. Checking the results against the surveyed location first would have made that obvious.
+The original program solved for position with the distance exactly as the receiver measured it:
+
+```matlab
+pix = OSV(k,5);
+```
+
+`OSV` holds the measurements for one satellite. Row `k` is the second being solved, and column 5 is the measured distance, called a pseudorange.
+
+The program had already worked out each satellite's clock error and the delay from the atmosphere, but this line left them out. The fix looks them up and applies them:
+
+```matlab
+clk   = cell2mat(clk_array(sv));
+iono  = cell2mat(I_L1_array(sv))*c;
+tropo = cell2mat(tau_tropo_array(sv));
+pix = OSV(k,5) + clk(k) ...
+      - iono(k) - tropo(k);
+```
+
+- `clk` is the satellite's clock error in meters. The original didn't save it, so two new lines store it in `clk_array`. A clock that runs ahead makes the satellite look too close, so it is added back. For some satellites it's worth more than 100 kilometers.
+- `iono` is the delay from the upper atmosphere. It was stored in seconds, so multiplying by `c`, the speed of light, turns it into meters.
+- `tropo` is the delay from the lower atmosphere, already in meters.
+- Both delays make the satellite look too far away, so they are subtracted.
+
+### 2. The Wrong Reference Point
+
+The reference station's job is to compare what it measures with what it should measure. The original compared against a guess:
+
+```matlab
+pixhat = rihat + buhat;
+delpi(sv,:) = pixhat - pix;
+error(sv,k) = delpi(sv,:);
+```
+
+`rihat` is the distance to the satellite from the station's estimated position, and `buhat` is its estimated clock error. If that estimate is wrong, the correction is wrong in the same way, and the other receiver gains nothing.
+
+The fix uses the surveyed location. The coordinates are measured from that point, so the true distance is the length of the line to the satellite at `xi`, `yi`, `zi`:
+
+```matlab
+true_range = sqrt(xi^2 + yi^2 + zi^2);
+```
+
+### 3. A Reversed Sign
+
+A comment in my original code said the error was "measured - true". The code above did the opposite, estimated minus measured. The next step flips the sign, so the corrections pushed the wrong way and doubled the error. This makes the code match the comment:
+
+```matlab
+error(sv,k) = pix - true_range;
+corr = -error;
+```
+
+If the station measures 5 meters too long, `error` is +5 and `corr` is -5. Adding `corr` to the other receiver's measurement takes those 5 meters off. The second line was already right.
+
+### 4. A Misleading Chart
+
+The original chart plotted `delx`:
+
+```matlab
+scatter(1:1801,delx(3,:));
+ylabel('East, [m]')
+```
+
+`delx` is how far the solution moved in its latest step, not how far it is from the true location. Row 3 is also the up direction, not east. The fix plots `xhat`, the position itself:
+
+```matlab
+scatter(1:1801,xhat(:,1));
+ylabel('East, [m]')
+```
+
+Because the surveyed location is the zero point, `xhat` is the error. Column 1 is east, column 2 is north and column 3 is up.
+
+This is the mistake that hid the others. The chart showed tens of meters when the real error was more than 90 kilometers. Checking against the surveyed location first would have made that obvious.
+
+## What Each Fix Did
 
 | Version | Typical error |
 |---|---|
-| 2021 code, with or without the reference station | 137 kilometers |
-| One receiver, with clock and atmosphere corrections used | 6.6 meters |
-| Reference station added from its surveyed location, sign still reversed | 13.2 meters |
-| All four fixed | 0.3 meters |
+| 2021 code | 137 kilometers |
+| Fix 1: corrections used | 5.1 meters |
+| Fix 2: surveyed location, sign still reversed | 10.2 meters |
+| Fix 3: sign corrected | 0.3 meters |
+
+Fix 4 changed the chart, not the position. Until the third fix, the reference station either didn't help or made things worse.
 
 ## The Result
 
-<figure><img src="/assets/images/projects/differential-gps-error.svg" alt="Position error over 30 minutes. One receiver alone stays between about 5 and 8 meters. With the reference station the error stays below 0.7 meters." width="880" height="376" loading="lazy"><figcaption class="caption">Distance from the surveyed location, using the 2006 recordings and the corrected 2026 code.</figcaption></figure>
+<figure><img src="/assets/images/projects/differential-gps-error.svg" alt="Position error over 30 minutes. One receiver alone stays near 5 meters, with one brief spike to 9 meters. With the reference station the error stays below 0.7 meters." width="880" height="376" loading="lazy"><figcaption class="caption">Distance from the surveyed location, using the corrected code. The spike is a satellite coming into view.</figcaption></figure>
 
-One receiver alone was typically off by 6.6 meters, almost all of it in height. With the reference station, the error stayed under 0.7 meters for the full 30 minutes.
+One receiver alone was typically off by 5.1 meters, almost all of it in height. With the reference station, the error stayed under 0.7 meters for the full 30 minutes.
 
 The receivers were very close together, which is the best case. The benefit shrinks as they move apart.

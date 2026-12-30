@@ -115,6 +115,15 @@ strong {
     font-size: 0.9em;
 }
 
+.prose pre {
+    margin: var(--space-3) 0;
+    padding: var(--space-3);
+    overflow-x: auto;
+    border: 1px solid var(--c-rule);
+    background: #fff;
+    line-height: 1.5;
+}
+
 /* Supporting text styles */
 
 .eyebrow {
