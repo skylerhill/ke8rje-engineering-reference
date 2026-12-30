@@ -1,9 +1,9 @@
 ---
-title: Cruise Control for a Model Car
+title: Cruise Control for an Autonomous Car
 layout: entity
-permalink: /projects/rc-car-cruise-control/
+permalink: /projects/autonomous-car-cruise-control/
 
-id: rc-car-cruise-control
+id: autonomous-car-cruise-control
 entity: project
 institution: ohio-university
 competencies:
@@ -22,7 +22,7 @@ brief:
     text: In simulation, it stayed within about 0.04 m/s of the planned speed, even with a steady push on the car.
 ---
 
-A cruise control system for an electric radio-controlled car, designed and tested in simulation. It adjusts itself as the car changes speed. A classmate and I developed it in 2021 for a graduate course in [vehicle control](/coursework/ohio-university-ee-6103/) at Ohio University.
+A cruise control system for a small autonomous electric car developed at Ohio University. A classmate and I designed it and tested it on a simulation of that car in 2021, for a graduate course in [vehicle control](/coursework/ohio-university-ee-6103/).
 
 ## The Challenge
 
@@ -30,11 +30,11 @@ A car doesn't respond the same way at every speed. The grip between the tire and
 
 That makes one set of controller settings hard to live with. Settings chosen for 1 m/s were unstable at every higher speed we checked.
 
-## The Model
+## The Simulation
 
-The car weighs 4.76 kg and is driven by an electric motor through a 20-to-1 gear reduction. The model covers the motor, tire slip, rolling resistance and air drag, and it treats driving and braking separately.
+The simulation uses the car's physical measurements. It weighs 4.76 kg and is driven by an electric motor through a 20-to-1 gear reduction. The simulation covers the motor, tire slip, rolling resistance and air drag, and it treats driving and braking separately.
 
-We wrote a MATLAB program that simplified the model around each speed from 1 to 7 m/s. At each one, it checked whether the car was stable on its own and whether the motor voltage could control it.
+We wrote a MATLAB program that worked out simpler equations for the car around each speed from 1 to 7 m/s. At each one, it checked whether the car was stable on its own and whether the motor voltage could control it.
 
 ## The Controller
 
@@ -48,7 +48,7 @@ I also wrote a program that fits a smooth curve through the seven sets of drivin
 
 We had the car step up from 1 to 7 m/s and back down, with a constant 2-newton push it didn't know about.
 
-<figure><img src="/assets/images/projects/cruise-control.svg" alt="Two charts over 42 seconds. In the first, the car's speed follows steps from 1 up to 7 meters per second and back down. In the second, the speed error is about 0.2 without feedback and close to zero with it." width="880" height="530" loading="lazy"><figcaption class="caption">Results from our 2021 model, recalculated in 2026.</figcaption></figure>
+<figure><img src="/assets/images/projects/cruise-control.svg" alt="Two charts over 42 seconds. In the first, the car's speed follows steps from 1 up to 7 meters per second and back down. In the second, the speed error is about 0.2 without feedback and close to zero with it." width="880" height="530" loading="lazy"><figcaption class="caption">Results from our 2021 simulation, recalculated in 2026.</figcaption></figure>
 
 Without feedback, the car ran about 0.2 m/s too fast. With it, the error settled close to zero at every step. Keeping the 1 m/s settings for the whole run doesn't work: the wheels spin out on the way to 2 m/s.
 

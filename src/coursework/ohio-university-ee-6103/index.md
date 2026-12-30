@@ -14,7 +14,7 @@ credentials:
 competencies:
   - controls-engineering
 projects:
-  - rc-car-cruise-control
+  - autonomous-car-cruise-control
 ---
 
 Vehicle motion control theory and design. Six-degree-of-freedom models of aerospace, ground, and marine vehicles using nonlinear state equations, simplifying assumptions for controller design, and stabilization and trajectory-tracking controller design based on closed-loop dynamics assignment, supported by computer simulation.
