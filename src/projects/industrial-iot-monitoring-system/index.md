@@ -48,6 +48,8 @@ Each one was a sealed, battery-powered box that attached to a machine. An infrar
 
 Temperature changes slowly. Vibration doesn't, so it took more thought about how the sensor was read and how it related to the machine.
 
+<figure class="medium"><img src="/assets/images/photos/lora-sensors.jpg" alt="Six small clear boxes with black antennas on a wooden table, each holding a circuit board" width="1328" height="1286" loading="lazy"><figcaption class="caption">The finished boxes, sealed with a gasket to keep out dust and moisture.</figcaption></figure>
+
 ## The Electronics and Code
 
 I worked on the custom electronics for the sensors, power and radio. The code was C and C++ on Feather M0 boards, built with PlatformIO. It read the sensors, packed the data with a checksum, and sent it by [LoRa](/competencies/wireless-communications/), a long-range, low-power radio.
@@ -56,7 +58,11 @@ I worked on the custom electronics for the sensors, power and radio. The code wa
 
 One board collected the messages from every sensor and passed them to a PC. Our Windows application stored the readings and showed which sensors were active.
 
+<figure class="medium"><img src="/assets/images/photos/lora-gateway.jpg" alt="A clear box with an antenna, connected by USB cable to a laptop showing a table of readings and a graph" width="904" height="679" loading="lazy"><figcaption class="caption">The receiving board, connected to a laptop running the application.</figcaption></figure>
+
 Raw vibration is hard to read, so the application could also break it down by frequency. A change in those frequencies can point to a problem, such as a failing motor, before a person would notice it.
+
+<figure><img src="/assets/images/projects/mert-application.jpg" alt="Application window with a list of sensors in red and blue, a table of vibration readings, and a graph with peaks at several frequencies" width="967" height="521" loading="lazy"><figcaption class="caption">Vibration from one sensor, broken down by frequency. Active sensors are blue. These three images also appear in the IECON paper.</figcaption></figure>
 
 We demonstrated the system at the Kellogg's MorningStar Farms plant in Zanesville, Ohio, and did a quick check of how far apart the radios could be.
 

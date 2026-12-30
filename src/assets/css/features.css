@@ -546,6 +546,11 @@ figure .caption {
     height: auto;
 }
 
+/* Tall or low-resolution photos: do not stretch them */
+.prose figure.medium {
+    max-width: 30rem;
+}
+
 /* Water diagram on the aquarium page */
 
 .water {
