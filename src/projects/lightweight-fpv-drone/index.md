@@ -9,14 +9,13 @@ competencies:
   - mechanical-design
   - engineering-fabrication
   - cad-engineering-drafting
-documentation: in-progress
 brief:
   - label: Goal
     text: Long flights and long range from a very light 6-inch drone.
-  - label: The idea
-    text: Keep the airframe as light as possible, run it on 6S, and spend the weight on a big lithium-ion battery.
   - label: What I did
-    text: Modified an open-source frame, had it cut in carbon fiber, and built the drone around it.
+    text: Modified an open-source frame, had it cut in carbon fiber, and built it around a 6S lithium-ion battery.
+  - label: What I learned
+    text: I packed too many features into too small a space, and the build quality and cooling suffered.
 ---
 
 One of my first attempts at an ultralight, long-range FPV drone, built in 2021 on a 6-inch frame with a 6S battery and digital video.
@@ -51,6 +50,15 @@ It's two plates: a 4 mm body with the arms built in, and a 1.5 mm top. The motor
 
 I bought an analog video transmitter first, then switched to digital that summer. Without the battery, the drone came to 226 grams on the scale.
 
-## Back on the bench
+## What went wrong
 
-I picked it up again in 2026. It has a newer GPS and compass, installed and calibrated, and a DJI O4 Air Unit Pro to replace the original video system.
+I tried to pack too many features into too small a package. Build quality suffered, and so did the airflow. The flight controller needed cooling, and the digital video unit runs very hot. Neither one got enough air.
+
+## The next one
+
+I'm working on a new version in 2026, with a new frame and a new camera system. This time the layout comes first:
+
+- Proper spacing for the camera, the transmitters and the wiring
+- The GPS mounted away from the flight controller, to cut down on noise
+- Better airflow over the parts that get hot
+- A cleaner build overall
