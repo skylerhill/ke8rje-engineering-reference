@@ -13,6 +13,8 @@ credentials:
   - zane-state-college-ats-electro-mechanical-engineering-technology
 competencies:
   - robotics
+projects:
+  - rv-2sq-robotic-welding-attachment
 ---
 
 Introduction to robotics, including coordinate systems, drives, programming, and applications, with laboratories programming electric servo robots and integrating them into work cells.

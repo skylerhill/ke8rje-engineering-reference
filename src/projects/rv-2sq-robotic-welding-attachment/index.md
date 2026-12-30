@@ -5,6 +5,7 @@ permalink: /projects/rv-2sq-robotic-welding-attachment/
 
 id: rv-2sq-robotic-welding-attachment
 entity: project
+institution: zane-state-college
 competencies:
   - robotics
   - industrial-automation
@@ -21,7 +22,7 @@ photo: tig-torch
 photo_caption: "A handheld TIG welding torch and its parts. This isn't the robot attachment."
 ---
 
-A welding attachment for a Mitsubishi RV-2SQ industrial robot. I modeled it in 3D around off-the-shelf parts, assembled it and programmed the robot to use it. It was one of my early school projects.
+A welding attachment for a Mitsubishi RV-2SQ industrial robot. I modeled it in 3D around off-the-shelf parts, assembled it and programmed the robot to use it. It was an early school project, for a [robotics course](/coursework/zane-state-college-mech-2800/) at Zane State College in spring 2013.
 
 ## The Design
 
