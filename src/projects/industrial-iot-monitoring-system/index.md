@@ -52,7 +52,7 @@ Temperature changes slowly. Vibration doesn't, so it took more thought about how
 
 ## The Electronics and Code
 
-I worked on the custom electronics for the sensors, power and radio. The code was C and C++ on Feather M0 boards, built with PlatformIO. It read the sensors, packed the data with a checksum, and sent it by [LoRa](/competencies/wireless-communications/), a long-range, low-power radio.
+I worked on the custom electronics for the sensors, power and radio. The code was C and C++ on Feather M0 boards, built with PlatformIO. It read the sensors, packed the data and sent it by [LoRa](/competencies/wireless-communications/), a long-range, low-power radio.
 
 ## From Vibration to Diagnosis
 
@@ -68,11 +68,13 @@ We demonstrated the system at the Kellogg's MorningStar Farms plant in Zanesvill
 
 ## Can You Trust the Reading?
 
-Reading a digital sensor doesn't prove the reading is right. We calibrated the sensors: we compared the sensors with reference measurements and looked at how far off they were.
+Reading a digital sensor doesn't prove the reading is right. I calibrated the sensors by comparing them with reference measurements and looking at how far off they were.
 
 ## Can You Trust the Radio?
 
-We ran repeated tests to measure how reliable the radio link was under representative conditions, and to find its limits.
+I ran repeated tests to measure how reliable the radio link was under representative conditions, and to find its limits.
+
+Each message also carried a checksum, a number worked out from the data that shows whether it arrived the way it was sent. That was Josh's idea.
 
 ## My Role
 
