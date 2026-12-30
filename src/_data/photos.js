@@ -25,7 +25,7 @@ module.exports = {
         "height": 750,
         "alt": "Baker Systems Engineering, a long red brick building with tall narrow windows, behind white flowering trees",
         "caption": "Baker Systems Engineering at Ohio State, where I worked. Photo taken in 2021.",
-        "credit": "Photo by ChillyBlanket, cropped",
+        "credit": "Photo by ChillyBlanket",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
