@@ -57,7 +57,7 @@ These are described in general terms, without the equipment they came from.
 
 ## In a Research Project
 
-My team's [wireless machine sensors](/projects/industrial-iot-monitoring-system/) had four problems worth writing down: messages that didn't say which sensor sent them, a clear box that seemed to block infrared, a temperature sensor that saw too much, and a radio that struggled through block walls.
+My team's [wireless machine sensors](/projects/industrial-iot-monitoring-system/) had five problems worth writing down: messages that didn't say which sensor sent them, a meter too slow to see the radio transmit, a clear box that seemed to block infrared, a temperature sensor that saw too much, and a radio that struggled through block walls.
 
 ## In My Own Work
 

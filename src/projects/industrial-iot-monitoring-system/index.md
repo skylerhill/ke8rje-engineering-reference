@@ -71,13 +71,19 @@ Josh and Ben took the system to the Kellogg's MorningStar Farms plant in Zanesvi
 
 **We couldn't tell the sensors apart.** Early on, readings reached the receiver, but nothing in the message said which sensor sent it. The basic radio driver didn't support addresses, so we added the part of its library that does. Each message then carried its sender's address, the type of data and the reading, and the receiver confirmed it had arrived.
 
+**The meter couldn't see the radio transmit.** We wanted to know how much battery current each transmission used, but our Fluke 87 only showed very low readings. The messages were arriving, so we didn't know whether to doubt the board or the meter.
+
+The meter was fine, just too slow for this job. A short message lasts less than a tenth of a second, and the meter's display updates four times a second. We switched to an old Simpson analog meter and watched its needle swing up with each transmission.
+
+A needle takes time to move too, so it couldn't show the exact peak, but it let us estimate the current during a transmission. Today I would use an oscilloscope across a small resistor, or the Fluke's own peak-capture mode.
+
 **The clear box wasn't clear to infrared.** The polycarbonate enclosure appeared to block the infrared light the temperature sensor needed. A material you can see through can still stop the longer wavelengths that heat gives off. I researched plastics that let them pass, and polyethylene looked like the best choice.
 
 **The temperature sensor saw too much.** It reads the average of everything in its view. Beyond about six inches, that included whatever was around the machine. We got a sensor with a narrower view to try, and proposed a copper tube to block the rest.
 
 **The radio struggled indoors.** At the Kellogg's plant, block walls and winding corridors got in its way. We hadn't tried higher power or slower, longer-range settings yet, so our report recommended testing those next.
 
-We fixed the first problem. For the other three, we found the cause or a likely one and proposed what to try, but the project ended before we could prove a fix.
+We solved the first two. For the other three, we found the cause or a likely one and proposed what to try, but the project ended before we could prove a fix.
 
 ## Can You Trust the Reading?
 
