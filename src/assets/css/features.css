@@ -366,6 +366,22 @@ figure .caption {
     }
 }
 
+/* Project pictures that link to the project. They grow a little on hover. */
+
+.photo-link {
+    display: block;
+}
+
+.photo-link img {
+    transition: transform 0.2s ease;
+}
+
+@media (hover: hover) {
+    .photo-link:hover img {
+        transform: scale(1.04);
+    }
+}
+
 .stations {
     display: grid;
     gap: 3rem;
