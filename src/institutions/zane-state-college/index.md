@@ -7,6 +7,7 @@ id: zane-state-college
 entity: institution
 location: Zanesville, Ohio
 photo: y-bridge
+photo_caption: "The Y-Bridge in Zanesville, Ohio, the city where I studied and later taught at Zane State."
 ---
 
 Zane State, in Zanesville, Ohio, is where I started in engineering technology. I later taught there for eight years.

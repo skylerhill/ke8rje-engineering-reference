@@ -34,6 +34,7 @@ standards:
   - nfpa-79
 image: /assets/images/projects/drift-trace.svg
 image_alt: "Generic drawing of an instrument rack showing a slowly drifting signal"
+image_caption: "Drift is a reading that slowly moves when it should hold still. An illustration, not real test data."
 brief:
   - label: Problem
     text: "A highly sensitive test that commercial equipment alone could not support."

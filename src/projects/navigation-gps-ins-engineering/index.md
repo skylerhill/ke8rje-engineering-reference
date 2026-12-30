@@ -24,6 +24,7 @@ brief:
   - label: Tools
     text: "MATLAB and Simulink."
 photo: inertial-navigation
+photo_caption: "Inertial navigation controls from Project SPIRE, an early system from the 1950s. My project also used motion sensors to track position, with GPS to correct their drift."
 ---
 
 A navigation solution that combines GPS with inertial sensors through a fifteen-state Kalman filter. I developed it in MATLAB and Simulink in 2022 as part of my graduate work at Ohio University.

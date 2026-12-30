@@ -11,6 +11,7 @@ end: 2015-03
 employer: amg-vanadium
 image: /assets/images/projects/utility-map.svg
 image_alt: "Generic drawing of a plant utility map with buildings, tanks and pipe runs"
+image_caption: "A utility map, like the ones I drew in AutoCAD. An illustration, not a real AMG Vanadium drawing."
 ---
 
 I made and updated CAD drawings at a working industrial plant, and helped get its equipment and drawing records in order.

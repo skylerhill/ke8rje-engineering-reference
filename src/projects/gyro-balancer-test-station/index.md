@@ -46,6 +46,7 @@ comparison:
   share: 0.83%
 image: /assets/images/projects/gyroscope.svg
 image_alt: "Generic drawing of a gyroscope"
+image_caption: "A gyroscope: a spinning rotor held in rings that let it keep its direction. An illustration, not the actual gyro."
 ---
 
 A new digital test system for balancing precision gyros. I was the electrical subject matter expert on the project. The new system replaced analog measurement and control, and cut one balancing measurement from about 20 minutes to about 10 seconds.

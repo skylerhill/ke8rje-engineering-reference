@@ -42,6 +42,10 @@ How pages on this site should sound. Follow it for every new page and edit.
 
 End every caption with a period, including the photo credit.
 
+A caption should say what the picture has to do with the page. When it is a
+stand-in, say so plainly ("This one isn't from our lab"). Use `photo_caption` or
+`image_caption` in the page's front matter.
+
 Set `photo` in a page's front matter to a name from `src/_data/photos.js`.
 The robot photos (`robot-*.jpg`) are Skyler's own, from the Zane State lab in
 December 2018. They show the robot the lab had before the overhaul, not

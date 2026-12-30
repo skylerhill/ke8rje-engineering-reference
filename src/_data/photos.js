@@ -4,6 +4,9 @@
  *
  *     photo: orton-hall
  *
+ * To say what the photo has to do with one page, add `photo_caption` there.
+ * It replaces the caption below. The credit and license still show.
+ *
  * Only use photos we took, that we have permission to use, or whose license
  * allows it. Always credit the photographer.
  */
@@ -154,7 +157,7 @@ module.exports = {
         "width": 1113,
         "height": 404,
         "alt": "A gray YFQ-44A uncrewed aircraft parked inside a test chamber under amber lights",
-        "caption": "YFQ-44A in a test chamber, 2025.",
+        "caption": "The YFQ-44A, also called Fury, in a test chamber in 2025.",
         "credit": "U.S. Air Force photo, cropped",
         "license": "",
         "licenseUrl": ""

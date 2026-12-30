@@ -36,6 +36,7 @@ standards:
   - nfpa-79
 image: /assets/images/projects/impedance-bridge.svg
 image_alt: "Generic drawing of a textbook bridge measurement circuit"
+image_caption: "A bridge circuit, a textbook way to measure impedance. An illustration, not the station's design."
 brief:
   - label: Problem
     text: "A precision measurement that depended on obsolete analog circuitry."

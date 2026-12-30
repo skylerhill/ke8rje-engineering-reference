@@ -10,6 +10,7 @@ start: 2015-06
 end: 2019-08
 employer: zane-state-college
 photo: robot-arm
+photo_caption: "The robot in the Zane State lab in December 2018, while I was teaching there part time. My photo."
 ---
 
 I taught electrical and electronics courses and labs part time, with a focus on how the theory shows up in real equipment.

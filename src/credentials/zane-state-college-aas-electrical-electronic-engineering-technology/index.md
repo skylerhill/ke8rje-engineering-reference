@@ -11,6 +11,7 @@ field: Electrical/Electronic Engineering Technology
 start: 2014-08
 end: 2016-05
 photo: plc
+photo_caption: "A programmable logic controller (PLC), one of the industrial controls I studied for this degree."
 ---
 
 My associate degree in electrical and electronic engineering technology from Zane State.

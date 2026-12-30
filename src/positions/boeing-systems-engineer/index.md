@@ -12,6 +12,7 @@ employer: boeing
 standards:
   - mil-std-882e
 photo: missile-gallery
+photo_caption: "A Minuteman III, with the green band, at the National Museum of the U.S. Air Force in Dayton. I designed test equipment for parts of its guidance system. My photo."
 ---
 
 I designed mission-critical electrical test systems for guidance and control hardware. I worked as both a systems engineer and an electrical engineer, and was the lead engineer on one of the projects.

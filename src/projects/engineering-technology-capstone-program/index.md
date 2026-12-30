@@ -22,6 +22,7 @@ brief:
   - label: Approach
     text: "Technical guidance throughout, with the students responsible for the solution."
 photo: plc
+photo_caption: "A PLC in a control cabinet. Most student projects mixed electrical, mechanical, control or automation parts. This isn't one of them."
 ---
 
 Capstone design projects at Zane State, where students plan, build, test and explain something of their own. I helped develop and coordinate the program.
