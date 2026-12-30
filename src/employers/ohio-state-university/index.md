@@ -6,7 +6,7 @@ permalink: /employers/ohio-state-university/
 id: ohio-state-university
 entity: employer
 location: "Columbus, Ohio"
-photo: orton-hall
+photo: baker-systems
 ---
 
 I worked at Ohio State as a [Student Tech Support Specialist](/positions/ohio-state-university-student-tech-support-specialist/), helping people with computer hardware and software.

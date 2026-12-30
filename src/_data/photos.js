@@ -19,6 +19,16 @@ module.exports = {
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
+    "baker-systems": {
+        "src": "/assets/images/photos/baker-systems.jpg",
+        "width": 1440,
+        "height": 750,
+        "alt": "Baker Systems Engineering, a long red brick building with tall narrow windows, behind white flowering trees",
+        "caption": "Baker Systems Engineering at Ohio State, where I worked. Photo taken in 2021.",
+        "credit": "Photo by ChillyBlanket, cropped",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
     "cutler-hall": {
         "src": "/assets/images/photos/cutler-hall.jpg",
         "width": 940,

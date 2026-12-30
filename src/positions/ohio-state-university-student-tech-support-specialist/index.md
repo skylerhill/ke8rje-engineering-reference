@@ -9,7 +9,7 @@ location: "Columbus, Ohio"
 start: 2013-08
 end: 2014-05
 employer: ohio-state-university
-photo: orton-hall
+photo: baker-systems
 ---
 
 I helped people at Ohio State with computer problems: hardware, software, accounts and setup.
