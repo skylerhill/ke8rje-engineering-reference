@@ -15,9 +15,9 @@ software:
 brief:
   - label: Problem
     text: "Plant information was spread across drawings, field notes and other records."
-  - label: What I did
+  - label: What I Did
     text: "Mapped utilities in AutoCAD and helped organize the equipment and drawing records."
-  - label: Why it matters
+  - label: Why It Matters
     text: "Maintenance and future changes depend on drawings that match the plant."
 image: /assets/images/projects/utility-map.svg
 image_alt: "Generic drawing of a plant utility map with buildings, tanks and pipe runs"
@@ -25,7 +25,7 @@ image_alt: "Generic drawing of a plant utility map with buildings, tanks and pip
 
 Utility maps and organized equipment records for a working industrial plant. I created and revised the drawings in AutoCAD and helped consolidate the records as an intern at AMG Vanadium.
 
-## The problem
+## The Problem
 
 Information about the plant was spread across drawings, field notes and other records. Anyone doing maintenance or planning a change needed it in one place, and needed it to match what was really there.
 
@@ -33,12 +33,12 @@ Information about the plant was spread across drawings, field notes and other re
 
 I helped document the underground and surface utilities. I took field information and old records and turned them into [AutoCAD](/software/autocad/) drawings showing where everything ran.
 
-## Drawings and records
+## Drawings and Records
 
 I also updated existing drawings and helped organize equipment and drawing records so they could be searched. That meant thinking about how an engineer or a maintenance tech would go looking for something later.
 
 Every change had to keep the drawing matched to the real plant, so [revisions were tracked](/competencies/configuration-management/).
 
-## My role
+## My Role
 
 Reading field and older records, utility mapping, AutoCAD drafting, drawing updates, and organizing the records.

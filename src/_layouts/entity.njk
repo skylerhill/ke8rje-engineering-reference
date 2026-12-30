@@ -49,7 +49,7 @@ layout: base.njk
     {% set pic = photos[photo] %}
     <figure class="page-photo">
         <img src="{{ pic.src }}" alt="{{ pic.alt }}" width="{{ pic.width }}" height="{{ pic.height }}">
-        <figcaption class="caption">{{ pic.caption }}{% if pic.credit %} {{ pic.credit }}{% if pic.license %}, <a href="{{ pic.licenseUrl }}" rel="external license">{{ pic.license }}</a>, cropped{% endif %}{% endif %}</figcaption>
+        <figcaption class="caption">{{ pic.caption }}{% if pic.credit %} {{ pic.credit }}{% if pic.license %}, <a href="{{ pic.licenseUrl }}" rel="external license">{{ pic.license }}</a>, cropped{% endif %}.{% endif %}</figcaption>
     </figure>
     {% endif %}
 

@@ -155,7 +155,10 @@ function resolveUrl(value, pageUrl) {
         return null;
     }
 
-    const [pathPart, fragment = null] = value.split("#");
+    const [address, fragment = null] = value.split("#");
+
+    /* A query such as ?v=1234 only versions a file; it is not part of its path. */
+    const pathPart = address.split("?")[0];
 
     if (pathPart === "") {
         return { path: pageUrl, fragment, prefixed: true };

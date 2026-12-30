@@ -1,5 +1,6 @@
 const fs = require("node:fs");
 const path = require("node:path");
+const crypto = require("node:crypto");
 
 /*
  * Site-wide information shared by every layout.
@@ -12,7 +13,24 @@ const path = require("node:path");
 
 const PORTRAIT = "assets/images/portrait.jpg";
 
+/*
+ * Stylesheets, in order. The version comes from their contents, so browsers
+ * fetch new styles as soon as they change instead of keeping an old copy.
+ */
+
+const CSS = path.join(__dirname, "..", "assets", "css");
+const STYLES = ["variables", "reset", "typography", "layout", "components", "features", "utilities"]
+    .map((name) => `${name}.css`);
+
+const styleVersion = crypto
+    .createHash("sha256")
+    .update(STYLES.map((file) => fs.readFileSync(path.join(CSS, file), "utf8")).join("\n"))
+    .digest("hex")
+    .slice(0, 8);
+
 module.exports = {
+    styles: STYLES,
+    styleVersion,
     portrait: fs.existsSync(path.join(__dirname, "..", PORTRAIT)) ? `/${PORTRAIT}` : null,
     title: "KE8RJE Engineering Reference",
     shortTitle: "KE8RJE",

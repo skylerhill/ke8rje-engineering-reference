@@ -37,9 +37,9 @@ image_alt: "Generic drawing of an instrument rack showing a slowly drifting sign
 brief:
   - label: Problem
     text: "A highly sensitive test that commercial equipment alone could not support."
-  - label: What I did
+  - label: What I Did
     text: "Designed custom power supply and control circuits and integrated them with commercial hardware."
-  - label: The hard part
+  - label: The Hard Part
     text: "Keeping power, control and measurement stable enough that none of them affected the result."
 ---
 
@@ -51,22 +51,22 @@ A new electrical design for a precision drift test station. As the electrical en
 
 **What was tested:** how much the gyro drifts. The Earth turns slowly, so even a small drift can throw off the heading. The station has to detect very small changes without adding any of its own.
 
-## The challenge
+## The Challenge
 
 Drift testing is sensitive to small changes in excitation, control and measurement. Some of the original circuits had no commercial equivalent, so I first had to establish, at the circuit and system level, exactly what the test needed from them.
 
-## The design
+## The Design
 
 I used commercial hardware where it met the requirements and designed custom circuits where it didn't. The custom work covered power, control and the interfaces between them.
 
 Small deviations could affect the whole test, so signal integrity, stability and the interaction between power, control and measurement drove the design.
 
-## Requirements and design review
+## Requirements and Design Review
 
 I developed the requirements, traced them through the design, and planned how each one would be [verified](/competencies/verification-validation/). I also evaluated design alternatives and worked through the technical problems that crossed from one part of the system to another.
 
 The station had to be safe, maintainable and practical to support for a long time, so those counted in every choice along with performance.
 
-## My role
+## My Role
 
 System analysis, requirements, electrical design, custom power and control circuits, component selection, interface definition, troubleshooting, verification planning and engineering documentation.

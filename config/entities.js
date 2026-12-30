@@ -284,8 +284,8 @@ const RELATIONSHIPS = [
         target: "standards",
         many: true,
         required: false,
-        label: "Standards referenced",
-        reverse: "Referenced in positions"
+        label: "Standards Referenced",
+        reverse: "Referenced in Positions"
     },
     {
         source: "projects",
@@ -311,8 +311,8 @@ const RELATIONSHIPS = [
         target: "competencies",
         many: true,
         required: false,
-        label: "Competencies demonstrated",
-        reverse: "Demonstrated in projects"
+        label: "Competencies Demonstrated",
+        reverse: "Demonstrated in Projects"
     },
     {
         source: "projects",
@@ -320,8 +320,8 @@ const RELATIONSHIPS = [
         target: "software",
         many: true,
         required: false,
-        label: "Software and tools used",
-        reverse: "Used in projects"
+        label: "Software and Tools Used",
+        reverse: "Used in Projects"
     },
     {
         source: "projects",
@@ -329,8 +329,8 @@ const RELATIONSHIPS = [
         target: "standards",
         many: true,
         required: false,
-        label: "Standards referenced",
-        reverse: "Referenced in projects"
+        label: "Standards Referenced",
+        reverse: "Referenced in Projects"
     },
     {
         source: "coursework",
@@ -357,7 +357,7 @@ const RELATIONSHIPS = [
         target: "studies",
         many: false,
         required: false,
-        label: "Non-degree study",
+        label: "Non-Degree Study",
         reverse: "Coursework"
     },
     {
@@ -366,8 +366,8 @@ const RELATIONSHIPS = [
         target: "competencies",
         many: true,
         required: false,
-        label: "Subject areas",
-        reverse: "Related coursework"
+        label: "Subject Areas",
+        reverse: "Related Coursework"
     },
     {
         source: "coursework",
@@ -375,8 +375,8 @@ const RELATIONSHIPS = [
         target: "software",
         many: true,
         required: false,
-        label: "Software used",
-        reverse: "Used in coursework"
+        label: "Software Used",
+        reverse: "Used in Coursework"
     },
     {
         source: "coursework",
@@ -384,8 +384,8 @@ const RELATIONSHIPS = [
         target: "projects",
         many: true,
         required: false,
-        label: "Related projects",
-        reverse: "Related coursework"
+        label: "Related Projects",
+        reverse: "Related Coursework"
     },
     {
         source: "credentials",
@@ -394,7 +394,7 @@ const RELATIONSHIPS = [
         many: false,
         required: true,
         label: "Institution",
-        reverse: "Academic credentials"
+        reverse: "Academic Credentials"
     },
     {
         source: "studies",
@@ -403,7 +403,7 @@ const RELATIONSHIPS = [
         many: false,
         required: true,
         label: "Institution",
-        reverse: "Non-degree study"
+        reverse: "Non-Degree Study"
     },
     {
         source: "publications",
@@ -411,7 +411,7 @@ const RELATIONSHIPS = [
         target: "projects",
         many: true,
         required: false,
-        label: "Associated projects",
+        label: "Associated Projects",
         reverse: "Publications"
     },
     {
@@ -420,7 +420,7 @@ const RELATIONSHIPS = [
         target: "competencies",
         many: true,
         required: false,
-        label: "Subject areas",
+        label: "Subject Areas",
         reverse: "Publications"
     },
     {
@@ -429,7 +429,7 @@ const RELATIONSHIPS = [
         target: "competencies",
         many: true,
         required: false,
-        label: "Associated competencies",
+        label: "Associated Competencies",
         reverse: "Certifications"
     }
 ];

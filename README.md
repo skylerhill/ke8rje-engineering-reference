@@ -26,7 +26,7 @@ npm run serve      # local preview at http://localhost:8080
 | `config/entities.js` | Schema: collections, relationships, labels, navigation |
 | `lib/reference.js` | Relationship graph used by every template |
 | `src/_layouts/`, `src/_includes/components/` | Nunjucks layouts and components |
-| `src/assets/css/` | Modular stylesheets (`main.css` imports the rest) |
+| `src/assets/css/` | Modular stylesheets, loaded in the order set in `src/_data/site.js` |
 | `data/imports/*.json` | Import seed data |
 | `scripts/` | Authoring, import, validation, and verification tools |
 

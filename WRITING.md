@@ -12,6 +12,14 @@ How pages on this site should sound. Follow it for every new page and edit.
   term when it is the right one, and explain it if a reader may not know it.
 - Short sentences and short paragraphs. Vary them.
 
+## Capitals
+
+- Titles and headings: capitalize every main word ("High Explosives Class",
+  "What I Did"). Keep short words like "a", "of", "and" and "to" lowercase
+  unless they come first or last.
+- Full sentences used as large text, such as the home page opener, are
+  capitalized like any other sentence.
+
 ## Credit
 
 - Lead with what was designed, led, solved or proven, then the result.
@@ -24,6 +32,8 @@ How pages on this site should sound. Follow it for every new page and edit.
   known, leave it out or ask.
 
 ## Photos
+
+End every caption with a period, including the photo credit.
 
 Set `photo` in a page's front matter to a name from `src/_data/photos.js`.
 The robot photo, `robot-placeholder`, is a stand-in until there are photos of
