@@ -9,7 +9,7 @@ location: "Zanesville, Ohio"
 start: 2015-06
 end: 2019-08
 employer: zane-state-college
-photo: lcr
+photo: robot-arm
 ---
 
 I taught electrical and electronics courses and labs part time, with a focus on how the theory shows up in real equipment.

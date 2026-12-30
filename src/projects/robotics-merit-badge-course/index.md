@@ -41,6 +41,8 @@ This session started with safety, including first aid for cuts, burns and eye in
 
 Then it moved to design: choosing between a kit and building from scratch, picking a task, and working through the design cycle. It also covered what belongs in an engineering notebook, including the ideas that didn't work.
 
+<figure><img src="/assets/images/projects/merit-badge-design-cycle.png" alt="Slide titled The Design Cycle, with six steps joined by arrows: identifying, understanding, analyzing, evaluating, synthesizing and communicating" width="1597" height="837" loading="lazy"><figcaption class="caption">My design cycle slide from session 2, with the background photo removed.</figcaption></figure>
+
 ## Session 3: Where It Leads
 
 The last session compared three youth competitions, VEX, Botball and FIRST, by age, team size and time commitment. It finished with careers in robotics and the education, training and experience they take.
