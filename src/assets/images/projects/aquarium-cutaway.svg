@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 14 680 646" width="680" height="646" role="img" font-family="Arial, Helvetica, sans-serif"><title>Cutaway of the aquarium and sump</title>
+<rect x="60" y="14" width="680" height="646" fill="#17324a"/>
+<rect x="130" y="50" width="540" height="168" fill="#1a3d58" stroke="#d3e2ee" stroke-width="2.5" />
+<rect x="132" y="72" width="536" height="144" fill="#2b6a94" stroke="none" stroke-width="0" />
+<text x="400" y="40" fill="#d3e2ee" font-size="17" text-anchor="middle" font-weight="600">Display tank, 40-gallon long</text>
+<path d="M310 84V206" fill="none" stroke="#9cc0da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<path d="M490 84V206" fill="none" stroke="#9cc0da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="220" y="190" fill="#d3e2ee" font-size="15" text-anchor="middle" font-weight="400">High current</text>
+<text x="400" y="190" fill="#d3e2ee" font-size="15" text-anchor="middle" font-weight="400">Medium</text>
+<text x="580" y="190" fill="#d3e2ee" font-size="15" text-anchor="middle" font-weight="400">Low</text>
+<path d="M150 105H285M277 99L285 105L277 111" fill="none" stroke="#d3e2ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M150 128H285M277 122L285 128L277 134" fill="none" stroke="#d3e2ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M150 151H285M277 145L285 151L277 157" fill="none" stroke="#d3e2ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M345 115H420M413 110L420 115L413 120" fill="none" stroke="#d3e2ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M345 140H420M413 135L420 140L413 145" fill="none" stroke="#d3e2ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M545 128H580M574 123L580 128L574 133" fill="none" stroke="#d3e2ee" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="100" y="220" width="600" height="16" fill="#101d29" stroke="#d3e2ee" stroke-width="2" />
+<rect x="100" y="236" width="24" height="344" fill="#22384a" stroke="#d3e2ee" stroke-width="2" />
+<rect x="676" y="236" width="24" height="344" fill="#22384a" stroke="#d3e2ee" stroke-width="2" />
+<rect x="100" y="580" width="600" height="14" fill="#101d29" stroke="#d3e2ee" stroke-width="2" />
+<rect x="160" y="390" width="480" height="186" fill="#1a3d58" stroke="#d3e2ee" stroke-width="2.5" />
+<rect x="162" y="430" width="476" height="144" fill="#2b6a94" stroke="none" stroke-width="0" />
+<text x="400" y="376" fill="#d3e2ee" font-size="17" text-anchor="middle" font-weight="600">Sump, 40-gallon breeder</text>
+<path d="M540 392V545" fill="none" stroke="#d3e2ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M395 440V574" fill="none" stroke="#d3e2ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M255 440V574" fill="none" stroke="#d3e2ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="588" cy="462" r="26" fill="#eef3f6" stroke="#f0a46c" stroke-width="3"/><circle cx="588" cy="462" r="8" fill="#1a3d58"/>
+<path d="M420 572C411 556 429 542 420 526" fill="none" stroke="#8fce93" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M440 572C431 550 449 532 440 510" fill="none" stroke="#8fce93" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M462 572C453 554 471 540 462 522" fill="none" stroke="#8fce93" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M484 572C475 549 493 529 484 506" fill="none" stroke="#8fce93" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M508 572C499 555 517 541 508 524" fill="none" stroke="#8fce93" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="270.0" cy="563" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="285.5" cy="563" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="301.0" cy="563" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="316.5" cy="563" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="332.0" cy="563" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="347.5" cy="563" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="363.0" cy="563" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="378.5" cy="563" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="275.0" cy="549" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="290.5" cy="549" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="306.0" cy="549" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="321.5" cy="549" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="337.0" cy="549" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="352.5" cy="549" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="368.0" cy="549" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="383.5" cy="549" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="270.0" cy="535" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="285.5" cy="535" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="301.0" cy="535" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="316.5" cy="535" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="332.0" cy="535" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="347.5" cy="535" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="363.0" cy="535" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="378.5" cy="535" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="275.0" cy="521" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="290.5" cy="521" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="306.0" cy="521" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="321.5" cy="521" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="337.0" cy="521" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="352.5" cy="521" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="368.0" cy="521" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<circle cx="383.5" cy="521" r="6" fill="#d9cdb4" stroke="#6b5c40"/>
+<rect x="185" y="540" width="46" height="32" fill="#101d29" stroke="#f0a46c" stroke-width="2.5" />
+<path d="M208 540V250H115V62H150" fill="none" stroke="#f0a46c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M142 55L151 62L142 69" fill="none" stroke="#f0a46c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M650 100H688V262H588V428" fill="none" stroke="#d3e2ee" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M580 419L588 428L596 419" fill="none" stroke="#d3e2ee" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M640 100H650" fill="none" stroke="#d3e2ee" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="588" cy="614" r="12" fill="#f0a46c"/>
+<text x="588" y="619" fill="#17324a" font-size="14" text-anchor="middle" font-weight="700">1</text>
+<text x="588" y="646" fill="#d3e2ee" font-size="15" text-anchor="middle" font-weight="400">Roller</text>
+<circle cx="467" cy="614" r="12" fill="#f0a46c"/>
+<text x="467" y="619" fill="#17324a" font-size="14" text-anchor="middle" font-weight="700">2</text>
+<text x="467" y="646" fill="#d3e2ee" font-size="15" text-anchor="middle" font-weight="400">Refugium</text>
+<circle cx="325" cy="614" r="12" fill="#f0a46c"/>
+<text x="325" y="619" fill="#17324a" font-size="14" text-anchor="middle" font-weight="700">3</text>
+<text x="325" y="646" fill="#d3e2ee" font-size="15" text-anchor="middle" font-weight="400">Biomedia</text>
+<circle cx="208" cy="614" r="12" fill="#f0a46c"/>
+<text x="208" y="619" fill="#17324a" font-size="14" text-anchor="middle" font-weight="700">4</text>
+<text x="208" y="646" fill="#d3e2ee" font-size="15" text-anchor="middle" font-weight="400">Pump</text>
+<text x="602" y="312" fill="#d3e2ee" font-size="15" text-anchor="start" font-weight="400">Drain</text>
+<text x="222" y="312" fill="#f0a46c" font-size="15" text-anchor="start" font-weight="400">Return</text>
+</svg>

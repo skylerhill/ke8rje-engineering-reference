@@ -41,6 +41,8 @@ Water coming down from the tank hits a ClariSea fleece roller first, which takes
 
 Next is the biomedia chamber: ceramic media, plus a coarse plastic foam that gives beneficial bacteria more surface to live on. The last chamber holds the pump that sends the water back up.
 
+<figure><img src="/assets/images/projects/aquarium-cutaway.svg" alt="Cutaway drawing: water drains from the display tank into the sump below, passes through the roller, refugium, biomedia and pump chambers, and returns to the tank" width="680" height="646" loading="lazy"><figcaption class="caption">A drawing of the plan, not to scale. The positions of the pipes and dividers are only examples.</figcaption></figure>
+
 ## Three Currents
 
 The tank is meant to have three zones: high, medium and low current. Hillstream loaches want fast water. Smaller, slower fish don't. A long tank leaves room for both.

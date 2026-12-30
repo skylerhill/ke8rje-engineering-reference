@@ -22,3 +22,5 @@ planned_topics:
 ---
 
 Software that identifies trading cards from photos, classifies them and keeps a catalog. It's a personal project.
+
+<figure><img src="/assets/images/projects/card-tracker-test-run.png" alt="Left: a tilted placeholder card outlined in green. Right: a collection report with a progress bar for each card set" width="1650" height="960" loading="lazy"><figcaption class="caption">A test on 24 placeholder cards, not photos of real ones. The program finds each card (green outline), reads its name and number, and checks it off a list. It matched 23 and flagged one for me to check.</figcaption></figure>

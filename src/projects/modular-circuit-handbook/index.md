@@ -17,9 +17,8 @@ software:
   - git
   - github
 documentation: in-progress
-image: /assets/images/projects/impedance-bridge.svg
-image_alt: "Drawing of a textbook bridge measurement circuit"
-image_caption: "A bridge circuit, drawn as an example of a circuit schematic. This isn't a page from the book."
 ---
 
 A handbook of practical circuits I'm writing. Each one has a schematic you can reuse and an explanation of how it works.
+
+<figure class="medium"><img src="/assets/images/projects/handbook-555-page.png" alt="A page titled Atlas 010, 555 Astable Oscillator, with a schematic, a table of questions such as What does it do, and a short list of limits and cautions" width="1070" height="1660" loading="lazy"><figcaption class="caption">A page from the manuscript. The book has 106 of these reference circuits. This one makes a repeating pulse with a 555 timer.</figcaption></figure>
