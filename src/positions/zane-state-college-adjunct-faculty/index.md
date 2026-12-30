@@ -22,6 +22,10 @@ I covered electrical and electronics basics, [circuit analysis](/competencies/ci
 
 I guided students through building circuits, using test equipment safely, taking measurements, and explaining the differences between calculated and measured results. I also gave individual help to students who needed it.
 
+## Working With Scouts
+
+In early 2018, I created and taught a [three-session robotics course](/projects/robotics-merit-badge-course/) as a merit badge counselor, at the Merit College that Zane State hosted for Boy Scouts.
+
 ## What Came Next
 
 This led to my [full-time teaching job](/positions/zane-state-college-instructor/) at Zane State.
