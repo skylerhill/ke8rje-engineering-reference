@@ -39,9 +39,7 @@ My original results were wrong, and the paper I wrote said so. The error I chart
 
 ## Going Back to Fix It
 
-In 2026 I went back to find out why, using Claude, an AI assistant, to help trace the code and rerun the data.
-
-The first step was to reproduce the 2021 charts from the same recordings. Once those matched, each part of the calculation could be checked against the surveyed locations. That turned up four mistakes. Only a few lines had to change.
+In 2026 I went back to the project to find out why. The first step was to reproduce the 2021 charts from the same recordings. Once those matched, each part of the calculation could be checked against the surveyed locations. That turned up four mistakes. Only a few lines had to change.
 
 ### 1. Corrections Calculated but Never Used
 
@@ -135,3 +133,9 @@ Fix 4 changed the chart, not the position. Until the third fix, the reference st
 One receiver alone was typically off by 5.1 meters, almost all of it in height. With the reference station, the error stayed under 0.7 meters for the full 30 minutes.
 
 The receivers were very close together, which is the best case. The benefit shrinks as they move apart.
+
+## What I Missed
+
+In 2021 I calculated the corrections but never applied them, compared the reference station with its own guess, and reversed a sign. Then I charted the wrong value, which hid all three.
+
+My paper said the errors were too large, but I didn't trace them back. The surveyed locations were in the data the whole time. Now I would check against a known answer first, before adding the next step.
