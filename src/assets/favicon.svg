@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#f3a95c"/><g fill="none" stroke-linecap="butt" stroke-linejoin="round" stroke="#17130f" stroke-width="7"><path d="M31 11.500H10.500V21.500H27.500V32.500H7"/><path d="M37.500 28v29M53.500 28v29M37.500 42.500h16"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Every stroke is the same width. The S and H share a stem and a crossbar. -->
+  <rect width="64" height="64" rx="12" fill="#0d5557"/>
+  <path fill="#ffc27d" transform="translate(32 32) scale(.857) translate(-32 -32)" d="M4 11A7 7 0 0 1 11 4L33.5 4A2.5 2.5 0 0 1 36 6.5L36 9.5A2.5 2.5 0 0 1 33.5 12L14 12A2 2 0 0 0 12 14L12 18A2 2 0 0 0 14 20L29 20A7 7 0 0 1 36 27L36 36L52 36L52 22.5A2.5 2.5 0 0 1 54.5 20L57.5 20A2.5 2.5 0 0 1 60 22.5L60 57.5A2.5 2.5 0 0 1 57.5 60L54.5 60A2.5 2.5 0 0 1 52 57.5L52 44L36 44L36 57.5A2.5 2.5 0 0 1 33.5 60L30.5 60A2.5 2.5 0 0 1 28 57.5L28 44L6.5 44A2.5 2.5 0 0 1 4 41.5L4 38.5A2.5 2.5 0 0 1 6.5 36L26 36A2 2 0 0 0 28 34L28 30A2 2 0 0 0 26 28L11 28A7 7 0 0 1 4 21z"/>
+</svg>
