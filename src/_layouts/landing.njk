@@ -21,15 +21,6 @@ bodyClass: page-home
                 <h1>Once you know why something works, you can improve it.</h1>
                 <p>That's how I approach mission-critical hardware and the equipment that tests it. I'm a manufacturing test engineer on Fury, Anduril's uncrewed fighter. Before that, I designed test systems at Boeing and directed the engineering technology programs at Zane State College.</p>
             </div>
-            {% if site.portrait %}
-            <figure class="hero__portrait">
-                <img src="{{ site.portrait }}" alt="Portrait of {{ site.author }}" width="400" height="400">
-                <figcaption>
-                    <strong>{{ site.author }}</strong>
-                    <span>Test engineer, former professor and drone builder</span>
-                </figcaption>
-            </figure>
-            {% endif %}
         </div>
     </div>
     <p class="caption">The YFQ-44A, also called Fury, in a test chamber in 2025. U.S. Air Force photo, cropped.</p>
@@ -138,8 +129,19 @@ bodyClass: page-home
 <section class="band">
     <div class="wrap">
         <div class="belief">
-            <p class="big">I don't think the best engineering is the flashiest engineering.</p>
-            <p>More often, it's the solution that quietly does its job for years without anyone thinking about it. Reliable, maintainable systems don't always get the most attention, but they're the ones people trust.</p>
+            {% if site.portrait %}
+            <figure class="belief__portrait">
+                <img src="{{ site.portrait }}" alt="Portrait of {{ site.author }}" width="400" height="400">
+                <figcaption>
+                    <strong>{{ site.author }}</strong>
+                    <span>Test engineer, former professor and drone builder</span>
+                </figcaption>
+            </figure>
+            {% endif %}
+            <div>
+                <p class="big">I don't think the best engineering is the flashiest engineering.</p>
+                <p>More often, it's the solution that quietly does its job for years without anyone thinking about it. Reliable, maintainable systems don't always get the most attention, but they're the ones people trust.</p>
+            </div>
         </div>
     </div>
 </section>
