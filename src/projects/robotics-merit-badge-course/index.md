@@ -16,24 +16,24 @@ brief:
   - label: Goal
     text: Help scouts earn the Robotics merit badge.
   - label: What I Did
-    text: Created a three-session course built around the badge requirements.
+    text: Created and taught a three-session course as a merit badge counselor.
   - label: The Approach
     text: Start with what robots are, then how to design one safely, then where it can lead.
 ---
 
-A three-session robotics course for Boy Scouts working on their [Robotics merit badge](https://www.scouting.org/merit-badges/robotics/). I created it for the Merit College that Zane State College hosted from January to March 2018.
+A three-session robotics course for Boy Scouts working on their [Robotics merit badge](https://www.scouting.org/merit-badges/robotics/). I created it and taught it as a merit badge counselor, to about 10 to 15 scouts, at the Merit College that Zane State College hosted from January to March 2018.
 
 ## Built Around the Badge
 
 The badge asks for a lot. Scouts have to understand the field, know the hazards, design and build a robot that uses sensors and programming, keep an engineering notebook, and look into competitions and careers.
 
-I split that into three monthly sessions. Each one ended with a review of the material.
+I split that into three monthly sessions. Each one ended with a review of what we had covered.
 
 ## Session 1: What Robots Are
 
 The first session covered the history of robots, what they are used for, and the five areas the badge is based on: interfaces, mobility, manipulation, programming and sensors.
 
-I used examples scouts would already know, like a game controller for interfaces and the claw machine at the mall for manipulation. For programming, I included a line of code from the Mitsubishi robots in our own classroom.
+I used examples scouts would already know, like a game controller for interfaces and the claw machine at the mall for manipulation. For programming, I showed them a line of code from the Mitsubishi robots in our own classroom.
 
 ## Session 2: Designing One
 

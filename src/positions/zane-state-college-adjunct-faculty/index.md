@@ -24,7 +24,7 @@ I guided students through building circuits, using test equipment safely, taking
 
 ## Working With Scouts
 
-In early 2018, I created a [three-session robotics course](/projects/robotics-merit-badge-course/) for the Merit College that Zane State hosted for Boy Scouts.
+In early 2018, I created and taught a [three-session robotics course](/projects/robotics-merit-badge-course/) as a merit badge counselor, at the Merit College that Zane State hosted for Boy Scouts.
 
 ## What Came Next
 
