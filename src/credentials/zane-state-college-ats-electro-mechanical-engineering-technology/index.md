@@ -10,7 +10,7 @@ credential_type: Associate of Technical Study
 field: Electro-Mechanical Engineering Technology
 start: 2011-09
 end: 2013-05
-photo: y-bridge
+photo: zane-state-campus
 ---
 
 My first degree: an Associate of Technical Study in electro-mechanical engineering technology from Zane State.

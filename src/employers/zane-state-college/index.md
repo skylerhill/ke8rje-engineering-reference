@@ -6,8 +6,8 @@ permalink: /employers/zane-state-college/
 entity: employer
 id: zane-state-college
 location: "Zanesville, Ohio"
-photo: y-bridge
-photo_caption: "The Y-Bridge in Zanesville, Ohio. I taught at Zane State, in the same city, from 2015 to 2023."
+photo: zane-state-campus
+photo_caption: "Zane State College, where I taught from 2015 to 2023."
 ---
 
 I taught electrical and electronics courses at Zane State, starting as an adjunct and finishing as Assistant Professor and Program Director.

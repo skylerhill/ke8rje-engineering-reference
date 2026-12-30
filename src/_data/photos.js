@@ -62,6 +62,36 @@ module.exports = {
         "license": "",
         "licenseUrl": ""
     },
+    "zane-state-campus": {
+        "src": "/assets/images/photos/zane-state-campus.jpg",
+        "width": 1400,
+        "height": 695,
+        "alt": "A long gray building with a curved front, a glass entrance and large Zane State College lettering",
+        "caption": "Zane State College.",
+        "credit": "",
+        "license": "",
+        "licenseUrl": ""
+    },
+    "zane-state-plc": {
+        "src": "/assets/images/photos/zane-state-plc.jpg",
+        "width": 405,
+        "height": 231,
+        "alt": "Hands at a laptop beside a modular programmable logic controller on a lab table",
+        "caption": "A programmable logic controller (PLC) in the lab at Zane State.",
+        "credit": "",
+        "license": "",
+        "licenseUrl": ""
+    },
+    "zane-state-bench": {
+        "src": "/assets/images/photos/zane-state-bench.jpg",
+        "width": 310,
+        "height": 272,
+        "alt": "Hands building a circuit on a breadboard, with a multimeter and test leads on a blue bench mat",
+        "caption": "Building a circuit on a lab bench at Zane State.",
+        "credit": "",
+        "license": "",
+        "licenseUrl": ""
+    },
     "y-bridge": {
         "src": "/assets/images/photos/y-bridge.jpg",
         "width": 1244,

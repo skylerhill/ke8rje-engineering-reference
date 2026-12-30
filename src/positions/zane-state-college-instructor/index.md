@@ -9,8 +9,8 @@ location: "Zanesville, Ohio"
 start: 2019-08
 end: 2022-08
 employer: zane-state-college
-photo: plc
-photo_caption: "A programmable logic controller (PLC), one of the subjects I taught. This one isn't from our lab."
+photo: zane-state-plc
+photo_caption: "A programmable logic controller (PLC) in the lab at Zane State. PLCs were one of the subjects I taught."
 ---
 
 I taught electrical and electronics courses full time, in the classroom and in the lab, from basic circuits through industrial controls and robotics.
