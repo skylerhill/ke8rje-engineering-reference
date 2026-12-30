@@ -7,4 +7,4 @@ id: css
 entity: software
 ---
 
-Style-sheet language used to define presentation, layout, and visual behavior for web interfaces.
+The language that controls how web pages look.

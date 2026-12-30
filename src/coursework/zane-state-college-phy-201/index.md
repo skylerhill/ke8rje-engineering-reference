@@ -15,4 +15,4 @@ credentials:
 
 Observation and measurement of the physical world, covering the mechanics of solids and liquids.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

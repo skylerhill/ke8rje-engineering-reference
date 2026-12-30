@@ -7,4 +7,4 @@ id: engineering-fabrication
 entity: competency
 ---
 
-Translation of engineering designs into physical assemblies through manufacturing, machining, woodworking, additive manufacturing, assembly, and related fabrication processes.
+Turning a design into a physical part through machining, woodworking, 3D printing and assembly.

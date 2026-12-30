@@ -11,4 +11,4 @@ competencies:
   - wireless-communications
 ---
 
-Amateur radio operator license issued by the Federal Communications Commission at the Technician class, with call sign KE8RJE. The call sign is also the name of this engineering reference.
+My ham radio license from the FCC, Technician class. My call sign is KE8RJE, which is where this site gets its name.

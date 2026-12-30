@@ -18,4 +18,4 @@ competencies:
 
 Laboratory-based investigation of common electrical and mechanical instrumentation, including hydraulic and pneumatic equipment, programmable logic controllers (PLCs), microcontrollers, and industrial SQL databases.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

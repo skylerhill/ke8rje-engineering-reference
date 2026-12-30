@@ -7,4 +7,4 @@ id: cpp
 entity: software
 ---
 
-General-purpose programming language used for engineering software, embedded applications, data processing, automation, and performance-oriented systems.
+Programming language used for embedded software, data processing and engineering applications.

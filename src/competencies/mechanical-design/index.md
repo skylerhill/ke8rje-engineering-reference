@@ -7,4 +7,4 @@ id: mechanical-design
 entity: competency
 ---
 
-Design and analysis of mechanical structures, components, assemblies, interfaces, materials, and fabrication considerations.
+Designing parts, structures and assemblies, including the materials and how they'll be made.

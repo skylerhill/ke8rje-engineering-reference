@@ -17,4 +17,4 @@ competencies:
 
 Design application and drafting for complete working drawings, including geometric tolerancing, descriptive geometry, and extensive detail and assembly drawings, with a team project.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

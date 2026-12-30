@@ -7,4 +7,4 @@ id: mil-std-810
 entity: standard
 ---
 
-Department of Defense test method standard addressing environmental engineering considerations and laboratory testing, including temperature, humidity, shock, and vibration.
+Environmental testing for military equipment, including temperature, humidity, shock and vibration.

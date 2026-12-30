@@ -21,6 +21,8 @@ figure .caption {
 
 .hero {
     position: relative;
+    display: flex;
+    flex-direction: column-reverse;
     overflow: hidden;
     background: #110e0b;
     color: #f6f1e8;
@@ -29,20 +31,19 @@ figure .caption {
 .hero__photo {
     display: block;
     width: 100%;
-    height: min(820px, calc(100vh - 60px));
-    min-height: 640px;
+    height: auto;
+    max-height: 36rem;
     object-fit: cover;
-    object-position: 50% 100%;
+    object-position: 50% 60%;
 }
 
 .hero__text {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(180deg, rgba(17, 14, 11, 0.8) 0, rgba(17, 14, 11, 0.58) 42%, rgba(17, 14, 11, 0) 68%);
+    position: relative;
 }
 
 .hero__text .wrap {
     padding-top: 3.75rem;
+    padding-bottom: 3rem;
 }
 
 .hero h1 {
@@ -245,6 +246,41 @@ figure .caption {
 
     .snapshots h3 {
         margin-top: 0;
+    }
+}
+
+.off-clock__text {
+    max-width: 42rem;
+    margin-bottom: 3.5rem;
+}
+
+.off-clock__text p {
+    margin-top: var(--space-2);
+}
+
+.snapshots h2 {
+    margin-top: 1rem;
+}
+
+@media (min-width: 64rem) {
+    .snapshots--three {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .snapshots.snapshots--three article {
+        display: block;
+    }
+
+    .snapshots.snapshots--three h3 {
+        margin-top: 1rem;
+    }
+
+    .snapshots h2 {
+        margin-top: 0;
+    }
+
+    .asides.asides--two {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
@@ -490,20 +526,9 @@ figure .caption {
 }
 
 @media (max-width: 52rem) {
-    .hero {
-        display: flex;
-        flex-direction: column-reverse;
-    }
-
     .hero__photo {
-        height: 300px;
-        min-height: 0;
-        object-position: 62% 100%;
-    }
-
-    .hero__text {
-        position: static;
-        background: none;
+        height: 230px;
+        object-position: 48% 100%;
     }
 
     .hero__text .wrap {

@@ -7,4 +7,4 @@ id: engineering-project-management
 entity: competency
 ---
 
-Planning and coordination of engineering scope, schedules, technical work, resources, risks, reviews, and deliverables.
+Planning and coordinating the scope, schedule, resources, risks and reviews of engineering work.

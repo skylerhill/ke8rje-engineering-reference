@@ -7,4 +7,4 @@ id: digital-electronics
 entity: competency
 ---
 
-Analysis and application of digital logic, digital interfaces, and digital electronic systems.
+Working with logic circuits, digital interfaces and the systems built from them.

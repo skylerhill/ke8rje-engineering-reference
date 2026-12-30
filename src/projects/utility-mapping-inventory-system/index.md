@@ -12,48 +12,31 @@ competencies:
   - configuration-management
 software:
   - autocad
+brief:
+  - label: Problem
+    text: "Plant information was spread across drawings, field notes and other records."
+  - label: What I did
+    text: "Mapped utilities in AutoCAD and helped organize the equipment and drawing records."
+  - label: Why it matters
+    text: "Maintenance and future changes depend on drawings that match the plant."
 ---
 
-Engineering documentation and data-consolidation project involving the mapping of plant utilities, development and revision of CAD drawings, and organization of equipment and drawing records into a more accessible information system.
+Utility maps and organized equipment records for a working industrial plant. I created and revised the drawings in AutoCAD and helped consolidate the records as an intern at AMG Vanadium.
 
-## Engineering Challenge
+## The problem
 
-Accurate plant documentation is important for maintenance, modification, troubleshooting, and future engineering work. Utility and equipment information existed across drawings, field information, and other records, creating a need to consolidate and improve the accessibility of the available engineering documentation.
+Information about the plant was spread across drawings, field notes and other records. Anyone doing maintenance or planning a change needed it in one place, and needed it to match what was really there.
 
-The project required translating information about existing plant infrastructure into organized technical records while maintaining consistency between physical systems, drawings, and associated equipment information.
+## Mapping
 
-## Utility Mapping
+I helped document the underground and surface utilities. I took field information and old records and turned them into [AutoCAD](/software/autocad/) drawings showing where everything ran.
 
-I supported documentation of underground and surface utilities throughout the facility.
+## Drawings and records
 
-Field information and existing records were interpreted and translated into engineering drawings representing the location and routing of plant infrastructure.
+I also updated existing drawings and helped organize equipment and drawing records so they could be searched. That meant thinking about how an engineer or a maintenance tech would go looking for something later.
 
-This work required careful attention to spatial relationships, existing drawing conventions, and consistency between observed conditions and the resulting CAD documentation.
+Every change had to keep the drawing matched to the real plant, so [revisions were tracked](/competencies/configuration-management/).
 
-## CAD and Engineering Drawings
+## My role
 
-[AutoCAD](/software/autocad/) was used to create, revise, and organize engineering drawings associated with the facility and its utility systems.
-
-Drawing work included incorporating field information, updating existing documentation, and improving the usefulness of drawings as engineering and maintenance references.
-
-The work reinforced the importance of accuracy, consistency, revision control, and clear technical communication within engineering drawings.
-
-## Information Consolidation
-
-In addition to CAD work, I assisted with consolidation of equipment, drawing, and related engineering information into a more searchable and organized system.
-
-The objective was to make existing technical information easier to locate and associate with the corresponding plant equipment or infrastructure.
-
-This required organizing records consistently and considering how engineers, maintenance personnel, and other users would retrieve information during future work.
-
-## Configuration and Documentation Control
-
-Changes to plant documentation needed to preserve the relationship between engineering records and the physical systems they represented.
-
-The project therefore involved [principles of configuration management](/competencies/configuration-management/), including maintaining identifiable records, controlling revisions, and ensuring that updated documentation remained useful as a reference for existing equipment and infrastructure.
-
-## Engineering Responsibilities
-
-My responsibilities included interpretation of field and legacy information, utility mapping, AutoCAD drafting, drawing revision, organization of engineering records, and consolidation of equipment and drawing information.
-
-The project provided practical experience with the documentation infrastructure that supports engineering throughout the lifecycle of an industrial facility.
+Reading field and older records, utility mapping, AutoCAD drafting, drawing updates, and organizing the records.

@@ -7,4 +7,4 @@ id: programmable-logic-controllers
 entity: competency
 ---
 
-Programming, integration, troubleshooting, and application of PLC-based industrial control systems.
+Programming, integrating and troubleshooting the controllers that run industrial equipment.

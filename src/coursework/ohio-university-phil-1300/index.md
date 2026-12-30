@@ -14,4 +14,4 @@ study: ohio-university-non-degree-2014
 
 Classic and modern philosophical views of human values, ideals, and morality, with an introductory survey of the main problems, concepts, and results of ethics.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

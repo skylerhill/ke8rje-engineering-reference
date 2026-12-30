@@ -7,4 +7,4 @@ id: eleventy
 entity: software
 ---
 
-Static-site generator used to transform structured content and reusable templates into the Engineering Reference website.
+The tool that turns this site's text files into web pages.

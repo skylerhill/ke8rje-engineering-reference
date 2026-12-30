@@ -7,4 +7,4 @@ id: reverse-engineering
 entity: competency
 ---
 
-Reconstruction and analysis of existing systems, circuits, interfaces, and behavior when modernizing or documenting legacy equipment.
+Establishing how an existing system works from its hardware, circuits and behavior when the documentation is incomplete.

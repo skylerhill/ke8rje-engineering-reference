@@ -7,4 +7,4 @@ id: controls-engineering
 entity: competency
 ---
 
-Analysis and implementation of feedback, state-space, industrial, and electromechanical control systems.
+Designing systems that measure what they're doing and correct themselves, from feedback loops to state-space methods.

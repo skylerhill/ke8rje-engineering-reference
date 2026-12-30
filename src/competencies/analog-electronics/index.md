@@ -7,4 +7,4 @@ id: analog-electronics
 entity: competency
 ---
 
-Analysis and design of analog electronic circuits including amplification, filtering, signal conditioning, references, and interface circuitry.
+Designing and analyzing circuits that work with continuous signals: amplifiers, filters, references and interfaces.

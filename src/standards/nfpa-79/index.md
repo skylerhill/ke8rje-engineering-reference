@@ -7,4 +7,4 @@ id: nfpa-79
 entity: standard
 ---
 
-Electrical safety standard addressing electrical and electronic equipment, apparatus, and systems associated with industrial machinery.
+Electrical safety requirements for industrial machinery.

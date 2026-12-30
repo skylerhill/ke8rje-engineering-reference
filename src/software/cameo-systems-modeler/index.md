@@ -7,4 +7,4 @@ id: cameo-systems-modeler
 entity: software
 ---
 
-Model-based systems engineering environment used for system architecture, requirements relationships, interfaces, behavior, and SysML-based engineering models.
+Software for model-based systems engineering: requirements, architecture, interfaces and behavior in SysML.

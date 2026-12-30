@@ -49,8 +49,8 @@ module.exports = {
     roles: "Systems Engineer · Electrical Engineer · Educator",
     location: "Central Ohio",
     description:
-        "Engineering reference documenting the professional experience, " +
-        "projects, education, competencies, and publications of Skyler Hill.",
+        "The engineering work of Skyler Hill: projects, experience, education, " +
+        "skills and publications.",
     repository: "https://github.com/skylerhill/ke8rje-engineering-reference",
     year: new Date().getFullYear()
 };

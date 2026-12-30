@@ -15,4 +15,4 @@ credentials:
 
 Fundamentals of communication system engineering at the physical layer: probability and stochastic processes for communication systems including noise, analog communication systems and their performance, baseband and carrier-modulated digital communications, and basic link budget analysis.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

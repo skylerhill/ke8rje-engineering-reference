@@ -15,4 +15,4 @@ credentials:
 
 Continuation of Physics I covering temperature, heat, thermodynamics, wave motion, sound, electricity, and magnetism.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

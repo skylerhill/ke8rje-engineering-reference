@@ -11,4 +11,4 @@ start: 2018-08
 end: 2018-12
 ---
 
-Non-matriculating enrollment at Central Ohio Technical College during Autumn 2018 to complete Thermodynamics.
+I took Thermodynamics at Central Ohio Technical College in autumn 2018.

@@ -7,4 +7,4 @@ id: configuration-management
 entity: competency
 ---
 
-Control and documentation of engineering baselines, revisions, changes, interfaces, and product configuration information.
+Controlling drawings, revisions and changes so the documents always match the product.

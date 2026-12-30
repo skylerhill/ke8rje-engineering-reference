@@ -7,4 +7,4 @@ id: laboratory-development
 entity: competency
 ---
 
-Planning, design, equipment selection, implementation, and continuous improvement of engineering and technical laboratory environments.
+Planning, equipping and improving engineering labs.

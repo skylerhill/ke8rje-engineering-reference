@@ -17,4 +17,4 @@ competencies:
 
 Advanced control topics including state variable models, higher-order system response, transient response, and stability analysis.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

@@ -15,4 +15,4 @@ credentials:
 
 The writing and revising process with essay mastery as the goal, using literary examples as models for descriptive, narrative, expository, and persuasive writing, and including a research essay in APA style.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

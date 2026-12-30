@@ -7,4 +7,4 @@ id: 3dexperience
 entity: software
 ---
 
-Engineering product-development environment used for collaborative engineering, product data, design information, and lifecycle workflows.
+Dassault Systèmes platform for sharing designs, product data and engineering workflows.

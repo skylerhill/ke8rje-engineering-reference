@@ -7,4 +7,4 @@ id: nodejs
 entity: software
 ---
 
-JavaScript runtime used for development tooling, automation, static-site generation, and software build workflows.
+Runs JavaScript outside the browser. It builds this site.

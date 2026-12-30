@@ -15,4 +15,4 @@ credentials:
 
 Basic concepts of chemistry: the metric system, atoms, elements, molecules, compounds, moles, chemical equations and reactions, stoichiometry, gas laws, liquids, solids, chemical bonds, solutions, acids, and bases.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

@@ -7,4 +7,4 @@ id: simulink
 entity: software
 ---
 
-Model-based design environment for modeling, simulation, and analysis of dynamic and control systems.
+Software for modeling and simulating dynamic systems and controls.

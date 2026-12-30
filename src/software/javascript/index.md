@@ -7,4 +7,4 @@ id: javascript
 entity: software
 ---
 
-Programming language used for web development, Node.js tooling, automation, and site-generation workflows.
+Programming language used for web pages, tools and the scripts behind this site.

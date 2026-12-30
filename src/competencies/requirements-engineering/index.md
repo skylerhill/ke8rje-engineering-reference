@@ -7,4 +7,4 @@ id: requirements-engineering
 entity: competency
 ---
 
-Development, analysis, decomposition, traceability, and verification of engineering requirements.
+Defining what a system must do, then tracing each requirement through design and verification.

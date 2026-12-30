@@ -7,4 +7,4 @@ id: systems-integration
 entity: competency
 ---
 
-Integration of electrical, electronic, mechanical, software, instrumentation, and control elements into functioning engineering systems.
+Bringing electrical, mechanical, software and control elements together into a working system.

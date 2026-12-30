@@ -7,4 +7,4 @@ id: ni-daq
 entity: software
 ---
 
-National Instruments data-acquisition software and driver ecosystem used to interface engineering applications with measurement and data-acquisition hardware.
+National Instruments software and drivers for data-acquisition hardware.

@@ -15,4 +15,4 @@ credentials:
 
 Fundamentals of microeconomics: how the individual firm allocates resources, prices goods and services, and organizes itself to meet competition, including demand and supply, elasticity, costs, revenue, and profit maximization.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

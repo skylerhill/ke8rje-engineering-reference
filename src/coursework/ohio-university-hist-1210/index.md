@@ -14,4 +14,4 @@ study: ohio-university-non-degree-2014
 
 Origins of Western heritage from antiquity to 1500, including religion, philosophy, literature, the visual arts, and major political events and developments.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

@@ -16,4 +16,4 @@ software:
 
 Introduction to computer programming and problem-solving techniques with MATLAB applications in engineering and the physical sciences, including algorithm development and programming laboratory experience.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

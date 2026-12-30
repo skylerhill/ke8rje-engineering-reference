@@ -15,4 +15,4 @@ credentials:
 
 Topics, techniques, and terminology in discrete mathematics: logic, sets, proof by mathematical induction, relations, and counting.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

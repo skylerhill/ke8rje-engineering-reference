@@ -15,4 +15,4 @@ credentials:
 
 Continuation of the writing process from Composition I, emphasizing rhetorical skills for literary analysis, critical appraisal, and academic research through expository and persuasive essays.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

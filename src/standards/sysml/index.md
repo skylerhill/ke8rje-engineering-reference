@@ -7,4 +7,4 @@ id: sysml
 entity: standard
 ---
 
-General-purpose systems modeling language used to represent system requirements, structure, behavior, interfaces, parameters, and relationships in model-based systems engineering.
+A modeling language for describing a system's requirements, structure, behavior and interfaces.

@@ -22,4 +22,4 @@ projects:
 
 Theoretical development of spread-spectrum ranging and positioning with space-based transmitters: ephemerides, broadcast signal structure, ranging observables, absolute and relative positioning methodologies, and error source characterization and mitigation, using MATLAB.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

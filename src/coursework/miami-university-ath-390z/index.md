@@ -15,4 +15,4 @@ credentials:
 
 A course about global cultural flows. Using the movement of Japanese cultural materials, from Godzilla to Pokémon to Hello Kitty, across cultural borders as its chief case study, the course examines how cultural forms move through global contexts shaped by transportation systems, new information technologies, and the global capitalist economy, drawing on concepts and methods from ethnography, practice theory, and semiotics.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

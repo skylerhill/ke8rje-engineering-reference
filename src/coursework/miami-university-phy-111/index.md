@@ -15,4 +15,4 @@ credentials:
 
 An introduction to the modern science of astronomy. Topics include history, basic astrophysical science, planetary science, stellar astrophysics, galactic astronomy, cosmology, and the question of extraterrestrial life.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

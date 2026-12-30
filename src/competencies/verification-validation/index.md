@@ -7,4 +7,4 @@ id: verification-validation
 entity: competency
 ---
 
-Planning and execution of engineering verification and validation activities to demonstrate that systems and designs satisfy defined requirements and intended functions.
+Proving with evidence that a system meets its requirements and does what it's intended to do.

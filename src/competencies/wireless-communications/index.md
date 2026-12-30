@@ -7,4 +7,4 @@ id: wireless-communications
 entity: competency
 ---
 
-Engineering and application of wireless communication links, embedded radios, link behavior, and communication-system integration.
+Applying radios and wireless links, and measuring how well they perform.

@@ -20,24 +20,27 @@ software:
   - html
   - css
   - javascript
+brief:
+  - label: Goal
+    text: "Write each fact down once and have it show up everywhere it belongs."
+  - label: How it works
+    text: "Text files, a page builder, and scripts that check the result."
+  - label: The payoff
+    text: "A mistake stops the site from publishing."
 ---
 
-Development of a data-driven static engineering portfolio and knowledge base using Eleventy, structured canonical content, relationship validation, reusable layouts, and deterministic import tooling.
+This site, built from structured text files that link every project, job, course and skill to the others. Automatic checks run before anything is published.
 
-## Content Model
+## How it's put together
 
-Every employer, position, project, competency, institution, credential, course, software tool, standard, and publication is a canonical Markdown page with structured front matter and a stable identifier. Relationships are declared once, on the entity that owns them, using identifiers rather than display names, so titles and descriptions can change without breaking links elsewhere in the site.
+Each entry is one Markdown file with an ID that doesn't change. If a project used a skill, I write that down once, on the project. The skill's page then lists the project by itself.
 
-A single schema defines the collections, the relationship fields between them, and how each relationship is labeled. Reverse relationships, such as the projects that demonstrate a competency or the coursework belonging to a credential, are derived automatically during the build.
+The pages are built with [Eleventy](/software/eleventy/) and [Nunjucks](/software/nunjucks/). The lists and the CV come from the same files, so adding one entry updates every page that should mention it.
 
-## Build and Presentation
+## Catching mistakes
 
-The site is generated with [Eleventy](/software/eleventy/) and [Nunjucks](/software/nunjucks/) templates. One entity layout renders every page type from the schema: breadcrumbs, a metadata summary, the written content, and grouped sections of related entries. Collection indexes and the curriculum vitae are generated from the same data, so adding an entity updates every page that should reference it.
+Before the site is built, a script checks the files for missing fields, duplicate IDs and links to things that don't exist. After it's built, a second script goes through the finished pages looking for broken links, missing images and pages nobody could reach. If either one fails, nothing gets published.
 
-## Validation
+## Adding to it
 
-Content is validated before it is built. Checks cover required fields, identifier and permalink consistency, relationship targets and cardinality, and duplicate declarations. A second verification pass examines the generated HTML for broken links and fragments, missing assets, unreachable pages, heading structure, and whether every declared relationship is rendered in both directions.
-
-## Authoring Workflow
-
-New content can be created interactively or imported from JSON. The importer records a hash of each file it generates and will not overwrite a file that has been edited by hand, so imported content can be refined in Markdown without being lost on the next import.
+I can add an entry by answering a few questions, or bring in a batch from a JSON file. The import won't overwrite a page I've edited by hand.

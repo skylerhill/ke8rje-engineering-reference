@@ -18,4 +18,4 @@ competencies:
 
 Solid and wireframe/surface modeling applied to mechanical design and computer-aided machining: 3D construction fundamentals, Boolean operations, parametric part modeling, NURBS surfaces, assembly modeling, and drawing extraction.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

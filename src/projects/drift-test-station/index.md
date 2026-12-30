@@ -34,44 +34,33 @@ standards:
   - nfpa-79
 image: /assets/images/projects/drift-trace.svg
 image_alt: "Generic drawing of an instrument rack showing a slowly drifting signal"
+brief:
+  - label: Problem
+    text: "A highly sensitive test that commercial equipment alone could not support."
+  - label: What I did
+    text: "Designed custom power supply and control circuits and integrated them with commercial hardware."
+  - label: The hard part
+    text: "Keeping power, control and measurement stable enough that none of them affected the result."
 ---
 
-Modernization of a legacy electrical test station used for precision drift testing. The project replaced aging and obsolete electrical hardware while preserving the highly sensitive control, excitation, and measurement behavior required by the existing test process.
+A new electrical design for a precision drift test station. I designed custom power supply and control circuits for the functions that commercial equipment couldn't provide, and integrated them with modern hardware.
 
-## Engineering Challenge
+## The challenge
 
-The legacy station incorporated specialized circuitry and tightly controlled electrical signals that could not be replaced by simply selecting modern commercial equivalents. The behavior of the existing system first had to be understood at the circuit and system levels so that the replacement design could reproduce the required interfaces and operating characteristics.
+Drift testing is sensitive to small changes in excitation, control and measurement. Some of the original circuits had no commercial equivalent, so I first had to establish, at the circuit and system level, exactly what the test needed from them.
 
-The modernization therefore required reconstruction of the legacy design, development of replacement requirements, and integration of modern hardware with custom electrical circuitry where commercially available equipment could not directly provide the required behavior.
+## The design
 
-## Engineering Approach
+I used commercial hardware where it met the requirements and designed custom circuits where it didn't. The custom work covered power, control and the interfaces between them.
 
-Existing schematics, wiring, interfaces, operating sequences, and hardware were evaluated to establish the functional and electrical requirements of the test station.
+Small deviations could affect the whole test, so signal integrity, stability and the interaction between power, control and measurement drove the design.
 
-The replacement architecture combined modern commercial components with purpose-designed electrical circuitry. Custom power-supply and control functions were developed where the application required electrical characteristics or control behavior that could not be adequately reproduced using standard equipment alone.
+## Integration and verification
 
-Particular attention was given to signal integrity, electrical stability, interface compatibility, and the interaction between power, control, instrumentation, and measurement functions because small deviations could affect the behavior of the overall test system.
+We integrated the station in stages and measured its behavior against the requirements. Troubleshooting ranged from individual circuits to grounding, interfaces and test sequencing.
 
-## Electrical Design and Control
+[Verification](/competencies/verification-validation/) showed that the new system performed the required functions and met its electrical and functional requirements. It covered power, control, interfaces, signals and repeatability.
 
-Electrical design activities included analysis of legacy circuitry, development of replacement schematics, component selection, power and control design, interface definition, and evaluation of the resulting system behavior.
+## My role
 
-The custom circuitry had to operate as part of the larger automated test system rather than as an isolated electronic assembly. Design decisions therefore considered both circuit-level performance and system-level interactions among the test station, instrumentation, control hardware, and equipment under test.
-
-## Integration and Troubleshooting
-
-The modernized system was integrated and evaluated incrementally. Measurements were used to compare actual electrical behavior against expected performance and to identify discrepancies between the reconstructed legacy behavior and the replacement implementation.
-
-Troubleshooting required circuit-level analysis as well as systems-level evaluation of power, control, measurement, grounding, interfaces, and test sequencing.
-
-## Verification and Validation
-
-[Verification and validation activities](/competencies/verification-validation/) demonstrated that the replacement system reproduced the required functions of the legacy station and satisfied the defined electrical and functional requirements.
-
-Testing included evaluation of power and control behavior, electrical interfaces, generated and measured signals, system operation, and repeatability. Engineering results and design documentation were maintained to support technical reviews and configuration-controlled implementation.
-
-## Engineering Responsibilities
-
-My responsibilities included legacy-system analysis, requirements development, electrical design, custom power and control circuitry, component evaluation and selection, interface definition, system integration, troubleshooting, verification and validation, and engineering documentation.
-
-The project required applying circuit-level electrical engineering within a broader systems-engineering effort, with particular emphasis on preserving the behavior of a sensitive legacy test system while replacing obsolete hardware with a maintainable modern design.
+System analysis, requirements, electrical design, custom power and control circuits, component selection, interface definition, integration, troubleshooting, verification and engineering documentation.

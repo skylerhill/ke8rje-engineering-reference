@@ -18,4 +18,4 @@ competencies:
 
 Topics related to the manufacturing environment, including metal deflection and tolerance, robotics, programmable controller applications, and manufacturing cells.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

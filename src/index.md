@@ -2,5 +2,5 @@
 title: Home
 layout: landing
 permalink: /
-description: "Skyler Hill works on the equipment that tests aircraft and guidance systems: manufacturing test at Anduril, and before that test stations at Boeing and teaching at Zane State College."
+description: "Skyler Hill designs and verifies test systems for aircraft and guidance hardware. Manufacturing Test Engineer at Anduril, previously project lead at Boeing and program director at Zane State College."
 ---

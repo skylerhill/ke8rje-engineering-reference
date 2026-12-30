@@ -7,4 +7,4 @@ id: data-acquisition
 entity: competency
 ---
 
-Acquisition, conditioning, digitization, processing, and analysis of measured engineering signals.
+Capturing real-world signals, converting them to data and analyzing the result.

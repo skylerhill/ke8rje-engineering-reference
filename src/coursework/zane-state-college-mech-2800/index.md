@@ -17,4 +17,4 @@ competencies:
 
 Introduction to robotics, including coordinate systems, drives, programming, and applications, with laboratories programming electric servo robots and integrating them into work cells.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

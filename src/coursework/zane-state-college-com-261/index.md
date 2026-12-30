@@ -15,4 +15,4 @@ credentials:
 
 Public speaking processes for communicating effectively in a variety of situations, focusing on developing, organizing, preparing, delivering, and analyzing public presentations.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

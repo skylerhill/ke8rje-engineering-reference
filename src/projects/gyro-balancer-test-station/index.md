@@ -33,39 +33,39 @@ standards:
   - nfpa-79
 brief:
   - label: Problem
-    text: The station measured with analog circuits built from parts that had gone obsolete.
+    text: Obsolete analog measurement and control, and equipment under test that could not change.
   - label: What I did
-    text: Worked out how it behaved, then rebuilt the measurement and control side around digital data acquisition.
+    text: Wrote the requirements and designed a new electrical system around digital data acquisition and control.
   - label: Result
     text: One balancing measurement went from about 20 minutes to about 10 seconds.
 comparison:
-  before: Old station
+  before: Original system
   before_value: 20 min
-  after: New station
+  after: New system
   after_value: 10 s
   share: 0.83%
 ---
 
-A rebuild of the electronics in an old test station that balances precision gyros, done without changing how it behaves for the equipment being tested.
+A new digital test system for balancing precision gyros. I designed the electrical architecture that replaced the station's analog measurement and control, and cut one balancing measurement from about 20 minutes to about 10 seconds.
 
-## The old station
+## The challenge
 
-I started with what was there: schematics, wiring, interfaces, the operating sequence, and the hardware itself. The drawings alone weren't enough to say how the station behaved, so I [reverse engineered](/competencies/reverse-engineering/) the rest.
+The equipment being tested wasn't changing. The new system had to give it the same power, signals and protection as the original, even though the measurement and control behind them would be completely different.
 
-One rule shaped everything after that. The equipment being tested wasn't changing, so whatever I built had to look the same to it as the old station did.
+The available documentation didn't fully describe how the original behaved. I [reverse engineered](/competencies/reverse-engineering/) it from the schematics, wiring, operating sequence and hardware, then turned what I found into requirements for the new design.
 
-## The rebuild
+## The design
 
-That work turned into written requirements, and the requirements picked the parts. Commercial hardware and digital data acquisition took over from the obsolete analog sections. The excitation, measurement, control and protection interfaces were redesigned around them.
+I designed the new system around commercial hardware, digital data acquisition and digital control. That included the electrical interfaces for excitation, measurement, control and protection.
 
-Three things stayed as they were: 400 Hz power, speed feedback and DC braking.
+It keeps the three functions the test depends on: 400 Hz power, speed feedback and DC braking.
 
-## Proving it
+## Integration and verification
 
-We brought it up one piece at a time and compared each piece with what the old station did. When the numbers disagreed, I traced the signal back until I knew why.
+We integrated the system in stages and compared each stage with the expected behavior. When results differed, I traced the signals to find out whether the cause was the hardware, the interface or an assumption in the test itself.
 
-That was most of the job at Boeing, really: figuring out whether a piece of hardware was actually misbehaving, or whether the test around it was making assumptions that didn't hold up anymore.
+Verification covered the generated and measured signals, the interfaces, overall operation and repeatability, with the evidence kept under configuration control for design reviews and qualification.
 
-## My part
+## My role
 
-Reverse engineering, requirements, electrical design, part selection, integration, troubleshooting, and the verification testing and paperwork that went with it.
+Requirements, reverse engineering, electrical design, component selection, interface definition, integration, troubleshooting, verification and engineering documentation.

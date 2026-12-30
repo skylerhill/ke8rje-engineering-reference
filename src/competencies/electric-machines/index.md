@@ -7,4 +7,4 @@ id: electric-machines
 entity: competency
 ---
 
-Analysis and application of motors, generators, transformers, motor controls, and related electromechanical energy-conversion systems.
+Motors, generators and transformers, and the controls that run them.

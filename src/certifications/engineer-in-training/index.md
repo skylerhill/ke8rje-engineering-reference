@@ -12,4 +12,6 @@ verification: https://account.ncees.org/rn/1775530-1024225-c383ae2
 issued: 2017-06
 ---
 
-Engineer in Training designation earned by passing the NCEES Fundamentals of Engineering (FE) Mechanical examination in June 2017, the first step toward professional engineering licensure. The [NCEES result record](https://account.ncees.org/rn/1775530-1024225-c383ae2) verifies the examination result.
+I passed the NCEES Fundamentals of Engineering (FE) Mechanical exam in June 2017. It's the first step toward a Professional Engineer license.
+
+You can check the result in the [NCEES record](https://account.ncees.org/rn/1775530-1024225-c383ae2).

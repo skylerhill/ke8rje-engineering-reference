@@ -7,4 +7,4 @@ id: systems-engineering
 entity: competency
 ---
 
-Engineering of complex systems across requirements, architecture, interfaces, integration, verification, validation, lifecycle considerations, and multidisciplinary coordination.
+Managing a complex system as a whole, from requirements and architecture through integration, verification and support.

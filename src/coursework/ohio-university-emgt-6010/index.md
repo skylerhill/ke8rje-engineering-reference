@@ -15,4 +15,4 @@ credentials:
 
 Development of critical thinking as a professional communicator: asking appropriate questions to understand, develop, and produce effective communication through purpose, concepts, information sources, assumptions, inferences, implications, and points of view.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

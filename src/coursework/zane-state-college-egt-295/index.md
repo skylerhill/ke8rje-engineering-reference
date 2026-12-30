@@ -15,4 +15,4 @@ credentials:
 
 Directed study applying selected courses, seminars, individual study, and other educational experiences that contribute to an engineering technology program of study.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

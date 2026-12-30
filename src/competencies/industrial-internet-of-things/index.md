@@ -7,4 +7,4 @@ id: industrial-internet-of-things
 entity: competency
 ---
 
-Application of networked sensors, embedded systems, wireless communications, and data collection to industrial monitoring and engineering systems.
+Using networked sensors to monitor industrial equipment remotely.

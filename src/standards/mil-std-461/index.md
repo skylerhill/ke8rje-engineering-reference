@@ -7,4 +7,4 @@ id: mil-std-461
 entity: standard
 ---
 
-Department of Defense interface and verification requirements addressing electromagnetic interference characteristics of electronic, electrical, and electromechanical equipment and subsystems.
+Limits and test requirements for the electromagnetic interference that military equipment can emit or must withstand.

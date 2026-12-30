@@ -16,15 +16,29 @@ competencies:
 software:
   - matlab
   - simulink
+brief:
+  - label: Question
+    text: "How do you get a good position from imperfect sensors?"
+  - label: What I did
+    text: "Solved for position from GPS signals, then combined GPS with motion sensors in a Kalman filter."
+  - label: Tools
+    text: "MATLAB and Simulink."
 ---
-Graduate engineering work involving satellite, inertial, and integrated navigation systems, including analysis and implementation of navigation concepts developed through graduate electrical engineering study.
 
-The work was carried out in MATLAB and Simulink during 2022 and drew on graduate coursework in [inertial](/coursework/ohio-university-ee-6033/), [satellite-based](/coursework/ohio-university-ee-6053/), and [integrated](/coursework/ohio-university-ee-6063/) navigation systems.
+A navigation solution that combines GPS with inertial sensors through a fifteen-state Kalman filter. I developed it in MATLAB and Simulink in 2022 as part of my graduate work at Ohio University.
 
-## GPS Positioning
+It drew on courses in [inertial](/coursework/ohio-university-ee-6033/), [satellite](/coursework/ohio-university-ee-6053/) and [integrated](/coursework/ohio-university-ee-6063/) navigation.
 
-The satellite navigation portion implemented pseudorange positioning from broadcast ephemerides, including solution of the receiver clock bias, ionospheric and tropospheric corrections, and evaluation of solution geometry through geometric, position, and horizontal dilution of precision (GDOP, PDOP, HDOP).
+## Position from GPS
 
-## Inertial Navigation and Sensor Fusion
+A receiver finds its position by timing signals from satellites. I worked from the orbit data the satellites broadcast and solved for position along with the error in the receiver's own clock. I also corrected for the delay the atmosphere adds.
 
-The inertial portion propagated attitude with quaternions in the WGS-84 frame and integrated GPS position and velocity updates through a fifteen-state error-state extended Kalman filter. The filter estimated inertial sensor biases, and innovation analysis was used to evaluate filter consistency and the quality of the integrated solution.
+Where the satellites sit in the sky matters too. If they're bunched together, the answer gets worse. That's measured as dilution of precision, and I calculated it three ways (GDOP, PDOP and HDOP).
+
+## Adding motion sensors
+
+Accelerometers and gyros track movement between GPS updates, but they drift. GPS doesn't drift, so each one covers for the other.
+
+I tracked orientation with quaternions in the WGS-84 frame, and combined the sensors with GPS position and velocity using a fifteen-state error-state extended Kalman filter. The filter also estimated the sensors' own biases.
+
+To check it, I looked at the gap between what the filter predicted and what GPS reported. That shows whether the filter's confidence in itself is justified.

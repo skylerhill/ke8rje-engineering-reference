@@ -7,4 +7,4 @@ id: gitlab
 entity: software
 ---
 
-Git-based development platform used for source control, collaborative software development, code review, and automated development workflows.
+Hosting for Git projects, with code review and automated workflows.

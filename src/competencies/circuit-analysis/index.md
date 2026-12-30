@@ -7,4 +7,4 @@ id: circuit-analysis
 entity: competency
 ---
 
-Analysis of electrical circuits using fundamental DC, AC, transient, frequency-domain, and network principles.
+Working out how a circuit behaves, from steady DC through AC, transients and frequency response.

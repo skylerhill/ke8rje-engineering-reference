@@ -11,62 +11,28 @@ end: 2023-06
 employer: zane-state-college
 ---
 
-Served as Assistant Professor and Program Director for engineering technology programs, combining classroom and laboratory instruction with curriculum leadership, laboratory development, program assessment, accreditation activities, budgeting, industry collaboration, and student mentoring.
+I directed the engineering technology programs at Zane State and continued to teach in them. I was responsible for curriculum, labs, budgets, program assessment, accreditation work and industry collaboration.
 
-## Program Leadership
+## Program leadership
 
-As Program Director, I was responsible for coordinating academic and technical activities across engineering technology programs.
+I planned curriculum and schedules, oversaw lab operations, planned equipment, and handled budgeting. I worked with faculty, administrators, students and local industry to improve the programs.
 
-Responsibilities included curriculum planning, course scheduling and coordination, laboratory operations, equipment planning, budgeting, program assessment, continuous improvement, and collaboration with faculty, administration, students, and industry stakeholders.
+## Teaching
 
-The role required balancing academic requirements with the practical needs of applied engineering education, including laboratory capability, equipment lifecycle, emerging technologies, and workforce expectations.
+I continued to teach electrical and electronics courses and labs. Staying in the classroom showed me what was working and what the programs needed next.
 
-## Engineering Technology Instruction
+## Curriculum and labs
 
-I continued teaching electrical and electronic engineering technology coursework and laboratories while serving in the program leadership role.
+I evaluated course content and sequencing against program outcomes and industry needs, and developed new material where it was needed. I also led lab modernization, from evaluating equipment through implementation. The biggest example is the [robotics course and lab](/projects/robotics-course-laboratory-overhaul/).
 
-Instruction emphasized the application of engineering principles through laboratory experimentation, measurement, troubleshooting, industrial equipment, automation, controls, and engineering design.
+## Capstone projects
 
-Maintaining direct involvement in classroom and laboratory instruction also provided feedback for curriculum planning and identification of opportunities for program and laboratory improvement.
+I guided students through [multidisciplinary design projects](/projects/engineering-technology-capstone-program/), from planning and design review through fabrication, testing and evaluation.
 
-## Curriculum Development
+## Accreditation
 
-I evaluated and developed engineering technology curriculum to maintain alignment between program outcomes, technical content, laboratory experiences, and industry needs.
+I worked on accreditation under the [ABET criteria](/standards/abet-etac/) for engineering technology. That meant documenting what we taught, what students learned and what the labs could do, then using it to decide what to improve.
 
-This work included review of course sequencing and learning objectives, development and revision of instructional material, coordination of laboratory activities, and evaluation of opportunities to introduce or expand technical subject areas.
+## Progression
 
-Curriculum decisions considered both theoretical foundations and the practical engineering competencies students would need when entering industry.
-
-## Laboratory Modernization
-
-I led and supported modernization of engineering technology laboratory resources, including evaluation of existing equipment, identification of instructional needs, comparison of potential replacement technologies, equipment selection, laboratory planning, and implementation.
-
-A representative effort involved [modernization of robotics curriculum and laboratory resources](/projects/robotics-course-laboratory-overhaul/), requiring consideration of [industrial automation](/competencies/industrial-automation/) technology, instructional capability, safety, maintainability, available laboratory space, and long-term usefulness of the equipment.
-
-## Capstone Design
-
-I supported [engineering technology capstone design activities](/projects/engineering-technology-capstone-program/) in which students applied knowledge from across their programs to multidisciplinary engineering projects.
-
-My responsibilities included technical mentoring, project planning, design review, troubleshooting, documentation, fabrication and testing support, and evaluation of completed engineering work.
-
-Capstone projects provided an opportunity to reinforce the complete engineering process from problem definition and conceptual development through implementation, testing, documentation, and technical communication.
-
-## Accreditation and Continuous Improvement
-
-I contributed to accreditation activities associated with [ABET Engineering Technology Accreditation Commission criteria](/standards/abet-etac/).
-
-This work included evaluation and documentation of curriculum, student outcomes, assessment processes, laboratory resources, and continuous-improvement activities.
-
-Program assessment was used not simply as a reporting activity, but as an input to decisions regarding curriculum, laboratory resources, instructional methods, and other program improvements.
-
-## Industry and Student Engagement
-
-I worked with industry stakeholders to better understand workforce needs and maintain the practical relevance of engineering technology education.
-
-I also mentored students in technical coursework, engineering projects, career development, and application of engineering principles to real-world problems.
-
-## Technical Leadership
-
-The position combined engineering education with technical and organizational leadership. Decisions involving curriculum, laboratories, equipment, projects, and program resources required consideration of technical performance, educational value, cost, safety, maintainability, and long-term program needs.
-
-This role represented the culmination of my progression at Zane State College from [adjunct faculty](/positions/zane-state-college-adjunct-faculty/) to [full-time Instructor](/positions/zane-state-college-instructor/) and ultimately Assistant Professor and Program Director.
+I started as an [adjunct](/positions/zane-state-college-adjunct-faculty/), became a [full-time instructor](/positions/zane-state-college-instructor/), and finished as Assistant Professor and Program Director.

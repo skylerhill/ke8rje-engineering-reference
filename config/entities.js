@@ -32,44 +32,44 @@ const SECTIONS = {
         label: "Projects",
         url: "/projects/",
         primary: true,
-        description: "Professional, academic, research, and independent engineering projects, each documented in detail."
+        description: "Engineering projects from work, school, research and my own time."
     },
     experience: {
         label: "Experience",
         url: "/employers/",
         primary: true,
-        description: "Employers and positions, from technical support through faculty leadership and aerospace systems engineering."
+        description: "Where I have worked, from technical support to program director to aerospace test."
     },
     competencies: {
         label: "Competencies",
         url: "/competencies/",
-        description: "Engineering disciplines and capabilities, traced to the projects that demonstrate them."
+        description: "The engineering skills I use, linked to the projects where I used them."
     },
     education: {
         label: "Education",
         url: "/education/",
         primary: true,
-        description: "Degrees, a graduate certificate, non-degree study, and the complete coursework record."
+        description: "Degrees, a graduate certificate and every course behind them."
     },
     publications: {
         label: "Publications",
         url: "/publications/",
-        description: "Peer-reviewed research and its associated engineering work."
+        description: "Peer-reviewed research and the project behind it."
     },
     software: {
         label: "Software",
         url: "/software/",
-        description: "Engineering software, languages, and development tools used in documented work."
+        description: "Engineering software, programming languages and tools."
     },
     standards: {
         label: "Standards",
         url: "/standards/",
-        description: "Military, industry, safety, and accreditation standards referenced in documented work."
+        description: "Military, industry, safety and accreditation standards I have worked with."
     },
     certifications: {
         label: "Certifications",
         url: "/certifications/",
-        description: "Professional certifications and their associated competencies."
+        description: "Professional Engineer licenses and other certifications."
     }
 };
 

@@ -14,4 +14,4 @@ study: ohio-state-university-non-degree-2013-2014
 
 Assessment of major and academic interests, advanced study skills, program enrichment opportunities, engineering services, internships, and development of a personalized four-year curricular plan in an engineering major.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

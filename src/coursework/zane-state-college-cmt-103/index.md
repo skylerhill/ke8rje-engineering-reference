@@ -17,4 +17,4 @@ competencies:
 
 Print care and development, orthographic drawing interpretation, sectional and assembly drawings, pneumatic and hydraulic schematics, and an introduction to geometric dimensioning and tolerancing symbols.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

@@ -7,4 +7,4 @@ id: computer-vision
 entity: competency
 ---
 
-Processing and analysis of digital images for automated detection, recognition, classification, measurement, and related applications.
+Using software to find, recognize and measure things in images.

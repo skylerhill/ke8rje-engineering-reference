@@ -7,4 +7,4 @@ id: fusion-360
 entity: software
 ---
 
-Computer-aided design and engineering environment used for parametric 3D modeling, assemblies, mechanical design, and fabrication planning.
+Autodesk software for 3D modeling, assemblies and fabrication planning.

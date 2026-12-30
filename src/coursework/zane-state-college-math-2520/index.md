@@ -15,4 +15,4 @@ credentials:
 
 Second course in single-variable calculus: indeterminate forms and L'Hôpital's rule, integration by parts, trigonometric substitution, partial fractions, numerical integration, improper integrals, sequences and series, parametric equations, polar coordinates, conic sections, and differential equations.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

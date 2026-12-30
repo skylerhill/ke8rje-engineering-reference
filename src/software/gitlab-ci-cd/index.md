@@ -7,4 +7,4 @@ id: gitlab-ci-cd
 entity: software
 ---
 
-Continuous-integration and delivery system used to automate software builds, testing, validation, artifacts, and repository workflows.
+GitLab's tool for building and testing software automatically.

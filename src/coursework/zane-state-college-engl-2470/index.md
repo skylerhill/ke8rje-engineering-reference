@@ -15,4 +15,4 @@ credentials:
 
 Survey of current and past literature on environmentalism and sustainability across fiction, non-fiction, poetry, and journalism, with discussion and written response from a variety of eras, genres, and points of view.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

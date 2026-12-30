@@ -11,4 +11,6 @@ competencies:
   - digital-electronics
 ---
 
-Electronics technician certification from the Electronics Technicians Association International, covering DC and AC circuits, components and semiconductors, power supplies, amplifiers, radio-frequency fundamentals, digital logic, test equipment, and diagnostic techniques. Preparation included [EEET 2600, Electronics Technician Certification](/coursework/zane-state-college-eeet-2600/), at Zane State College.
+An electronics technician certification from the Electronics Technicians Association International. It covers DC and AC circuits, components, power supplies, amplifiers, radio basics, digital logic, test equipment and troubleshooting.
+
+I prepared for it with [EEET 2600](/coursework/zane-state-college-eeet-2600/) at Zane State.

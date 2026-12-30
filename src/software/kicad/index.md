@@ -7,4 +7,4 @@ id: kicad
 entity: software
 ---
 
-Electronic design automation software used for schematic capture, printed circuit board design, component libraries, and electronics documentation.
+Software for drawing schematics and designing circuit boards.

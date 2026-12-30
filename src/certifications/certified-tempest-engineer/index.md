@@ -9,4 +9,4 @@ issuer: "Tonex Training & Consulting"
 issued: 2026-06
 ---
 
-Certification in TEMPEST engineering: the control of compromising electromagnetic emanations from equipment that processes sensitive information.
+A certification in TEMPEST engineering. Electronics give off faint signals while they work, and those signals can leak sensitive information. TEMPEST is about keeping that from happening.
