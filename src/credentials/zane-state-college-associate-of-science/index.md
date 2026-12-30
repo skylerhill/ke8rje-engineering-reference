@@ -10,6 +10,7 @@ credential_type: Associate of Science
 field: Science
 start: 2023-01
 end: 2023-05
+photo: y-bridge
 ---
 
 An Associate of Science from Zane State, finished in 2023.

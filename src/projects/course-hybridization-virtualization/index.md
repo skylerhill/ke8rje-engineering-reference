@@ -17,6 +17,7 @@ brief:
     text: "Worked out what each lab was meant to teach, then rebuilt it to fit."
   - label: What stayed
     text: "Hands-on work, wherever a screen could not replace it."
+photo: lcr
 ---
 
 A redesign of engineering technology courses at Zane State for hybrid and online teaching. I restructured lectures and labs around the skills each one was meant to teach, and kept the hands-on work that students needed.

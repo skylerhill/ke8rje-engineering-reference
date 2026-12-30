@@ -6,6 +6,7 @@ permalink: /institutions/ohio-state-university/
 id: ohio-state-university
 entity: institution
 location: "Columbus, Ohio"
+photo: orton-hall
 ---
 
 I took [first-year engineering courses](/studies/ohio-state-university-non-degree-2013-2014/) at Ohio State, including math, physics and chemistry.

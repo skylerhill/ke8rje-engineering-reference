@@ -8,6 +8,7 @@ entity: position
 location: "Ashville, Ohio"
 start: 2026-11
 employer: anduril-industries
+photo: yfq44-aircraft
 ---
 
 I'm a manufacturing test engineer on Anduril's Autonomous Airpower team, supporting production of Fury, the company's autonomous collaborative combat aircraft.

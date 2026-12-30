@@ -11,6 +11,7 @@ field: Engineering Technology
 concentration: Electro-Mechanical
 start: 2015-10
 end: 2018-05
+photo: upham-hall
 ---
 
 My bachelor's degree from Miami University, in engineering technology with an electro-mechanical concentration.

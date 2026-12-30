@@ -21,6 +21,7 @@ brief:
     text: "Build, run it, measure it, change something, run it again."
   - label: What I learned
     text: "How the parts work together matters as much as the parts."
+photo: orton-hall
 ---
 
 A small autonomous electric vehicle, built and tested as a team project in Ohio State's first-year engineering program. It had to finish a set course on as little energy as possible.

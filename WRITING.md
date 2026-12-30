@@ -23,6 +23,12 @@ How pages on this site should sound. Follow it for every new page and edit.
 - Never claim more than the facts support. If a number, role or result is not
   known, leave it out or ask.
 
+## Photos
+
+Set `photo` in a page's front matter to a name from `src/_data/photos.js`.
+The robot photo, `robot-placeholder`, is a stand-in until there are photos of
+the Zane State lab.
+
 ## Avoid
 
 - Filler such as "various", "robust", "leveraged", "multidisciplinary

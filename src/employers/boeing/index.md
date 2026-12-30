@@ -9,6 +9,7 @@ industry: Aerospace & Defense
 location: "Heath, Ohio"
 start: 2023-06
 end: 2026-11
+photo: launch-control-trainer
 ---
 
 I joined Boeing in June 2023 as a [Systems Engineer](/positions/boeing-systems-engineer/) and advanced to project lead, designing electrical test systems for guidance and control hardware.

@@ -6,6 +6,7 @@ permalink: /institutions/zane-state-college/
 id: zane-state-college
 entity: institution
 location: Zanesville, Ohio
+photo: y-bridge
 ---
 
 Zane State, in Zanesville, Ohio, is where I started in engineering technology. I later taught there for eight years.

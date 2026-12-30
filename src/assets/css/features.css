@@ -284,6 +284,33 @@ figure .caption {
     }
 }
 
+.belief {
+    max-width: 46rem;
+}
+
+.belief p + p {
+    margin-top: 1rem;
+    font-size: var(--text-lg);
+}
+
+.page-photo {
+    margin-bottom: 2.5rem;
+}
+
+.page-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 21 / 9;
+    object-fit: cover;
+}
+
+@media (max-width: 52rem) {
+    .page-photo img {
+        aspect-ratio: 16 / 10;
+    }
+}
+
 .postcard {
     margin-top: 3.5rem;
 }

@@ -10,6 +10,7 @@ credential_type: Associate of Applied Science
 field: Electrical/Electronic Engineering Technology
 start: 2014-08
 end: 2016-05
+photo: plc
 ---
 
 My associate degree in electrical and electronic engineering technology from Zane State.

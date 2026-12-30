@@ -12,6 +12,7 @@ start: 2020-05
 end: 2022-04
 concentration: Autonomous Unmanned Vehicles
 gpa: 3.972 / 4.000
+photo: cutler-hall
 ---
 
 My master's degree in electrical engineering from Ohio University, with a concentration in Autonomous Unmanned Vehicles. I finished it alongside a [Graduate Certificate in Electronic Navigation](/credentials/ohio-university-graduate-certificate-electronic-navigation/).

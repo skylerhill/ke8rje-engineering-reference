@@ -44,6 +44,8 @@ comparison:
   after: New system
   after_value: 10 s
   share: 0.83%
+image: /assets/images/projects/gyroscope.svg
+image_alt: "Generic drawing of a gyroscope"
 ---
 
 A new digital test system for balancing precision gyros. I was the electrical subject matter expert on the project. The new system replaced analog measurement and control, and cut one balancing measurement from about 20 minutes to about 10 seconds.

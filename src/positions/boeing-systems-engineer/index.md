@@ -11,6 +11,7 @@ end: 2026-11
 employer: boeing
 standards:
   - mil-std-882e
+photo: missile-gallery
 ---
 
 I designed mission-critical electrical test systems for guidance and control hardware, and advanced from individual contributor to project lead. I worked as both a systems engineer and an electrical engineer, and led a team of three engineers and two technicians.

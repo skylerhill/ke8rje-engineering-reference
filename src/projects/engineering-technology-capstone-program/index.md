@@ -21,6 +21,7 @@ brief:
     text: "Coordinated projects, reviewed designs, and helped with building and testing."
   - label: Approach
     text: "Technical guidance throughout, with the students responsible for the solution."
+photo: plc
 ---
 
 Capstone design projects at Zane State, where students plan, build, test and explain something of their own. I helped develop and coordinate the program.

@@ -20,6 +20,7 @@ doi: "10.1109/IECON.2018.8591510"
 
 projects:
   - industrial-iot-monitoring-system
+photo: sensor-team
 ---
 
 A peer-reviewed conference paper about using small wireless LoRa sensors to monitor industrial machines and troubleshoot them in real time.

@@ -16,8 +16,6 @@ competencies:
   - technical-leadership
 standards:
   - abet-etac
-image: /assets/images/projects/robot-cell.svg
-image_alt: "Generic drawing of a robot arm above a small conveyor"
 brief:
   - label: Goal
     text: "Give students hands-on experience with industrial robotics."
@@ -25,6 +23,7 @@ brief:
     text: "Compared and chose equipment, planned the lab and updated the course."
   - label: The balance
     text: "Capability, safety, cost, floor space and how useful it was for teaching."
+photo: robot-placeholder
 ---
 
 A modernized robotics course and lab for Zane State. I evaluated and selected the industrial equipment, planned the lab, and developed the course around it.

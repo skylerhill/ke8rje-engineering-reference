@@ -23,6 +23,7 @@ brief:
     text: "Solved for position from GPS signals, then combined GPS with motion sensors in a Kalman filter."
   - label: Tools
     text: "MATLAB and Simulink."
+photo: inertial-navigation
 ---
 
 A navigation solution that combines GPS with inertial sensors through a fifteen-state Kalman filter. I developed it in MATLAB and Simulink in 2022 as part of my graduate work at Ohio University.

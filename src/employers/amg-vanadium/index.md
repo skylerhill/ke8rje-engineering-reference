@@ -6,6 +6,8 @@ permalink: /employers/amg-vanadium/
 id: amg-vanadium
 entity: employer
 location: "Cambridge, Ohio"
+image: /assets/images/projects/utility-map.svg
+image_alt: "Generic drawing of a plant utility map with buildings, tanks and pipe runs"
 ---
 
 I worked at AMG Vanadium as a [Drafting Technician Intern](/positions/amg-vanadium-drafting-technician-intern/), making and updating drawings for a working industrial plant.

@@ -9,6 +9,7 @@ location: "Zanesville, Ohio"
 start: 2019-08
 end: 2022-08
 employer: zane-state-college
+photo: plc
 ---
 
 I taught electrical and electronics courses full time, in the classroom and in the lab, from basic circuits through industrial controls and robotics.

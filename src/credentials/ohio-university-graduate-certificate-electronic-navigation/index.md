@@ -10,6 +10,7 @@ credential_type: Graduate Certificate
 field: Electronic Navigation
 start: 2020-05
 end: 2022-04
+photo: gps-shipment
 ---
 
 A graduate certificate from Ohio University in how things find their position, using satellites, motion sensors and radio.

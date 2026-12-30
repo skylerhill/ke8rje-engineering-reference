@@ -9,6 +9,7 @@ institution: zane-state-college
 study_type: Non-Degree
 start: 2017-01
 end: 2017-08
+photo: y-bridge
 ---
 
 I took extra courses at Zane State in 2017, in industrial materials and introductory chemistry.

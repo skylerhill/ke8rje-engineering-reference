@@ -19,6 +19,8 @@ brief:
     text: "Mapped utilities in AutoCAD and helped organize the equipment and drawing records."
   - label: Why it matters
     text: "Maintenance and future changes depend on drawings that match the plant."
+image: /assets/images/projects/utility-map.svg
+image_alt: "Generic drawing of a plant utility map with buildings, tanks and pipe runs"
 ---
 
 Utility maps and organized equipment records for a working industrial plant. I created and revised the drawings in AutoCAD and helped consolidate the records as an intern at AMG Vanadium.

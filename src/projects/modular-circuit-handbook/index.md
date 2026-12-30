@@ -17,6 +17,8 @@ software:
   - git
   - github
 documentation: in-progress
+image: /assets/images/projects/impedance-bridge.svg
+image_alt: "Drawing of a textbook bridge measurement circuit"
 ---
 
 A handbook of practical circuits I'm writing. Each one has a schematic you can reuse and an explanation of how it works.
