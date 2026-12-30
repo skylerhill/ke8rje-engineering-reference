@@ -51,6 +51,12 @@
 {% include "components/footer.njk" %}
 
 <script>
+    // Small phones: scroll the menu so the current page's link is in view.
+    (function () {
+        var nav = document.querySelector(".site-nav");
+        var link = nav && nav.querySelector("[aria-current]");
+        if (link) nav.scrollLeft = link.offsetLeft + link.offsetWidth / 2 - nav.clientWidth / 2;
+    })();
     /* Assemble email links in the browser; see components/email.njk. */
     document.querySelectorAll("[data-email-user]").forEach(function (link) {
         var address = link.dataset.emailUser + "@" + link.dataset.emailDomain;
