@@ -420,12 +420,18 @@ figure .caption {
 }
 
 .belief {
-    max-width: 46rem;
+    display: grid;
+    gap: 1rem 3rem;
 }
 
 .belief p + p {
-    margin-top: 1rem;
     font-size: var(--text-lg);
+}
+
+@media (min-width: 52rem) {
+    .belief {
+        grid-template-columns: 1fr 1fr;
+    }
 }
 
 .page-photo {
