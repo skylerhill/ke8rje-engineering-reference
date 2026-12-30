@@ -56,7 +56,9 @@ I tried to pack too many features into too small a package. Build quality suffer
 
 ## The next one
 
-I'm working on a new version in 2026, with a new frame and a new camera system. This time the layout comes first:
+I'm working on a new version in 2026. It uses a FlyFishRC Volador II VD6, a long-range carbon fiber frame made for the DJI O4 video system. Its front arms are swept out to the sides, a layout called a deadcat, which helps keep the propellers out of the camera's view.
+
+This time the layout comes first:
 
 - Proper spacing for the camera, the transmitters and the wiring
 - The GPS mounted away from the flight controller, to cut down on noise
