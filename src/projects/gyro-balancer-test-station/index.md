@@ -35,7 +35,7 @@ brief:
   - label: Problem
     text: Obsolete analog measurement and control, and equipment under test that could not change.
   - label: What I did
-    text: Wrote the requirements and designed a new electrical system around digital data acquisition and control.
+    text: Wrote requirements, selected the new hardware and redesigned the electrical interfaces.
   - label: Result
     text: One balancing measurement went from about 20 minutes to about 10 seconds.
 comparison:
@@ -46,7 +46,7 @@ comparison:
   share: 0.83%
 ---
 
-A new digital test system for balancing precision gyros. I designed the electrical architecture that replaced the station's analog measurement and control, and cut one balancing measurement from about 20 minutes to about 10 seconds.
+A new digital test system for balancing precision gyros. I was the electrical subject matter expert on the project. The new system replaced analog measurement and control, and cut one balancing measurement from about 20 minutes to about 10 seconds.
 
 ## The challenge
 
@@ -56,7 +56,7 @@ The available documentation didn't fully describe how the original behaved. I [r
 
 ## The design
 
-I designed the new system around commercial hardware, digital data acquisition and digital control. That included the electrical interfaces for excitation, measurement, control and protection.
+The new system is built around commercial hardware, digital data acquisition and digital control. I selected hardware to replace the obsolete equipment and redesigned the electrical interfaces for excitation, measurement, control and protection.
 
 It keeps the three functions the test depends on: 400 Hz power, speed feedback and DC braking.
 

@@ -43,7 +43,7 @@ brief:
     text: "Keeping power, control and measurement stable enough that none of them affected the result."
 ---
 
-A new electrical design for a precision drift test station. I designed custom power supply and control circuits for the functions that commercial equipment couldn't provide, and integrated them with modern hardware.
+A new electrical design for a precision drift test station. As the electrical engineer on the project, I designed custom power supply and control circuits for the functions that commercial equipment couldn't provide.
 
 ## The challenge
 
@@ -55,12 +55,12 @@ I used commercial hardware where it met the requirements and designed custom cir
 
 Small deviations could affect the whole test, so signal integrity, stability and the interaction between power, control and measurement drove the design.
 
-## Integration and verification
+## Requirements and design review
 
-We integrated the station in stages and measured its behavior against the requirements. Troubleshooting ranged from individual circuits to grounding, interfaces and test sequencing.
+I developed the requirements, traced them through the design, and planned how each one would be [verified](/competencies/verification-validation/). I also evaluated design alternatives and worked through the technical problems that crossed from one part of the system to another.
 
-[Verification](/competencies/verification-validation/) showed that the new system performed the required functions and met its electrical and functional requirements. It covered power, control, interfaces, signals and repeatability.
+The station had to be safe, maintainable and practical to support for a long time, so those counted in every choice along with performance.
 
 ## My role
 
-System analysis, requirements, electrical design, custom power and control circuits, component selection, interface definition, integration, troubleshooting, verification and engineering documentation.
+System analysis, requirements, electrical design, custom power and control circuits, component selection, interface definition, troubleshooting, verification planning and engineering documentation.

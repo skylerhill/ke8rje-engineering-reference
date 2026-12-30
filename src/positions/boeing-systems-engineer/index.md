@@ -13,7 +13,7 @@ standards:
   - mil-std-882e
 ---
 
-I led the design and verification of new electrical test systems for guidance and control hardware. I was both project lead and systems engineer, with a team of three engineers and two technicians, and I also did detailed electrical design.
+I designed mission-critical electrical test systems for guidance and control hardware, and advanced from individual contributor to project lead. I worked as both a systems engineer and an electrical engineer, and led a team of three engineers and two technicians.
 
 ## Scope
 
@@ -23,7 +23,7 @@ These systems replaced mission-critical test equipment whose hardware was obsole
 
 ## Project leadership
 
-I assigned and reviewed the team's work, made project-level technical decisions, and mentored engineers early in their careers.
+As project lead, I assigned and reviewed the team's work, made project-level technical decisions, and mentored engineers early in their careers.
 
 I was the primary presenter at engineering review boards and at preliminary, critical, test readiness and technical design reviews. I also led peer reviews and followed their findings through to agreement.
 

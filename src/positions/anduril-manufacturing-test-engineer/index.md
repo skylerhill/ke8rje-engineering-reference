@@ -20,4 +20,4 @@ The role covers acceptance test procedures for safety-of-flight systems, test eq
 
 ## How it connects to earlier work
 
-At [Boeing](/employers/boeing/) I led the development of new [automated test equipment](/competencies/automated-test-equipment/) for defense systems already in service. Here, I apply the same discipline to a new aircraft in production.
+At [Boeing](/employers/boeing/) I developed new [automated test equipment](/competencies/automated-test-equipment/) for defense systems already in service. Here, I apply the same discipline to a new aircraft in production.

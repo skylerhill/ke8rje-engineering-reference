@@ -45,7 +45,7 @@ brief:
     text: "Holding accuracy against noise, loading and interference across the whole station."
 ---
 
-A new electrical design for a precision impedance test station. I designed its [signal-conditioning](/competencies/signal-conditioning/) assembly, the analog circuitry that sets the accuracy of the signals the test depends on.
+A new electrical design for a precision impedance test station. I led the project and designed its [signal-conditioning](/competencies/signal-conditioning/) assembly, the analog circuitry that sets the accuracy of the signals the test depends on.
 
 ## The challenge
 
@@ -69,4 +69,4 @@ Verification covered the electrical outputs, signal conditioning, interfaces and
 
 ## My role
 
-Circuit analysis, requirements, analog and signal-conditioning design, component selection, EMI/EMC analysis, integration, troubleshooting, verification and engineering documentation.
+Project lead. I started as an individual contributor and moved into the lead role. My engineering work covered circuit analysis, requirements, analog and signal-conditioning design, component selection, EMI/EMC analysis, integration, troubleshooting, verification and engineering documentation.
