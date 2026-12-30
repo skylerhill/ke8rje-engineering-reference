@@ -27,7 +27,7 @@ brief:
   - label: Question
     text: "Can a low-cost wireless sensor give useful readings from a working machine?"
   - label: What We Built
-    text: "Sensors for temperature, humidity and vibration that report by LoRa radio."
+    text: "Battery-powered sensors for temperature and vibration that report by LoRa radio."
   - label: Result
     text: "A peer-reviewed paper at IEEE IECON 2018."
 ---
@@ -40,13 +40,25 @@ Wireless sensors for monitoring industrial machines, developed as a research pro
 
 Troubleshooting a machine usually means taking measurements at the machine. We wanted to know whether a low-cost wireless sensor could provide useful, reliable measurements remotely.
 
+The project was a partnership between Miami's IoT-iWin Lab, Fortech and Kellogg's. The goal was a mobile system that technicians could take to a problem machine, run for 24 hours, and compare with readings from normal operation.
+
 ## The Sensors
 
-Each one measured temperature, humidity and vibration. Temperature and humidity change slowly. Vibration doesn't, so it took more thought about how the sensor was read and how it related to the machine.
+Each one was a sealed, battery-powered box that attached to a machine. An infrared sensor read the machine's surface temperature without touching it, and an accelerometer measured vibration.
+
+Temperature changes slowly. Vibration doesn't, so it took more thought about how the sensor was read and how it related to the machine.
 
 ## The Electronics and Code
 
 I worked on the custom electronics for the sensors, power and radio. The code was C and C++ on Feather M0 boards, built with PlatformIO. It read the sensors, packed the data with a checksum, and sent it by [LoRa](/competencies/wireless-communications/), a long-range, low-power radio.
+
+## From Vibration to Diagnosis
+
+One board collected the messages from every sensor and passed them to a PC. Our Windows application stored the readings and showed which sensors were active.
+
+Raw vibration is hard to read, so the application could also break it down by frequency. A change in those frequencies can point to a problem, such as a failing motor, before a person would notice it.
+
+We demonstrated the system at the Kellogg's MorningStar Farms plant in Zanesville, Ohio, and did a quick check of how far apart the radios could be.
 
 ## Can You Trust the Reading?
 
