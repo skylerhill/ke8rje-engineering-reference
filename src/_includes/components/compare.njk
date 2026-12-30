@@ -1,0 +1,18 @@
+{#
+    Before and after bars drawn to scale.
+
+    data: { before, before_value, after, after_value, share }
+          share is the second bar's width as a percentage of the first
+#}
+{% macro compare(data) %}
+<dl class="compare">
+    <div class="compare__before">
+        <dt>{{ data.before }}</dt>
+        <dd><span class="compare__bar"><span>{{ data.before_value }}</span></span></dd>
+    </div>
+    <div class="compare__after">
+        <dt>{{ data.after }}</dt>
+        <dd><span class="compare__bar" style="--share: {{ data.share }}"></span>{{ data.after_value }}</dd>
+    </div>
+</dl>
+{% endmacro %}

@@ -1,16 +1,15 @@
 {% from "components/email.njk" import email %}
 <footer class="site-footer">
     <div class="site-footer__inner">
-        <p>
-            © {{ site.year }} {{ site.author }}{% if site.postNominal %}, {{ site.postNominal }}{% endif %} · {{ site.title }}{% if site.licensure %}<br>{{ site.licensure }}{% endif %}
-        </p>
+        <p class="site-footer__email">{{ email(site) }}</p>
         <p class="site-footer__links">
-            {{ email(site) }}
             {% for profile in site.profiles %}
             <a href="{{ profile.url }}" rel="external me">{{ profile.label }}</a>
             {% endfor %}
-            <a href="/cv/">Curriculum Vitae</a>
+            <a href="/cv/">CV</a>
             <a href="{{ site.repository }}" rel="external">Site source</a>
         </p>
+        <p class="site-footer__note">© {{ site.year }} {{ site.author }}{% if site.postNominal %}, {{ site.postNominal }}{% endif %}. {{ site.licensure }}</p>
+        <p class="site-footer__note">This is a personal site. It doesn't speak for Anduril, Boeing or the Department of Defense, and the use of DoD photos doesn't mean the DoD endorses it.{% if page.url == "/" %} YFQ-44A photo: Master Sgt. Gustavo Castillo, U.S. Air Force.{% endif %}</p>
     </div>
 </footer>

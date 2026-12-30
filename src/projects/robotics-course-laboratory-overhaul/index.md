@@ -16,8 +16,6 @@ competencies:
   - technical-leadership
 standards:
   - abet-etac
-featured: 4
-tagline: "Modernized a college robotics course and lab around industrial equipment that students program and troubleshoot themselves."
 image: /assets/images/projects/robot-cell.svg
 image_alt: "Generic drawing of a robot arm above a small conveyor"
 ---
