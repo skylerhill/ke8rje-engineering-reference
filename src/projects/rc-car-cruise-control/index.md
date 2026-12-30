@@ -1,9 +1,9 @@
 ---
-title: Cruise Control for an Autonomous Car
+title: Cruise Control for an R/C Model Car
 layout: entity
-permalink: /projects/autonomous-car-cruise-control/
+permalink: /projects/rc-car-cruise-control/
 
-id: autonomous-car-cruise-control
+id: rc-car-cruise-control
 entity: project
 institution: ohio-university
 competencies:
@@ -22,7 +22,7 @@ brief:
     text: In simulation, it stayed within about 0.04 m/s of the planned speed, even with a steady push on the car.
 ---
 
-A cruise control system for a small autonomous electric car developed at Ohio University. A classmate and I designed it and tested it on a simulation of that car in 2021, for a graduate course in [vehicle control](/coursework/ohio-university-ee-6103/).
+A cruise control system for an electric R/C model car, designed and tested in simulation. A classmate and I developed it in 2021 for a graduate course in [vehicle control](/coursework/ohio-university-ee-6103/) at Ohio University.
 
 ## The Challenge
 
