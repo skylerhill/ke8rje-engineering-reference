@@ -22,7 +22,7 @@ brief:
     text: In simulation, it stayed within about 0.04 m/s of the planned speed, even with a steady push on the car.
 ---
 
-A cruise control system for an electric R/C model car, designed and tested in simulation. A classmate and I developed it in 2021 for a graduate course in [vehicle control](/coursework/ohio-university-ee-6103/) at Ohio University.
+A cruise control system for an electric R/C model car, designed and tested in simulation. Trevor Haupt and I developed it in 2021 for a graduate course in [vehicle control](/coursework/ohio-university-ee-6103/) at Ohio University.
 
 ## The Challenge
 
@@ -54,4 +54,4 @@ Without feedback, the car ran about 0.2 m/s too fast. With it, the error settled
 
 ## Credit
 
-Dr. Jim Zhu taught the course and provided the starting simulation, which was based on earlier work by Amy Chen. My classmate and I did the stability analysis, calculated the settings and ran the tests.
+Dr. Jim Zhu taught the course and provided the starting simulation, which was based on earlier work by Amy Chen. Trevor and I did the stability analysis, calculated the settings and ran the tests.
