@@ -8,6 +8,14 @@ canonical page. Relationships between them are declared once and rendered in
 both directions automatically. A curriculum vitae is generated from the same
 content at `/cv/`.
 
+## Use of AI
+
+The engineering work, coursework and experience described here are my own, and
+team projects are described as team projects. I use Claude, an AI assistant,
+to help with this site: research, fact checking, organizing, drafting and
+editing pages, site code and graphics, revision tracking and uploads. I decide
+what gets published and look over changes before they go live.
+
 ## Run locally
 
 ```bash
