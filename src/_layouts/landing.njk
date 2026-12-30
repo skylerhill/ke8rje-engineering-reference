@@ -17,8 +17,16 @@ bodyClass: page-home
     <img class="hero__photo" src="/assets/images/photos/yfq44-aircraft.jpg" alt="A gray YFQ-44A uncrewed aircraft parked inside a test chamber under amber lights" width="1113" height="404" fetchpriority="high">
     <div class="hero__text">
         <div class="wrap">
-            <h1>Once you know why something works, you can improve it.</h1>
-            <p>That's how I approach mission-critical hardware and the equipment that tests it. I'm a manufacturing test engineer on Fury, Anduril's uncrewed fighter. Before that, I designed test systems at Boeing and directed the engineering technology programs at Zane State College.</p>
+            <div>
+                <h1>Once you know why something works, you can improve it.</h1>
+                <p>That's how I approach mission-critical hardware and the equipment that tests it. I'm a manufacturing test engineer on Fury, Anduril's uncrewed fighter. Before that, I designed test systems at Boeing and directed the engineering technology programs at Zane State College.</p>
+            </div>
+            {% if site.portrait %}
+            <figure class="hero__portrait">
+                <img src="{{ site.portrait }}" alt="Portrait of {{ site.author }}" width="400" height="400">
+                <figcaption>{{ site.author }}</figcaption>
+            </figure>
+            {% endif %}
         </div>
     </div>
     <p class="caption">The YFQ-44A, also called Fury, in a test chamber in 2025. U.S. Air Force photo, cropped.</p>
@@ -26,7 +34,6 @@ bodyClass: page-home
 
 <section class="facts" aria-label="At a glance">
     <div class="wrap">
-        {% if site.portrait %}<img src="{{ site.portrait }}" alt="Portrait of {{ site.author }}" width="76" height="76">{% endif %}
         <dl>
             {% if current %}
             <div>
