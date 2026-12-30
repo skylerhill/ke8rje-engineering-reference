@@ -26,6 +26,8 @@ How pages on this site should sound. Follow it for every new page and edit.
 ## Credit
 
 - Lead with what was designed, led, solved or proven, then the result.
+- At Boeing, the title is "Systems Engineer". Skyler was project lead only on
+  the Impedance Test Station, so do not say he led the others.
 - Say "designed", "led", "wrote" or "verified" when that is what happened. Do
   not reduce a new design to "rebuilt an old station" or "replaced parts".
 - Name the hard part, so a reader can see why the work was difficult.

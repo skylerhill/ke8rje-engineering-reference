@@ -12,7 +12,7 @@ end: 2026-11
 photo: launch-control-trainer
 ---
 
-I joined Boeing in June 2023 as a [Systems Engineer](/positions/boeing-systems-engineer/) and advanced to project lead, designing electrical test systems for guidance and control hardware.
+I joined Boeing in June 2023 as a [Systems Engineer](/positions/boeing-systems-engineer/), designing electrical test systems for guidance and control hardware.
 
 ## The Hardware
 
@@ -22,7 +22,7 @@ Boeing's site in Heath, Ohio repairs guidance systems, including the Minuteman I
 
 The test equipment was mission-critical, and much of its hardware was obsolete or increasingly difficult to support. Replacing it meant designing modern systems that met the same electrical and functional requirements, then proving that they did.
 
-I led project teams of engineers and technicians, and worked in both systems and electrical engineering, from requirements and design through integration and [verification](/competencies/verification-validation/).
+I worked in both systems and electrical engineering, from requirements and design through integration and [verification](/competencies/verification-validation/). On the [Impedance Test Station](/projects/impedance-test-station/), I was also the project lead.
 
 ## Selected Projects
 
