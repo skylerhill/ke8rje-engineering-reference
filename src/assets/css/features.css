@@ -251,17 +251,53 @@ figure .caption {
     }
 }
 
+.off-clock__item {
+    margin-bottom: 4rem;
+}
+
+.off-clock__item h2 {
+    margin: 0 0 1rem;
+}
+
+.off-clock__item img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .off-clock__text {
     max-width: 42rem;
-    margin-bottom: 3.5rem;
 }
 
-.off-clock__text p {
-    margin-top: var(--space-2);
-}
-
-.snapshots h2 {
+.off-clock__text p + p {
     margin-top: 1rem;
+}
+
+.off-clock__item--photo .off-clock__text {
+    margin-top: 1rem;
+}
+
+@media (min-width: 40rem) {
+    .off-clock__item--photo {
+        display: grid;
+        grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+        grid-template-rows: auto 1fr;
+        column-gap: 2.5rem;
+    }
+
+    .off-clock__item--photo img {
+        grid-row: 1 / 3;
+        grid-column: 1;
+    }
+
+    .off-clock__item--photo h2,
+    .off-clock__item--photo .off-clock__text {
+        grid-column: 2;
+    }
+
+    .off-clock__item--photo .off-clock__text {
+        margin-top: 0;
+    }
 }
 
 @media (min-width: 64rem) {
@@ -275,10 +311,6 @@ figure .caption {
 
     .snapshots.snapshots--three h3 {
         margin-top: 1rem;
-    }
-
-    .snapshots h2 {
-        margin-top: 0;
     }
 
     .asides.asides--two {
@@ -311,16 +343,6 @@ figure .caption {
     .page-photo img {
         aspect-ratio: 16 / 10;
     }
-}
-
-.postcard {
-    margin-top: 3.5rem;
-}
-
-.postcard img {
-    display: block;
-    width: 100%;
-    height: auto;
 }
 
 .asides {
