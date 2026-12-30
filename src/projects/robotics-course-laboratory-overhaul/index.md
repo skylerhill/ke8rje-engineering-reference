@@ -32,17 +32,9 @@ A modernized robotics course and lab for Zane State. I evaluated and selected th
 
 I looked at what the course taught, what the lab could do, and the robotics and automation skills students would need. Then I compared equipment that could cover the basics and still handle realistic [industrial automation](/competencies/industrial-automation/) work.
 
-## Choosing Equipment
+## The Existing Robot Cell
 
-A robot is only part of a teaching lab. The controller, the programming software, the connections to other equipment, safety, floor space, support and cost all mattered. I wanted equipment that could be used for a lot of different labs, not just one.
-
-## The Course
-
-The labs tie the theory to a real robot. Students program it, configure it, test it, and troubleshoot what doesn't work.
-
-## The Robot Cell
-
-These photos are from December 2018. The robot is a Mitsubishi SCARA, a type built for fast pick-and-place work. It sits inside a clear guarded enclosure with a conveyor, a machine vision camera and its own pneumatic valves.
+The lab already had this robot before the overhaul, and I built course material around it. It is a Mitsubishi SCARA, a type built for fast pick-and-place work. The photos are from December 2018. It sits inside a clear guarded enclosure with a conveyor, a machine vision camera and its own pneumatic valves.
 
 <div class="photo-row">
 <figure>
@@ -89,6 +81,16 @@ The gripper and the suction cup both run on compressed air, which is filtered an
 <figcaption class="caption">Shutoff, filter and regulator for the air supply.</figcaption>
 </figure>
 </div>
+
+## Choosing Equipment
+
+A robot is only part of a teaching lab. The controller, the programming software, the connections to other equipment, safety, floor space, support and cost all mattered. I wanted equipment that could be used for a lot of different labs, not just one.
+
+## The Course
+
+The course is [MECH 2800, Robotics](/coursework/zane-state-college-mech-2800/), which I had taken as a student. The catalog description covers coordinate systems, drives, programming and applications, with labs on programming robots and integrating them into work cells. I developed my version of the class from that.
+
+I started with the foundations: how robots began, how they are used now, and where they are still being developed. The labs then tie the theory to a real robot. Students program it, configure it, test it, and troubleshoot what doesn't work.
 
 ## The Lab
 

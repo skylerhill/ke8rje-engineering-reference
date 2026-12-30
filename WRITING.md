@@ -44,7 +44,8 @@ End every caption with a period, including the photo credit.
 
 Set `photo` in a page's front matter to a name from `src/_data/photos.js`.
 The robot photos (`robot-*.jpg`) are Skyler's own, from the Zane State lab in
-December 2018.
+December 2018. They show the robot the lab had before the overhaul, not
+equipment he chose.
 
 ## Avoid
 

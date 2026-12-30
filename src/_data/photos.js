@@ -84,7 +84,7 @@ module.exports = {
         "width": 1400,
         "height": 945,
         "alt": "A white Mitsubishi robot arm with a tall splined shaft at its tip, inside a clear-walled enclosure",
-        "caption": "The Mitsubishi robot in the Zane State lab, December 2018. My photo.",
+        "caption": "The robot the Zane State lab had before the overhaul, December 2018. My photo.",
         "credit": "",
         "license": "",
         "licenseUrl": ""
