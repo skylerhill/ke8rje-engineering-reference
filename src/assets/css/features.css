@@ -540,6 +540,10 @@ figure .caption {
     margin: 1.75rem 0;
 }
 
+.prose figure.portrait {
+    max-width: 24rem;
+}
+
 .prose figure img {
     display: block;
     width: 100%;
