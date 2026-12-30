@@ -65,7 +65,7 @@ module.exports = {
     /* Canonical address, used for link previews and search metadata. */
     url: "https://ke8rje.com",
     roles: "Systems Engineer · Electrical Engineer · Educator",
-    location: "Central Ohio",
+    location: "Newark, OH",
     description:
         "The engineering work of Skyler Hill: projects, experience, education, " +
         "skills and publications.",

@@ -42,17 +42,17 @@ bodyClass: page-home
             {% if current %}
             <div>
                 <dt>Now</dt>
-                <dd><a href="{{ current.url }}">{{ current.data.title }}</a>{% if employer %}<span>{{ employer.data.title }}, since {{ current.data.start | month(true) }}</span>{% endif %}</dd>
+                <dd><a href="{{ current.url }}">{{ current.data.title | escape | replace(", ", ",<br>") | safe }}</a>{% if employer %}<span>{{ employer.data.title }}, since {{ current.data.start | month(true) }}</span>{% endif %}</dd>
             </div>
             {% endif %}
             <div>
                 <dt>License</dt>
-                <dd><a href="/certifications/">Professional Engineer in Texas and California</a><span>Not licensed in Ohio</span></dd>
+                <dd><a href="/certifications/">Professional Engineer<br>Texas and California</a><span>Not licensed in Ohio</span></dd>
             </div>
             {% if degree %}
             <div>
                 <dt>Degree</dt>
-                <dd><a href="{{ degree.url }}">{{ degree.data.title }}</a>{% if school %}<span>{{ school.data.title }}</span>{% endif %}</dd>
+                <dd><a href="{{ degree.url }}">{{ degree.data.title | escape | replace(" in ", "<br>") | safe }}</a>{% if school %}<span>{{ school.data.title }}</span>{% endif %}</dd>
             </div>
             {% endif %}
             <div>
