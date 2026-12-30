@@ -47,9 +47,9 @@ A new electrical design for a precision drift test station. As the electrical en
 
 ## Background
 
-**The product:** the guidance system of the Minuteman III missile. Before launch, it has to know exactly which way it's pointing.
+**The product:** a single-axis gyro from the Minuteman III guidance system. While the missile waits on alert, the gyro senses the Earth's rotation to help find true north. That gives the guidance system an accurate heading before launch. It also spins on a film of gas, so it can run continuously.
 
-**What was tested:** a precision gyro that helps set that direction. Every gyro drifts a little, and any drift adds error to the heading. The station measures how much, so it has to detect very small changes without adding any of its own.
+**What was tested:** how much the gyro drifts. The Earth turns slowly, so even a small drift can throw off the heading. The station has to detect very small changes without adding any of its own.
 
 ## The challenge
 

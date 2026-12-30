@@ -49,9 +49,9 @@ A new electrical design for a precision impedance test station. I led the projec
 
 ## Background
 
-**The product:** the guidance system of the Minuteman III missile.
+**The product:** a precision inertial assembly that helps the Minuteman III guidance system hold an accurate heading before launch. It does its job while the missile waits on alert, so it has to stay accurate for long stretches of time.
 
-**What was tested:** the electrical behavior of a precision inertial assembly inside it. Hardware like this depends on its electrical parts as much as its mechanical ones. An impedance measurement can show a problem in a coil, winding or connection without taking the assembly apart. That only works if the station is more accurate than the hardware it checks.
+**What was tested:** the assembly's electrical behavior. Hardware like this depends on its electrical parts as much as its mechanical ones. An impedance measurement can show a problem in a coil, winding or connection without taking the assembly apart. That only works if the station is more accurate than the hardware it checks.
 
 ## The challenge
 

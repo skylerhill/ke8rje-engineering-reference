@@ -52,9 +52,9 @@ A new digital test system for balancing precision gyros. I was the electrical su
 
 ## Background
 
-**The product:** the guidance system of the Minuteman III missile. At its center is a platform that has to stay steady while everything around it moves, and gyros are what hold it there.
+**The product:** a two-axis gyro from the Minuteman III guidance system. Two of them hold the guidance platform steady before launch and in flight. One is the reference for pitch and roll, and the other is the reference for heading. The rotor rides on a thin film of gas instead of ball bearings, so it can run for years with almost no wear.
 
-**What was tested:** the spinning rotor inside one of those gyros. A gyro holds its direction because its rotor is spinning. If the rotor is even slightly out of balance, the gyro drifts, and that drift becomes a navigation error. Balancing removes the error at its source.
+**What was tested:** the balance of that rotor. If it's even slightly off, the gyro drifts, and the drift becomes a navigation error. Balancing removes the error at its source.
 
 ## The challenge
 
