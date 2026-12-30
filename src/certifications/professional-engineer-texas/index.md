@@ -16,4 +16,8 @@ competencies:
   - electrical-engineering
 ---
 
-Licensed Professional Engineer in the State of Texas, License No. 162025, following the NCEES Principles and Practice of Engineering (PE) examination in Electrical and Computer: Power, which I passed in July 2025. The [NCEES result record](https://account.ncees.org/rn/1775530-1836201-19efa0c) verifies the examination result, and the license can be confirmed through the [Texas Board of Professional Engineers and Land Surveyors license search](https://pels.texas.gov/roster/pesearch.html). Texas is my initial license; I have since also been licensed in [California](/certifications/professional-engineer-california/) by comity, and licensure in Ohio is pending.
+I'm a licensed Professional Engineer in Texas. My license number is 162025.
+
+I passed the NCEES Principles and Practice of Engineering (PE) exam in Electrical and Computer: Power in July 2025. You can check the exam in the [NCEES record](https://account.ncees.org/rn/1775530-1836201-19efa0c) and the license in the [Texas license search](https://pels.texas.gov/roster/pesearch.html).
+
+Texas was my first license. I'm also licensed in [California](/certifications/professional-engineer-california/). I'm not licensed in Ohio, where my application is pending.

@@ -17,4 +17,4 @@ competencies:
 
 State-space methods for control system analysis and design: state equations and their solution, the matrix exponential, relations to transfer functions, controllability and observability, stability, state feedback, state estimation, servomechanisms, and an introduction to optimal control.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

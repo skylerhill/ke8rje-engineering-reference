@@ -7,8 +7,9 @@ id: anduril-industries
 entity: employer
 industry: "Aerospace & Defense"
 location: "Ashville, Ohio"
+photo: yfq44-aircraft
 ---
 
-I joined Anduril Industries in November 2026 as a Manufacturing Test Engineer on the Autonomous Airpower team, supporting production of Fury, Anduril's autonomous collaborative combat aircraft.
+I joined Anduril in November 2026 as a Manufacturing Test Engineer on the Autonomous Airpower team. We support production of Fury, Anduril's autonomous collaborative combat aircraft.
 
-The linked position below describes the role.
+There's more about the job on the position page below.

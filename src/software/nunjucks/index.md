@@ -7,4 +7,4 @@ id: nunjucks
 entity: software
 ---
 
-Template language used to create reusable layouts and relationship-driven views for the Engineering Reference website.
+The template language behind this site's page layouts.

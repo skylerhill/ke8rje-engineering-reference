@@ -15,4 +15,4 @@ credentials:
 
 Industrial manufacturing processes for metals and plastics and the relationships among materials, processes, and design, with hands-on manufacturing projects and visits to local manufacturing facilities.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

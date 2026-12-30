@@ -20,10 +20,11 @@ doi: "10.1109/IECON.2018.8591510"
 
 projects:
   - industrial-iot-monitoring-system
+photo: sensor-team
 ---
 
-Peer-reviewed conference publication describing the design and implementation of a real-time industrial monitoring and troubleshooting system using wireless sensor networks based on LoRa communication technology.
+A peer-reviewed conference paper about using small wireless LoRa sensors to monitor industrial machines and troubleshoot them in real time.
 
-The work investigated wireless sensor motes for collecting operational information from industrial machinery and transmitting measurement data to a monitoring interface for diagnostics, troubleshooting, and preventative maintenance.
+The sensors collect readings from the machine and send them to a screen where someone can use them for diagnostics, troubleshooting and preventive maintenance.
 
-The publication documents the research associated with the [Industrial Internet of Things Monitoring System](/projects/industrial-iot-monitoring-system/) project developed at [Miami University](/institutions/miami-university/).
+It came out of the [wireless sensor project](/projects/industrial-iot-monitoring-system/) at [Miami University](/institutions/miami-university/).

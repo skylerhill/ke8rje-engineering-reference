@@ -36,50 +36,43 @@ standards:
   - nfpa-79
 image: /assets/images/projects/impedance-bridge.svg
 image_alt: "Generic drawing of a textbook bridge measurement circuit"
+brief:
+  - label: Problem
+    text: "A precision measurement that depended on obsolete analog circuitry."
+  - label: What I did
+    text: "Designed a new signal-conditioning assembly, including its precision voltage source."
+  - label: The hard part
+    text: "Holding accuracy against noise, loading and interference across the whole station."
 ---
 
-Modernization of a legacy impedance test station requiring reconstruction of existing circuitry, development of replacement electrical hardware, and verification that the modernized system preserved the required measurement performance. A significant portion of the effort involved the design, analysis, and troubleshooting of [precision signal-conditioning circuitry](/competencies/signal-conditioning/).
+A new electrical design for a precision impedance test station. I led the project, with a team of four engineers, and designed its [signal-conditioning](/competencies/signal-conditioning/) assembly, the analog circuitry that sets the accuracy of the signals the test depends on.
 
-## Engineering Challenge
+## Background
 
-The legacy station depended on specialized analog circuitry to generate and condition electrical signals used by the impedance test process. Obsolete components and aging hardware made direct replacement impractical, while the precision of the measurement required the replacement design to maintain tightly controlled electrical behavior.
+**The product:** a precision inertial assembly that helps the Minuteman III guidance system hold an accurate heading before launch. It does its job while the missile waits on alert, so it has to stay accurate for long stretches of time.
 
-Modernization therefore required more than replacing individual components. The behavior of the original circuitry had to be reconstructed and translated into requirements for a maintainable replacement architecture using modern hardware.
+**What was tested:** the electronic level sensors inside it. They do the job of a carpenter's bubble level, but they report tilt as an electrical signal. Tilt changes the sensor's impedance, so an accurate impedance measurement shows whether the sensor can be trusted. A small error in the station would look like a tilt that isn't there.
 
-## Signal-Conditioning Design
+## The challenge
 
-A major engineering effort centered on a signal-conditioning assembly responsible for providing the electrical characteristics required by the test system.
+The measurement was precise enough that small electrical differences mattered, and the original analog circuits used obsolete parts. Substituting modern ones wouldn't have preserved the performance. I analyzed the original circuits to establish what they had to do, then wrote requirements for a design that could be maintained.
 
-The circuitry was analyzed and redesigned at the schematic level, with consideration given to voltage accuracy, signal integrity, loading, noise, stability, and interaction with the surrounding measurement system.
+## Signal-conditioning design
 
-The design incorporated precision voltage-sourcing and signal-conditioning functions while maintaining compatibility with the existing electrical interfaces and test requirements.
+I designed the assembly at the schematic level, including its precision voltage source. The main concerns were accuracy, noise, stability, and how the circuit would behave once the rest of the station loaded it.
 
-## EMI/EMC and Signal Integrity
+It also had to work with the station's existing electrical interfaces.
 
-Because the test station depended on precision electrical measurements, electromagnetic interference and unintended coupling were important design considerations.
+## Interference
 
-Circuit and system behavior were evaluated for potential EMI/EMC susceptibility and signal-integrity problems. Mitigation techniques included evaluation and improvement of filtering, shielding, grounding, and signal routing where appropriate.
+At this level of precision, interference is a design problem from the start. I analyzed where the circuit and the system could be susceptible, and used filtering, shielding, grounding and signal routing to control it. The design took the electromagnetic compatibility requirements of [MIL-STD-461](/standards/mil-std-461/) into account.
 
-The design was evaluated with consideration for the electromagnetic compatibility requirements of [MIL-STD-461](/standards/mil-std-461/).
+## Integration and verification
 
-## Integration and Troubleshooting
+An error in the final reading could come from a component, loading, grounding, noise, an interface or the test architecture. I traced signals through the custom circuitry and the surrounding equipment to separate one cause from another.
 
-The signal-conditioning hardware was integrated as a subassembly of the larger automated test station and evaluated under representative operating conditions.
+Verification covered the electrical outputs, signal conditioning, interfaces and repeatability of the complete station.
 
-Troubleshooting required tracing signals through both the custom circuitry and surrounding test equipment, comparing measured values against expected behavior, and identifying sources of error that could originate from component behavior, loading, grounding, noise, interfaces, or the test architecture itself.
+## My role
 
-This required moving between circuit-level analysis and systems-level troubleshooting rather than treating the signal-conditioning assembly as an isolated circuit.
-
-## Verification and Validation
-
-Verification and validation activities were used to demonstrate that the redesigned circuitry and complete test station satisfied the defined electrical and functional requirements.
-
-Testing included characterization of electrical outputs and measurements, validation of signal-conditioning behavior, evaluation of interface performance, and confirmation of repeatable system operation.
-
-Requirements, design information, test results, and engineering changes were documented to maintain traceability and support configuration-controlled technical reviews.
-
-## Engineering Responsibilities
-
-My responsibilities included legacy-circuit reconstruction, requirements development, circuit analysis, analog electrical design, signal-conditioning design, component evaluation and selection, EMI/EMC analysis, system integration, troubleshooting, verification and validation, and engineering documentation.
-
-The project combined precision analog circuit design with [automated test equipment](/competencies/automated-test-equipment/) and systems engineering, requiring the electrical behavior of individual circuits to be understood in the context of the performance of the complete measurement system.
+Project lead. I started as an individual contributor and moved into the lead role. My engineering work covered circuit analysis, requirements, analog and signal-conditioning design, component selection, EMI/EMC analysis, integration, troubleshooting, verification and engineering documentation.

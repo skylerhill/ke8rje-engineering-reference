@@ -7,4 +7,4 @@ id: signal-conditioning
 entity: competency
 ---
 
-Design and analysis of circuitry used to scale, filter, buffer, isolate, protect, and otherwise prepare electrical signals for measurement or downstream processing.
+Designing circuits that scale, filter, isolate and protect a signal so it can be measured accurately.

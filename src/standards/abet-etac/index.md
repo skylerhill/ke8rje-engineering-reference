@@ -7,4 +7,4 @@ id: abet-etac
 entity: standard
 ---
 
-Accreditation criteria used to evaluate postsecondary engineering technology programs, including curriculum, student outcomes, continuous improvement, faculty, facilities, and institutional support.
+The accreditation criteria for college engineering technology programs, covering curriculum, student outcomes, faculty, facilities and continuous improvement.

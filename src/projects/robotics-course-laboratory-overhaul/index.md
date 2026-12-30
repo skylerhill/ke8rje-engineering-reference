@@ -16,66 +16,36 @@ competencies:
   - technical-leadership
 standards:
   - abet-etac
-image: /assets/images/projects/robot-cell.svg
-image_alt: "Generic drawing of a robot arm above a small conveyor"
+brief:
+  - label: Goal
+    text: "Give students hands-on experience with industrial robotics."
+  - label: What I did
+    text: "Compared and chose equipment, planned the lab and updated the course."
+  - label: The balance
+    text: "Capability, safety, cost, floor space and how useful it was for teaching."
+photo: robot-placeholder
 ---
 
-Modernization of robotics curriculum and laboratory resources to improve the technical capability, relevance, and hands-on experience of the engineering technology program. The project combined curriculum development with evaluation, selection, planning, and implementation of industrial robotics equipment and supporting laboratory resources.
+A modernized robotics course and lab for Zane State. I evaluated and selected the industrial equipment, planned the lab, and developed the course around it.
 
-## Engineering Challenge
+## Starting point
 
-Robotics education requires laboratory equipment that can support both fundamental concepts and realistic [industrial automation](/competencies/industrial-automation/) applications.
+I looked at what the course taught, what the lab could do, and the robotics and automation skills students would need. Then I compared equipment that could cover the basics and still handle realistic [industrial automation](/competencies/industrial-automation/) work.
 
-The modernization effort therefore required evaluating the capabilities of the existing curriculum and laboratory, identifying technical and instructional needs, and determining how new equipment and laboratory activities could support those needs within available program resources.
+## Choosing equipment
 
-The project had to consider not only the technical capabilities of potential equipment, but also instructional usefulness, safety, maintainability, laboratory space, cost, and long-term value to the program.
+A robot is only part of a teaching lab. The controller, the programming software, the connections to other equipment, safety, floor space, support and cost all mattered. I wanted equipment that could be used for a lot of different labs, not just one.
 
-## Needs Assessment and Benchmarking
+## The course
 
-I evaluated the existing robotics curriculum and laboratory resources to identify opportunities for improvement.
+The labs tie the theory to a real robot. Students program it, configure it, test it, and troubleshoot what doesn't work.
 
-The process included reviewing instructional objectives, laboratory capabilities, available equipment, and the types of robotics and automation skills relevant to engineering technology students.
+## The lab
 
-Potential approaches and equipment were compared based on their ability to support both introductory robotics concepts and more advanced industrial automation applications.
+Setting it up meant planning where everything went, how students would get to it, and how it would be powered, controlled and maintained. Students would be working next to powered industrial equipment, so safety was part of both the layout and the labs.
 
-## Equipment Evaluation and Selection
+The update also fed into the program's review against the [ABET criteria](/standards/abet-etac/) for engineering technology programs.
 
-Robotics hardware and supporting equipment were evaluated as integrated laboratory systems rather than as individual purchases.
+## My role
 
-Considerations included robot capabilities, controllers, programming environment, available interfaces, integration with other automation equipment, safety requirements, instructional flexibility, physical laboratory constraints, supportability, and cost.
-
-The resulting equipment selections were intended to provide a platform that could support multiple laboratory activities and engineering concepts rather than a single narrowly defined exercise.
-
-## Curriculum Development
-
-The laboratory modernization was coordinated with development and revision of robotics instructional content.
-
-Laboratory activities were designed to connect robotics theory with hands-on programming, system configuration, troubleshooting, automation, and interaction with physical equipment.
-
-The objective was to give students experience working through the engineering process of understanding system behavior, developing a solution, implementing it on industrial hardware, testing the result, and troubleshooting unexpected behavior.
-
-## Laboratory Planning and Implementation
-
-Implementation required planning the physical and technical integration of robotics equipment into the laboratory environment.
-
-This included consideration of equipment placement, student access, electrical and control interfaces, supporting hardware, safe operation, maintenance, and the ability to reconfigure equipment for different instructional activities.
-
-The project therefore combined elements of robotics, industrial automation, laboratory development, engineering project management, and engineering education.
-
-## Safety
-
-Safety was incorporated into laboratory planning and instructional development because students would be working directly with powered industrial automation equipment.
-
-Laboratory activities and equipment configurations were developed with consideration for controlled operation, appropriate student interaction, equipment limitations, and safe instructional practices.
-
-## Program and Accreditation Context
-
-The modernization supported broader continuous-improvement efforts within the engineering technology program.
-
-Curriculum and laboratory resources were evaluated in the context of program learning objectives and [ABET Engineering Technology Accreditation Commission criteria](/standards/abet-etac/), helping connect investments in laboratory capability to measurable educational outcomes.
-
-## Engineering Responsibilities
-
-My responsibilities included needs assessment, technical benchmarking, curriculum development, equipment evaluation and selection, laboratory planning, implementation, safety considerations, budgeting and resource evaluation, and coordination with students, faculty, administration, vendors, and other stakeholders.
-
-The project required balancing technical capability with educational value, safety, cost, maintainability, and long-term program needs.
+Comparing and choosing equipment, course and lab development, planning the space, safety, budgeting, and working with students, faculty, administrators and vendors.

@@ -17,6 +17,8 @@ software:
   - git
   - github
 documentation: in-progress
+image: /assets/images/projects/impedance-bridge.svg
+image_alt: "Drawing of a textbook bridge measurement circuit"
 ---
 
-Long-form engineering reference project developing a practical circuit atlas for engineers and technical practitioners, supported by a structured library of reusable circuit schematics and engineering explanations.
+A handbook of practical circuits I'm writing. Each one has a schematic you can reuse and an explanation of how it works.

@@ -20,4 +20,4 @@ projects:
 
 Theoretical development of positioning and navigation with multiple sensors: basics of estimation theory, complementary filters, least-squares estimators, Kalman filters for navigation, and GPS/INS integration.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

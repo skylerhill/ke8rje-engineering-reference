@@ -1,0 +1,162 @@
+/*
+ * Photos that a page can show under its title. Add an entry here, then put
+ * its name in a page's front matter:
+ *
+ *     photo: orton-hall
+ *
+ * Only use photos we took, that we have permission to use, or whose license
+ * allows it. Always credit the photographer.
+ */
+
+module.exports = {
+    "orton-hall": {
+        "src": "/assets/images/photos/orton-hall.jpg",
+        "width": 1244,
+        "height": 610,
+        "alt": "Orton Hall, a stone building with a round tower and red tile roof, seen across the Oval with students on the grass",
+        "caption": "Orton Hall and the Oval at Ohio State.",
+        "credit": "Photo by Kevin Payravi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "cutler-hall": {
+        "src": "/assets/images/photos/cutler-hall.jpg",
+        "width": 940,
+        "height": 615,
+        "alt": "Cutler Hall, a brick building with a white clock tower, on a green lawn",
+        "caption": "Cutler Hall at Ohio University, in Athens, Ohio.",
+        "credit": "Photo by Orchysterium",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "mcmicken-hall": {
+        "src": "/assets/images/photos/mcmicken-hall.jpg",
+        "width": 1240,
+        "height": 730,
+        "alt": "McMicken Hall, a long brick building with a white steeple",
+        "caption": "McMicken Hall at the University of Cincinnati.",
+        "credit": "Photo by Antony-22",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "upham-hall": {
+        "src": "/assets/images/photos/upham-hall.jpg",
+        "width": 1144,
+        "height": 670,
+        "alt": "A stone archway through Upham Hall with a lantern on each side and a path beyond",
+        "caption": "Upham Hall at Miami University, in Oxford, Ohio.",
+        "credit": "Photo by Appletkaa1, public domain",
+        "license": "",
+        "licenseUrl": ""
+    },
+    "y-bridge": {
+        "src": "/assets/images/photos/y-bridge.jpg",
+        "width": 1244,
+        "height": 610,
+        "alt": "The white concrete Y-Bridge on stone piers over a wide river",
+        "caption": "The Y-Bridge in Zanesville, Ohio, home of Zane State College.",
+        "credit": "Photo by David Brossard",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "newark-courthouse": {
+        "src": "/assets/images/photos/newark-courthouse.jpg",
+        "width": 1240,
+        "height": 815,
+        "alt": "A stone courthouse with a gold clock tower on a town square",
+        "caption": "Downtown Newark, Ohio, home of Central Ohio Technical College.",
+        "credit": "Photo by w_lemay",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "plc": {
+        "src": "/assets/images/photos/plc.jpg",
+        "width": 1115,
+        "height": 590,
+        "alt": "A programmable logic controller with a row of input and output modules, wired inside a gray cabinet",
+        "caption": "A programmable logic controller, the kind of equipment used to run industrial machines.",
+        "credit": "Photo by Elmschrat",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "robot-placeholder": {
+        "src": "/assets/images/photos/robot-placeholder.jpg",
+        "width": 1192,
+        "height": 770,
+        "alt": "A small gray and blue robot arm on a lab bench with its control tablet",
+        "caption": "A robot arm in a teaching and research lab. This is not the Zane State lab.",
+        "credit": "Photo by Caio.st.oliveira",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "inertial-navigation": {
+        "src": "/assets/images/photos/inertial-navigation.jpg",
+        "width": 1242,
+        "height": 655,
+        "alt": "An open metal chassis holding six round dials, wiring and small motors",
+        "caption": "Inertial navigation controls from Project SPIRE, an early system from the 1950s.",
+        "credit": "Photo by Sanjay Acharya",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "gps-shipment": {
+        "src": "/assets/images/photos/gps-shipment.jpg",
+        "width": 1242,
+        "height": 690,
+        "alt": "A large white shipping container beside the open cargo door of a military transport jet at sunrise",
+        "caption": "A GPS III satellite shipment at Buckley Space Force Base.",
+        "credit": "U.S. Space Force photo by Staff Sgt. Amanda Flower",
+        "license": "",
+        "licenseUrl": ""
+    },
+    "launch-control-trainer": {
+        "src": "/assets/images/photos/launch-control-trainer.jpg",
+        "width": 1600,
+        "height": 747,
+        "alt": "A row of pale green electronics racks with thick cables overhead and a red operator chair in front of a console",
+        "caption": "A Minuteman missile procedures trainer at the National Museum of the U.S. Air Force in Dayton. My photo.",
+        "credit": "",
+        "license": "",
+        "licenseUrl": ""
+    },
+    "missile-gallery": {
+        "src": "/assets/images/photos/missile-gallery.jpg",
+        "width": 1203,
+        "height": 660,
+        "alt": "A Minuteman III missile with a green band, standing between other tall missiles in a dark museum gallery",
+        "caption": "A Minuteman III, with the green band, at the National Museum of the U.S. Air Force in Dayton. My photo.",
+        "credit": "",
+        "license": "",
+        "licenseUrl": ""
+    },
+    "yfq44-aircraft": {
+        "src": "/assets/images/photos/yfq44-aircraft.jpg",
+        "width": 1113,
+        "height": 404,
+        "alt": "A gray YFQ-44A uncrewed aircraft parked inside a test chamber under amber lights",
+        "caption": "YFQ-44A in a test chamber, 2025.",
+        "credit": "U.S. Air Force photo, cropped",
+        "license": "",
+        "licenseUrl": ""
+    },
+    "lcr": {
+        "src": "/assets/images/photos/lcr.jpg",
+        "width": 1113,
+        "height": 834,
+        "alt": "A bench power supply with two needle meters stacked on an LCR meter, test leads plugged into the front",
+        "caption": "An LCR meter and a bench power supply in a school lab.",
+        "credit": "Photo by djhughman",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "sensor-team": {
+        "src": "/assets/images/photos/sensor-team.jpg",
+        "width": 1600,
+        "height": 767,
+        "alt": "Josh Lentz, Benjamin Schott and Skyler Hill at a table working on small wireless sensor boards",
+        "caption": "Josh Lentz, Benjamin Schott and me (left to right), working on the sensor boards in March 2018.",
+        "credit": "",
+        "license": "",
+        "licenseUrl": ""
+    }
+};

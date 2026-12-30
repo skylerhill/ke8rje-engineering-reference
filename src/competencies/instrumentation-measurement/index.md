@@ -7,4 +7,4 @@ id: instrumentation-measurement
 entity: competency
 ---
 
-Selection, integration, and application of sensors, instrumentation, data-acquisition hardware, and measurement techniques.
+Selecting and applying sensors and instruments to get measurements that can be trusted.

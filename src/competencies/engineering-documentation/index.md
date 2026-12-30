@@ -7,4 +7,4 @@ id: engineering-documentation
 entity: competency
 ---
 
-Development and maintenance of technical drawings, specifications, procedures, reports, design records, and other controlled engineering information.
+Writing and maintaining the drawings, specifications, procedures and reports that engineering work depends on.

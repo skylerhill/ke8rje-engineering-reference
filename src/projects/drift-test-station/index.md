@@ -34,44 +34,39 @@ standards:
   - nfpa-79
 image: /assets/images/projects/drift-trace.svg
 image_alt: "Generic drawing of an instrument rack showing a slowly drifting signal"
+brief:
+  - label: Problem
+    text: "A highly sensitive test that commercial equipment alone could not support."
+  - label: What I did
+    text: "Designed custom power supply and control circuits and integrated them with commercial hardware."
+  - label: The hard part
+    text: "Keeping power, control and measurement stable enough that none of them affected the result."
 ---
 
-Modernization of a legacy electrical test station used for precision drift testing. The project replaced aging and obsolete electrical hardware while preserving the highly sensitive control, excitation, and measurement behavior required by the existing test process.
+A new electrical design for a precision drift test station. As the electrical engineer on the project, I designed custom power supply and control circuits for the functions that commercial equipment couldn't provide.
 
-## Engineering Challenge
+## Background
 
-The legacy station incorporated specialized circuitry and tightly controlled electrical signals that could not be replaced by simply selecting modern commercial equivalents. The behavior of the existing system first had to be understood at the circuit and system levels so that the replacement design could reproduce the required interfaces and operating characteristics.
+**The product:** a single-axis gyro from the Minuteman III guidance system. While the missile waits on alert, the gyro senses the Earth's rotation to help find true north. That gives the guidance system an accurate heading before launch. It also spins on a film of gas, so it can run continuously.
 
-The modernization therefore required reconstruction of the legacy design, development of replacement requirements, and integration of modern hardware with custom electrical circuitry where commercially available equipment could not directly provide the required behavior.
+**What was tested:** how much the gyro drifts. The Earth turns slowly, so even a small drift can throw off the heading. The station has to detect very small changes without adding any of its own.
 
-## Engineering Approach
+## The challenge
 
-Existing schematics, wiring, interfaces, operating sequences, and hardware were evaluated to establish the functional and electrical requirements of the test station.
+Drift testing is sensitive to small changes in excitation, control and measurement. Some of the original circuits had no commercial equivalent, so I first had to establish, at the circuit and system level, exactly what the test needed from them.
 
-The replacement architecture combined modern commercial components with purpose-designed electrical circuitry. Custom power-supply and control functions were developed where the application required electrical characteristics or control behavior that could not be adequately reproduced using standard equipment alone.
+## The design
 
-Particular attention was given to signal integrity, electrical stability, interface compatibility, and the interaction between power, control, instrumentation, and measurement functions because small deviations could affect the behavior of the overall test system.
+I used commercial hardware where it met the requirements and designed custom circuits where it didn't. The custom work covered power, control and the interfaces between them.
 
-## Electrical Design and Control
+Small deviations could affect the whole test, so signal integrity, stability and the interaction between power, control and measurement drove the design.
 
-Electrical design activities included analysis of legacy circuitry, development of replacement schematics, component selection, power and control design, interface definition, and evaluation of the resulting system behavior.
+## Requirements and design review
 
-The custom circuitry had to operate as part of the larger automated test system rather than as an isolated electronic assembly. Design decisions therefore considered both circuit-level performance and system-level interactions among the test station, instrumentation, control hardware, and equipment under test.
+I developed the requirements, traced them through the design, and planned how each one would be [verified](/competencies/verification-validation/). I also evaluated design alternatives and worked through the technical problems that crossed from one part of the system to another.
 
-## Integration and Troubleshooting
+The station had to be safe, maintainable and practical to support for a long time, so those counted in every choice along with performance.
 
-The modernized system was integrated and evaluated incrementally. Measurements were used to compare actual electrical behavior against expected performance and to identify discrepancies between the reconstructed legacy behavior and the replacement implementation.
+## My role
 
-Troubleshooting required circuit-level analysis as well as systems-level evaluation of power, control, measurement, grounding, interfaces, and test sequencing.
-
-## Verification and Validation
-
-[Verification and validation activities](/competencies/verification-validation/) demonstrated that the replacement system reproduced the required functions of the legacy station and satisfied the defined electrical and functional requirements.
-
-Testing included evaluation of power and control behavior, electrical interfaces, generated and measured signals, system operation, and repeatability. Engineering results and design documentation were maintained to support technical reviews and configuration-controlled implementation.
-
-## Engineering Responsibilities
-
-My responsibilities included legacy-system analysis, requirements development, electrical design, custom power and control circuitry, component evaluation and selection, interface definition, system integration, troubleshooting, verification and validation, and engineering documentation.
-
-The project required applying circuit-level electrical engineering within a broader systems-engineering effort, with particular emphasis on preserving the behavior of a sensitive legacy test system while replacing obsolete hardware with a maintainable modern design.
+System analysis, requirements, electrical design, custom power and control circuits, component selection, interface definition, troubleshooting, verification planning and engineering documentation.

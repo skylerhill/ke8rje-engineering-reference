@@ -7,4 +7,4 @@ id: mil-std-889
 entity: standard
 ---
 
-Department of Defense standard addressing the galvanic compatibility of dissimilar metals and other electrically conductive materials, used to control galvanic corrosion in design.
+How to keep dissimilar metals from corroding each other when they're used together.

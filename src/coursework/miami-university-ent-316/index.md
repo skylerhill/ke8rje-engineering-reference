@@ -17,4 +17,4 @@ competencies:
 
 Background, techniques, and case studies in project management for both small and large projects. Topics include Gantt charts, PERT charts, the project life cycle, budgeting, cost analysis, breakeven analysis, conflict resolution, organization tools, project planning, statistical process control, and other quality improvement tools, using Microsoft Project and Microsoft Excel.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

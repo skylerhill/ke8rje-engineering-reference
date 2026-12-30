@@ -15,4 +15,4 @@ credentials:
 
 College algebra: factoring, algebraic fractions, exponents, roots and radicals, quadratic equations, functions and graphs, and simultaneous linear equations.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

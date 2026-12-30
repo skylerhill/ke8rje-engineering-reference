@@ -7,4 +7,4 @@ id: troubleshooting-root-cause-analysis
 entity: competency
 ---
 
-Systematic isolation, diagnosis, and resolution of faults in electrical, electronic, software, instrumentation, and integrated engineering systems.
+Isolating a fault, finding out why it happened, and correcting the cause.

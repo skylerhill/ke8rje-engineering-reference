@@ -18,4 +18,4 @@ projects:
 
 Introduction to 3D visualization and CAD, the engineering design-build process, teamwork, project management, and written, oral, and visual communication.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

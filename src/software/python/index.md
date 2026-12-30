@@ -7,4 +7,4 @@ id: python
 entity: software
 ---
 
-General-purpose programming language used for engineering automation, data processing, scripting, analysis, tooling, and software development.
+Programming language used for automation, data processing and engineering tools.

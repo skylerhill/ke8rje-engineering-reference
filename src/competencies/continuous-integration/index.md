@@ -7,4 +7,4 @@ id: continuous-integration
 entity: competency
 ---
 
-Automated software build, test, validation, and integration workflows used to maintain code quality and reproducibility.
+Building and testing software automatically each time it changes.

@@ -14,4 +14,4 @@ study: ohio-state-university-non-degree-2013-2014
 
 Differential and integral calculus of one real variable.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

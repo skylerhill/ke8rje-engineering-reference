@@ -7,4 +7,4 @@ id: html
 entity: software
 ---
 
-Markup language used to structure web content and generated website pages.
+The language that gives web pages their structure.

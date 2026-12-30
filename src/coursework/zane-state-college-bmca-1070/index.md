@@ -15,4 +15,4 @@ credentials:
 
 Desktop publishing with Microsoft Publisher, creating documents in a variety of formats following principles of good design.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

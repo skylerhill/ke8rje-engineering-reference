@@ -17,4 +17,4 @@ competencies:
 
 Digital electronics: number systems, TTL and CMOS logic families and their electrical characteristics, Boolean algebra, DeMorgan's theorem, and Karnaugh mapping; flip-flops, counters, encoders and decoders, multiplexers, arithmetic circuits, shift registers, memory devices and decoding, D/A and A/D converters, and the basics of microprocessor and microcomputer architecture.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

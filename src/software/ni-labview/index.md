@@ -7,4 +7,4 @@ id: ni-labview
 entity: software
 ---
 
-Graphical engineering software environment for instrumentation, automated testing, data acquisition, measurement, and control applications.
+Graphical programming software for instrumentation, automated test and control.

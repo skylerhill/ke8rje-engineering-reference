@@ -14,14 +14,14 @@ bodyClass: page-home
 {% set school = ref.one(degree, "institution") if degree else null %}
 
 <section class="hero">
-    <img class="hero__photo" src="/assets/images/photos/yfq44.jpg" alt="A gray YFQ-44A uncrewed aircraft parked inside a test chamber under amber lights" width="1113" height="742" fetchpriority="high">
+    <img class="hero__photo" src="/assets/images/photos/yfq44-aircraft.jpg" alt="A gray YFQ-44A uncrewed aircraft parked inside a test chamber under amber lights" width="1113" height="404" fetchpriority="high">
     <div class="hero__text">
         <div class="wrap">
-            <h1>I work on the equipment that tests aircraft and guidance systems.</h1>
-            <p>Right now that means Fury, Anduril's uncrewed fighter, in Ashville, Ohio. Before that I spent three years rebuilding old test stations at Boeing, and eight years teaching at Zane State College.</p>
+            <h1>Once you know why something works, you can improve it with confidence.</h1>
+            <p>That's how I approach mission-critical hardware and the equipment that tests it. I'm a manufacturing test engineer on Fury, Anduril's uncrewed fighter. Before that, I designed test systems and led a project team at Boeing, and directed the engineering technology programs at Zane State College.</p>
         </div>
     </div>
-    <p class="caption">YFQ-44A in a test chamber, 2025. U.S. Air Force photo</p>
+    <p class="caption">YFQ-44A in a test chamber, 2025. U.S. Air Force photo, cropped</p>
 </section>
 
 <section class="facts" aria-label="At a glance">
@@ -61,10 +61,10 @@ bodyClass: page-home
                 <figcaption class="caption">A Minuteman III guidance system, on display at the Smithsonian. Photo by Tim Evanson, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="external license">CC BY-SA 2.0</a>, resized</figcaption>
             </figure>
             <div>
-                <p class="big">You can replace almost everything in an old test station. You can't change the answer it gives.</p>
-                <p>Boeing's site in Heath, Ohio repairs guidance systems, the Minuteman III's among them. I was a systems engineer and project lead there, with a team of three engineers and two technicians, replacing the electronics inside aging test stations.</p>
-                <p>A new station has to measure the way the old one did, and the paperwork for the old one was often incomplete. So a lot of the job was tracing wires, reading old schematics, and measuring the real hardware to find out how it behaved.</p>
-                <p>One job came with legacy FORTRAN. Instead of rewriting all of it, we redesigned the hardware interfaces, isolated the obsolete logic, and proved the rest still worked.</p>
+                <p class="big">I designed electrical test systems for guidance hardware and led a project team.</p>
+                <p>Boeing's site in Heath, Ohio repairs guidance systems, the Minuteman III's among them. I was a systems engineer and project lead there, leading teams of engineers and technicians and developing the electrical systems that test that kind of hardware.</p>
+                <p>I wrote requirements, designed circuits, and wrote the test and verification plans and the hazard analyses. I also presented the work at design reviews, from preliminary design through test readiness.</p>
+                <p>On one project, we avoided a full rewrite of legacy FORTRAN by redesigning the hardware interfaces, isolating the obsolete logic, and qualifying the rest through targeted testing.</p>
             </div>
         </div>
     </div>
@@ -72,11 +72,11 @@ bodyClass: page-home
 
 <section class="band">
     <div class="wrap">
-        <p class="big">Balancing a gyro used to take 20 minutes. Now it takes about 10 seconds.</p>
-        {{ compare({ before: "Old station", before_value: "20 min", after: "New station", after_value: "10 s", share: "0.83%" }) }}
+        <p class="big">One gyro balancing measurement used to take 20 minutes. It now takes about 10 seconds.</p>
+        {{ compare({ before: "Original system", before_value: "20 min", after: "New system", after_value: "10 s", share: "0.83%" }) }}
         <div class="band__text">
-            <p>The bars are to scale. The old station did its measuring with analog circuits. I replaced that with digital data acquisition and kept the 400 Hz power, the speed feedback and the DC braking.</p>
-            <p><a href="/projects/gyro-balancer-test-station/">How the gyro balancer rebuild went</a></p>
+            <p>The bars are to scale. A digital measurement and control system replaced the original analog one. As the electrical expert on the project, I selected hardware and redesigned the electrical interfaces, keeping the 400 Hz power, speed feedback and DC braking that the test depends on.</p>
+            <p><a href="/projects/gyro-balancer-test-station/">More about the gyro balancer</a></p>
         </div>
     </div>
 </section>
@@ -91,9 +91,9 @@ bodyClass: page-home
             <div>
                 <h2 class="visually-hidden">More test stations</h2>
                 <h3><a href="/projects/impedance-test-station/">Impedance test station</a></h3>
-                <p>Most of this one came down to a single signal-conditioning assembly. I worked through the original at the schematic level, redesigned it, and dealt with the things that throw off a precision voltage: loading, grounding, noise.</p>
+                <p>I led this project and designed the station's precision signal-conditioning assembly, controlling the loading, grounding and noise that would have limited its accuracy.</p>
                 <h3><a href="/projects/drift-test-station/">Drift test station</a></h3>
-                <p>Off-the-shelf equipment couldn't produce everything this station needs. I designed the power supply and control circuits and fit them in around commercial hardware.</p>
+                <p>Commercial equipment couldn't meet every requirement for this very sensitive test. As the project's electrical engineer, I designed custom power supply and control circuits and integrated them with commercial hardware.</p>
             </div>
         </div>
     </div>
@@ -108,8 +108,8 @@ bodyClass: page-home
                 <figcaption class="caption">Josh Lentz, Benjamin Schott and me, working on LoRa sensor boards at Miami, March 2018</figcaption>
             </figure>
             <div>
-                <p class="big">I taught circuits, motors, PLCs and robotics, then ran the program.</p>
-                <p>I started as an adjunct in 2015, went full time in 2019, and became program director in 2022. I also <a href="/projects/robotics-course-laboratory-overhaul/">rebuilt the robotics course and its lab</a>, so students could program, test and troubleshoot on industrial hardware.</p>
+                <p class="big">If you can't explain how something works, you probably don't understand it as well as you think you do.</p>
+                <p>I taught circuits, motors, PLCs and robotics. I started as an adjunct in 2015, went full time in 2019, and became program director in 2022. I also <a href="/projects/robotics-course-laboratory-overhaul/">modernized the robotics course and its lab</a>, so students could program, test and troubleshoot on industrial hardware.</p>
                 <p>While finishing my bachelor's at Miami, I worked on <a href="/projects/industrial-iot-monitoring-system/">wireless sensors for factory equipment</a>. That became a paper at IEEE IECON 2018.</p>
             </div>
         </div>
@@ -118,55 +118,51 @@ bodyClass: page-home
 
 <section class="block">
     <div class="wrap">
-        <div class="block__label"><h2>Off the clock</h2></div>
-        <div class="snapshots">
-            <article>
-                <img src="/assets/images/photos/johnny-5.jpg" alt="A man pointing at a nearly life-size Johnny 5 robot with tank tracks, camera eyes and exposed wiring" width="960" height="1200" loading="lazy">
-                <div>
-                    <h3>Johnny 5</h3>
-                    <p>My friend John Saunders built a working Johnny 5, the robot from <em>Short Circuit</em>. Electrical noise was interfering with the controls, and I helped him troubleshoot it. The fix was ferrite beads, flyback diodes on the relays, and more cable shielding.</p>
-                    <p><a href="https://saundersmachineworks.com/blogs/nyc-cnc/j5" rel="external">John's page about the build</a></p>
-                </div>
-            </article>
-            <article>
-                <img src="/assets/images/photos/crater.jpg" alt="A man in a blue hard hat, ear protection and safety glasses crouching at the bottom of a deep dirt crater" width="960" height="1200" loading="lazy">
-                <div>
-                    <h3>A very big hole</h3>
-                    <p>In June 2026 I took a two-day high explosives class, taught by a certified blaster in Pennsylvania. This hole is from the class.</p>
-                </div>
-            </article>
+        <div class="belief">
+            <p class="big">I don't think the best engineering is the flashiest engineering.</p>
+            <p>More often, it's the solution that quietly does its job for years without anyone thinking about it. Reliable, maintainable systems don't always get the most attention, but they're the ones people trust.</p>
+        </div>
+    </div>
+</section>
+
+<section class="block">
+    <div class="wrap">
+        <div class="block__label"><h2>Personal projects</h2></div>
+        <div class="snapshots snapshots--three">
             <article>
                 <img src="/assets/images/photos/drone-crop.jpg" alt="A small carbon fiber quadcopter with pink and blue propellers sitting on a kitchen scale" width="960" height="1200" loading="lazy">
                 <div>
-                    <h3><a href="/projects/lightweight-fpv-drone/">An ultralight drone</a></h3>
-                    <p>A 6-inch FPV drone built for long flights. I modified an open-source frame, had it cut in carbon fiber, and got it to 226 grams before the battery.</p>
+                    <h3><a href="/projects/lightweight-fpv-drone/">Ultralight FPV drone</a></h3>
+                    <p>A 6-inch FPV drone built for long flights. I modified an open-source frame, had it cut in carbon fiber, and got it to 226 grams without the battery.</p>
                 </div>
             </article>
             <article>
                 <img src="/assets/images/photos/fan-controller.jpg" alt="A palm-sized green circuit board with a control knob, held in a hand" width="960" height="1200" loading="lazy">
                 <div>
-                    <h3><a href="/projects/pwm-fan-controller/">A fan controller</a></h3>
-                    <p>My own circuit board, made to cool an indoor greenhouse. It runs two PC fans from one power brick. The converter I picked was cheap and noisy, so there's a version 2 in my head.</p>
+                    <h3><a href="/projects/pwm-fan-controller/">PWM fan controller</a></h3>
+                    <p>A circuit board I designed to cool an indoor greenhouse. It runs two PC fans from one power supply and sets their speed with a PWM signal.</p>
+                </div>
+            </article>
+            <article>
+                <img src="/assets/images/photos/stand-closed-crop.jpg" alt="3D model of a black aquarium stand with two smoked acrylic doors and an empty glass tank on top" width="960" height="1200" loading="lazy">
+                <div>
+                    <h3><a href="/projects/custom-aquarium-stand-sump-system/">Aquarium stand and sump</a></h3>
+                    <p>A furniture-style stand for a two-tank freshwater system. Filtering and maintenance happen in the lower tank, so the fish are left alone. This is the 3D model; I'm building it now.</p>
                 </div>
             </article>
         </div>
-        <ul class="asides">
-            <li><h3>Ham radio</h3><p>KE8RJE is my call sign. I got licensed to fly FPV drones legally, and stayed for the listening: shortwave, long-distance stations, and SDRs around the world that let me hear far past Ohio.</p></li>
-            <li><h3><a href="/projects/custom-aquarium-stand-sump-system/">An aquarium stand</a></h3><p>A furniture-style stand for a freshwater setup: a 40-gallon long for the fish, and a 40-gallon breeder below as the sump. The filtering and maintenance happen down there, so the fish get left alone.</p></li>
-            <li><h3><a href="/projects/trading-card-cataloging-recognition-system/">A trading card sorter</a></h3><p>Software that identifies trading cards from photos and catalogs them.</p></li>
-            <li><h3><a href="/projects/modular-circuit-handbook/">A circuit handbook</a></h3><p>A reference book in progress: reusable circuits, with schematics and explanations.</p></li>
+        <ul class="asides asides--two">
+            <li><h3><a href="/projects/modular-circuit-handbook/">Modular Circuit Handbook</a></h3><p>A reference book in progress, with reusable circuits, schematics and explanations.</p></li>
+            <li><h3><a href="/projects/trading-card-cataloging-recognition-system/">Trading card recognition</a></h3><p>Software that identifies trading cards from photos and catalogs them.</p></li>
         </ul>
-        <figure class="postcard">
-            <img src="/assets/images/photos/et-highway.jpg" alt="Skyler Hill standing under the sticker-covered Extraterrestrial Highway sign, pointing up, with desert mountains behind" width="1600" height="863" loading="lazy">
-            <figcaption class="caption">The Extraterrestrial Highway in Nevada, on my way to visit Area 51</figcaption>
-        </figure>
+        <p class="link-row"><a href="/off-the-clock/">Off the clock: ham radio, Johnny 5 and a high explosives class</a></p>
     </div>
 </section>
 
 <section class="block">
     <div class="wrap">
         <div class="block__label"><h2>Everything else</h2></div>
-        <p class="block__intro">There are {{ ref.count("projects") }} projects, {{ ref.count("coursework") }} courses and {{ ref.count("competencies") }} skills on this site, all linked to each other. If you want to check something, it's in here.</p>
+        <p class="block__intro">There are {{ ref.count("projects") }} projects, {{ ref.count("coursework") }} courses and {{ ref.count("competencies") }} skills on this site, all linked to each other. Each project page covers the problem, the design and my role.</p>
         <p class="link-row">
             <a href="/projects/">All projects</a>
             <a href="/employers/">Experience</a>

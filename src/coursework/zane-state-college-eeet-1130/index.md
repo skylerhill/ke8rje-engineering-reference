@@ -17,4 +17,4 @@ competencies:
 
 Theory and operation of common semiconductor devices, including rectifier and zener diodes, SCRs, UJTs, triacs, diacs, bipolar transistors, JFETs, MOSFETs, op-amps, optoelectronic devices and optoisolators, single-phase, three-phase, and pulse-width-modulated power supplies, integrated circuit amplifiers, and solid-state relays.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

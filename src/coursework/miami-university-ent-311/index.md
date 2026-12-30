@@ -17,4 +17,4 @@ competencies:
 
 Introduction to data acquisition and control with a graphical user interface (GUI). Topics include parallel, serial, and network access. Data transfer technology such as Object Linking and Embedding and Dynamic Data Exchange is also covered.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

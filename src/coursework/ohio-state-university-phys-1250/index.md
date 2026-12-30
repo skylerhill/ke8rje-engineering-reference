@@ -14,4 +14,4 @@ study: ohio-state-university-non-degree-2013-2014
 
 Calculus-based introduction to classical physics: Newton's laws, work and energy, fluids, and thermodynamics, for students in the physical sciences, mathematics, and engineering.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

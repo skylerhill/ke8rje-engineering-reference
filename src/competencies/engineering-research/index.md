@@ -7,4 +7,4 @@ id: engineering-research
 entity: competency
 ---
 
-Structured investigation, experimentation, analysis, documentation, and communication of engineering research questions and results.
+Asking an engineering question, testing it by experiment, and publishing or documenting what the results show.

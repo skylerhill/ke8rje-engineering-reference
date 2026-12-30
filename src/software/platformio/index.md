@@ -7,4 +7,4 @@ id: platformio
 entity: software
 ---
 
-Embedded software development ecosystem used for project configuration, compilation, dependency management, testing, and embedded development workflows.
+Tools for building, testing and managing embedded software.

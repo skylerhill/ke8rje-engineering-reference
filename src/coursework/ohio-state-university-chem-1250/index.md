@@ -14,4 +14,4 @@ study: ohio-state-university-non-degree-2013-2014
 
 First chemistry course for engineering majors, covering dimensional analysis, atomic and molecular structure, the mole, stoichiometry, chemical reactions, states of matter, solutions, kinetics, equilibrium, acids and bases, thermodynamics, and electrochemistry.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

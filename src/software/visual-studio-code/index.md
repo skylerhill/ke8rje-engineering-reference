@@ -7,4 +7,4 @@ id: visual-studio-code
 entity: software
 ---
 
-Source-code editor used for software development, scripting, version-control workflows, documentation, and web development.
+Code editor used for software, scripts and documentation.

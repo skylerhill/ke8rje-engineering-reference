@@ -9,26 +9,19 @@ location: "Zanesville, Ohio"
 start: 2015-06
 end: 2019-08
 employer: zane-state-college
+photo: lcr
 ---
 
-Served as adjunct faculty in Electrical and Electronic Engineering Technology, providing classroom and laboratory instruction in applied electrical and engineering technology subjects.
+I taught electrical and electronics courses and labs part time, with a focus on how the theory shows up in real equipment.
 
-## Classroom Instruction
+## In the classroom
 
-I taught engineering technology coursework with an emphasis on connecting electrical theory to practical engineering applications.
+I covered electrical and electronics basics, [circuit analysis](/competencies/circuit-analysis/), measurement, troubleshooting, and how electrical and electromechanical systems work.
 
-Instruction included electrical and electronic concepts, [circuit analysis](/competencies/circuit-analysis/), measurement, troubleshooting, and the operation of electrical and electromechanical systems.
+## In the lab
 
-## Laboratory Instruction
+I guided students through building circuits, using test equipment safely, taking measurements, and explaining the differences between calculated and measured results. I also gave individual help to students who needed it.
 
-A significant portion of the role involved hands-on laboratory instruction.
+## What came next
 
-I guided students through laboratory exercises involving electrical measurements, instrumentation, circuit construction, equipment operation, troubleshooting, and interpretation of experimental results.
-
-Laboratory instruction emphasized safe work practices, systematic troubleshooting, proper use of test equipment, and understanding the relationship between theoretical calculations and measured system behavior.
-
-## Student Support
-
-I worked directly with students to develop practical problem-solving skills and reinforce fundamental engineering concepts through demonstrations, laboratory exercises, and individual technical assistance.
-
-The adjunct role established the foundation for my later [full-time faculty responsibilities](/positions/zane-state-college-instructor/) at Zane State College, where my work expanded into broader curriculum development, laboratory modernization, program leadership, and accreditation activities.
+This led to my [full-time teaching job](/positions/zane-state-college-instructor/) at Zane State.

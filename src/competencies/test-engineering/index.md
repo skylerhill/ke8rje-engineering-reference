@@ -7,4 +7,4 @@ id: test-engineering
 entity: competency
 ---
 
-Development and application of test systems, test methods, procedures, instrumentation, fixtures, and analysis used to evaluate engineering hardware and systems.
+Developing the systems, methods and procedures that show whether hardware performs as it should.

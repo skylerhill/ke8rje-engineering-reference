@@ -15,4 +15,4 @@ credentials:
 
 Orientation to the role of the college student: campus resources and policies, time management, problem solving, academic planning, and career exploration.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

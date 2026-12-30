@@ -7,4 +7,4 @@ id: autocad
 entity: software
 ---
 
-Computer-aided drafting and design software used for technical drawings, layouts, documentation, and engineering design work.
+Drafting software for technical drawings and layouts.

@@ -9,6 +9,7 @@ institution: university-of-cincinnati
 study_type: Non-Degree
 start: 2018-08
 end: 2018-12
+photo: mcmicken-hall
 ---
 
-Non-matriculating enrollment at the University of Cincinnati during Fall 2018 to complete Ordinary Differential Equations.
+I took Ordinary Differential Equations at the University of Cincinnati in fall 2018.

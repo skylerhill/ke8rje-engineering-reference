@@ -19,4 +19,4 @@ software:
 
 An introduction to computer-aided drafting and design using AutoCAD for two-dimensional drawing: display control, entity construction and editing, layers, text, basic dimensioning, plotting, orthographic projection, and drawing set-up and layout.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

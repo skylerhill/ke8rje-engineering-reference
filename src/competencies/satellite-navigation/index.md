@@ -7,4 +7,4 @@ id: satellite-navigation
 entity: competency
 ---
 
-Analysis and application of satellite-based positioning, navigation, and timing systems.
+Determining position and time from satellite signals such as GPS.

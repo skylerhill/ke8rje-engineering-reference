@@ -7,4 +7,4 @@ id: integrated-navigation
 entity: competency
 ---
 
-Integration of multiple navigation and sensor sources to improve positioning, navigation, and state-estimation performance.
+Combining several navigation sources, such as GPS and inertial sensors, for a better answer than any one gives alone.

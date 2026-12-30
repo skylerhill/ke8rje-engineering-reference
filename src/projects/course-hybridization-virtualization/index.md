@@ -10,50 +10,36 @@ competencies:
   - engineering-education
   - curriculum-development
   - laboratory-development
+brief:
+  - label: Problem
+    text: "Engineering technology is learned in a lab, and students had less access to one."
+  - label: What I did
+    text: "Worked out what each lab was meant to teach, then rebuilt it to fit."
+  - label: What stayed
+    text: "Hands-on work, wherever a screen could not replace it."
+photo: lcr
 ---
 
-Restructuring of engineering technology coursework and laboratory activities for hybrid and virtual delivery while preserving technical learning objectives, practical engineering experience, and meaningful student interaction with laboratory concepts.
+A redesign of engineering technology courses at Zane State for hybrid and online teaching. I restructured lectures and labs around the skills each one was meant to teach, and kept the hands-on work that students needed.
 
-## Engineering Education Challenge
+## Why it was hard
 
-Engineering technology courses depend heavily on hands-on experimentation, instrumentation, troubleshooting, and interaction with physical equipment.
+A lecture moves online fairly easily. A lab doesn't, because students learn by taking measurements, running equipment and troubleshooting circuits.
 
-Transitioning these courses to hybrid and virtual formats therefore presented a different challenge than converting primarily lecture-based coursework. The objective was not simply to move instructional material online, but to determine how the underlying engineering learning objectives could still be achieved when students had reduced or modified access to traditional laboratory environments.
+## What each lab was for
 
-## Course Analysis
+I went through the lectures, labs, assignments and tests, and asked what skill each one was supposed to teach. Some could move online as they were. Others had to be redesigned.
 
-The effort began by evaluating course content and laboratory activities in terms of the technical skills and learning outcomes each activity was intended to develop.
+## The new version
 
-Lecture material, demonstrations, laboratory exercises, assignments, and assessments were reviewed to determine which elements could transition directly to alternative delivery formats and which required redesign.
+Students worked through the theory first, so time in the lab went to the things that needed a lab. Where access was limited, they worked from demonstrations, guided experiments and real measurements to interpret.
 
-Particular attention was given to laboratory activities involving measurement, circuit behavior, equipment operation, troubleshooting, and interpretation of experimental results.
+Skills that couldn't be taught well on a screen stayed hands-on. The goal was to keep the technical depth, not to cut the labs that were hardest to move.
 
-## Curriculum Restructuring
+## Checking that it worked
 
-Course material was reorganized to support a combination of synchronous, asynchronous, hybrid, and virtual learning activities while maintaining continuity between engineering theory and application.
+I looked at student work, test results and lab performance, then adjusted the parts that weren't getting through.
 
-Instructional content was adapted so that students could develop the analytical understanding needed before applying those concepts during available laboratory activities.
+## My role
 
-The restructuring emphasized preservation of technical depth rather than simply reducing laboratory-intensive material because it was more difficult to deliver remotely.
-
-## Laboratory Virtualization
-
-Laboratory activities were evaluated individually to determine how their educational objectives could be preserved under alternative delivery constraints.
-
-Where traditional laboratory interaction was limited, activities were restructured around engineering analysis, interpretation of measurements and system behavior, demonstrations, guided experimentation, and other methods appropriate to the technical objective.
-
-Hands-on laboratory experiences were retained where they were necessary to develop skills that could not be adequately reproduced through virtual instruction alone.
-
-## Assessment and Iteration
-
-The effectiveness of revised instructional approaches was evaluated through student work, assessments, laboratory performance, and interaction with course material.
-
-Course organization and activities were adjusted as necessary to improve clarity, technical effectiveness, and alignment with the original learning objectives.
-
-This iterative process treated course redesign similarly to an engineering problem: establish requirements, develop an implementation, evaluate its performance, identify deficiencies, and refine the solution.
-
-## Engineering Responsibilities
-
-My responsibilities included analysis of existing course and laboratory requirements, curriculum restructuring, development and adaptation of instructional material, redesign of laboratory activities, development of alternative instructional approaches, student support, and evaluation of the resulting course delivery.
-
-The project demonstrated the importance of separating the **learning objective** from the traditional method used to achieve it, allowing engineering technology education to adapt to significant delivery constraints without abandoning the practical and analytical skills the coursework was intended to develop.
+Reviewing the existing courses and labs, reorganizing them, writing and adapting material, redesigning labs, helping students, and checking the results.

@@ -14,4 +14,4 @@ study: zane-state-college-non-degree-2020
 
 Application of thermodynamics, fluid mechanics, and mechanical systems to wind turbine engineering, emphasizing horizontal-axis turbines: energy conversion, aerodynamics, component performance and design, the wind resource, installation, and wind farm operation.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

@@ -18,7 +18,7 @@ brief:
     text: The voltage converter. It was cheap, and it was noisy.
 ---
 
-A small circuit board that runs two PC fans from a single power brick and sets their speed with a knob. I made it in August 2020 for my indoor greenhouse.
+A small circuit board I designed to run two PC fans from a single power brick, with adjustable speed. I made it in August 2020 for my indoor greenhouse.
 
 <figure><img src="/assets/images/photos/fan-controller.jpg" alt="A palm-sized green circuit board held in a hand, with a power jack, a converter module, a timer chip, a control knob and spots for two fan connectors" width="960" height="1200" loading="lazy"><figcaption class="caption">Version 1, August 2020. The two fan connectors weren't on yet.</figcaption></figure>
 

@@ -7,4 +7,4 @@ id: enovia
 entity: software
 ---
 
-Product lifecycle and configuration-management environment used for engineering data, product structures, controlled information, and collaborative engineering workflows.
+Software for controlling product data, revisions and engineering changes.

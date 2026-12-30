@@ -7,4 +7,4 @@ id: technical-leadership
 entity: competency
 ---
 
-Technical coordination, mentoring, design review, engineering decision support, and leadership of multidisciplinary technical activities.
+Leading technical teams: setting direction, reviewing designs, mentoring engineers and making decisions.

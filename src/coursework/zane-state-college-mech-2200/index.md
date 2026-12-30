@@ -15,4 +15,4 @@ credentials:
 
 Analysis of forces acting on rigid bodies at rest, focusing on determining the internal forces produced in members of structures in equilibrium by externally applied loads.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

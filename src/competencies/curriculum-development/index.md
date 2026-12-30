@@ -7,4 +7,4 @@ id: curriculum-development
 entity: competency
 ---
 
-Design, assessment, revision, and implementation of technical curricula, courses, laboratories, and learning outcomes.
+Designing courses, labs and assessments, then improving them based on results.

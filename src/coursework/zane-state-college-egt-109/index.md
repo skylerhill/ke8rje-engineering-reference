@@ -15,4 +15,4 @@ credentials:
 
 Use of computer hardware and software as tools for solving engineering and scientific problems, including word processing, spreadsheets, and databases.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

@@ -19,4 +19,4 @@ competencies:
 
 Overview of the requirements for the design of servomechanisms, including stability, transfer functions, loop dynamics, and digital signal processing. Covers digital and analog signal conditioning, transducers, and controllers.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

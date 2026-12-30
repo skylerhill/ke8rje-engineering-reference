@@ -101,6 +101,8 @@ validation, and verification pick it up without template changes.
 
 ## Authoring workflow
 
+Follow `WRITING.md` for tone and page structure.
+
 - **Interactive:** `npm run add` creates a new entity with valid IDs and
   relationships.
 - **Bulk import:** `npm run import` generates entities from

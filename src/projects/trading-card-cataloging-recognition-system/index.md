@@ -21,4 +21,4 @@ planned_topics:
   - application architecture
 ---
 
-Personal computer-vision and software-engineering project for automating the identification, classification, and cataloging of trading cards from images.
+Software that identifies trading cards from photos, classifies them and keeps a catalog. It's a personal project.

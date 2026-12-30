@@ -14,4 +14,4 @@ study: ohio-university-non-degree-2014
 
 Cross-cultural perspectives in world history since 1750, focusing on themes such as nationalism, modernization, and westernization in order to understand global and cultural interaction in the modern era.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

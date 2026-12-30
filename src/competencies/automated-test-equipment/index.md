@@ -7,4 +7,4 @@ id: automated-test-equipment
 entity: competency
 ---
 
-Engineering of automated systems that stimulate, measure, control, and evaluate electrical or electromechanical equipment.
+Designing systems that power, control and measure a piece of equipment to determine whether it works correctly.

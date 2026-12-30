@@ -7,4 +7,4 @@ id: c
 entity: software
 ---
 
-General-purpose programming language commonly used for embedded systems, low-level software, instrumentation, and engineering applications.
+Programming language used mostly for embedded systems and other code close to the hardware.

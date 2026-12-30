@@ -15,4 +15,4 @@ credentials:
 
 Workplace writing: technical description, layout and design, reports, summaries, graphics, memos, and letters, along with data analysis and synthesis, oral and small-group communication, and a professional writing portfolio.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

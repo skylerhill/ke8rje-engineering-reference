@@ -7,4 +7,4 @@ id: robotics
 entity: competency
 ---
 
-Engineering and application of robotic systems including motion, control, programming, integration, tooling, and industrial automation.
+Programming, integrating and applying robots, including motion, control and tooling.

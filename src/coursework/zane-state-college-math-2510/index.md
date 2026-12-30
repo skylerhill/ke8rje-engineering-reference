@@ -15,4 +15,4 @@ credentials:
 
 First course in single-variable calculus: functions and graphing, limits and continuity, derivatives and their applications, integrals and their applications, and integration by substitution, including trigonometric, inverse trigonometric, and transcendental functions.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

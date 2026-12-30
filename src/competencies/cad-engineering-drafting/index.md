@@ -7,4 +7,4 @@ id: cad-engineering-drafting
 entity: competency
 ---
 
-Creation and interpretation of engineering drawings, models, layouts, schematics, and technical design documentation using computer-aided design tools.
+Creating and reading engineering drawings, 3D models, layouts and schematics.

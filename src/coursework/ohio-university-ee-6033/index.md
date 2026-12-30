@@ -22,4 +22,4 @@ projects:
 
 Principles of operation of inertial navigation systems: rigid body kinematics, observation equations, attitude update, earth rate and transport rate, position and velocity updates, initialization, orientation, sensor technology, error sources and propagation, Schuler period, and vertical instability, with heavy emphasis on simulation in MATLAB.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

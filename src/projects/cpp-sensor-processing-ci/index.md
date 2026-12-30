@@ -27,6 +27,9 @@ planned_topics:
   - build artifacts
   - failure-recovery testing
 ---
-Personal software engineering project focused on a C++ sensor-processing application and a disciplined continuous-integration workflow.
 
-The current implementation uses C++17 with automated PlatformIO builds, Unity unit tests, and merge-request gating in GitLab CI/CD, along with pinned tool versions, dependency caching, retained build artifacts, and deliberate failure-and-recovery testing of the pipeline.
+A C++ application that processes sensor data, developed with automated builds and tests on every change.
+
+It's written in C++17. Every change is built with PlatformIO and run through unit tests in GitLab, and a change that fails can't be merged. The tool versions are pinned so a build works the same way each time.
+
+I also introduced failures on purpose, to confirm that the pipeline catches them and recovers.

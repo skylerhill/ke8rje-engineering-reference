@@ -7,4 +7,4 @@ id: git
 entity: software
 ---
 
-Distributed version-control system used to manage source code, engineering documentation, configuration history, and collaborative development.
+Version control for source code and documents.

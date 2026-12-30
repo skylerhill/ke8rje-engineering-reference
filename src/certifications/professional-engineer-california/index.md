@@ -15,4 +15,6 @@ competencies:
   - electrical-engineering
 ---
 
-Licensed Professional Engineer in the State of California in the Electrical Engineer discipline, License No. 26624, as of November 7, 2026, granted by comity on the basis of my Texas license and the NCEES PE Electrical and Computer: Power examination. The license can be confirmed through the [California Department of Consumer Affairs license search](https://search.dca.ca.gov/).
+I'm a licensed Professional Engineer in California, in the Electrical Engineer discipline. My license number is 26624, issued November 7, 2026.
+
+California granted it by comity, based on my [Texas license](/certifications/professional-engineer-texas/) and the NCEES PE Electrical and Computer: Power exam. You can look it up in the [California license search](https://search.dca.ca.gov/).

@@ -16,4 +16,4 @@ software:
 
 Engineering problem solving using computational tools such as Excel and MATLAB, hands-on experimentation, modeling, teamwork, and written, oral, and visual communication.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

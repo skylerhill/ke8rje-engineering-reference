@@ -7,4 +7,4 @@ id: mil-std-130
 entity: standard
 ---
 
-Department of Defense standard specifying identification marking requirements for U.S. military property, including part marking, nameplates, and unique item identification.
+How U.S. military property is marked and identified, including part markings, nameplates and unique IDs.

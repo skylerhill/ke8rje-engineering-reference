@@ -7,4 +7,4 @@ id: embedded-systems
 entity: competency
 ---
 
-Development and integration of microcontroller-based hardware and software for sensing, control, communications, and real-time engineering applications.
+Developing the hardware and software for microcontrollers that sense, control and communicate in real time.

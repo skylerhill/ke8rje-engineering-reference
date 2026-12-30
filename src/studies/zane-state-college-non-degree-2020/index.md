@@ -9,6 +9,7 @@ institution: zane-state-college
 study_type: Non-Degree
 start: 2020-08
 end: 2020-12
+photo: y-bridge
 ---
 
-Supplemental coursework at Zane State College during Fall 2020 in renewable energy: photovoltaic energy systems and wind power systems.
+I took two renewable energy courses at Zane State in fall 2020: solar power and wind power.

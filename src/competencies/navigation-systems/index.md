@@ -7,4 +7,4 @@ id: navigation-systems
 entity: competency
 ---
 
-Engineering of positioning and navigation systems using satellite, inertial, electronic, and integrated navigation techniques.
+Engineering systems that determine position using satellites, inertial sensors and radio.

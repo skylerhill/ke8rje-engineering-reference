@@ -7,4 +7,4 @@ id: engineering-education
 entity: competency
 ---
 
-Development and delivery of engineering and engineering-technology instruction, laboratories, assessments, and hands-on technical learning experiences.
+Teaching engineering and engineering technology in the classroom and the lab.

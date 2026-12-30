@@ -14,4 +14,4 @@ study: zane-state-college-non-degree-2017
 
 Introductory materials science covering metals, polymers, and ceramics, with laboratory projects on material properties.
 
-*Description adapted from the institution's course catalog at the time of study.*
+*Adapted from the school's course catalog at the time.*

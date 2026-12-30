@@ -7,4 +7,4 @@ id: inertial-navigation
 entity: competency
 ---
 
-Analysis and application of inertial sensors, inertial navigation systems, error behavior, and navigation-state estimation.
+Tracking position and orientation with accelerometers and gyros, and managing the errors that build up over time.
