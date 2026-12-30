@@ -13,6 +13,9 @@ credentials:
   - ohio-university-ms-electrical-engineering
 competencies:
   - embedded-systems
+projects:
+  - can-bus-message-timing
+  - redundant-computer-reliability
 ---
 
 Embedded systems defined through requirements; embedded processors including microcontrollers, low-power microprocessors, digital signal processors, and FPGAs; distributed embedded systems; timing, real-time operation, and real-time operating systems; fault tolerance; communication protocols including Controller Area Network (CAN), Time-Triggered Protocol (TTP), and wireless sensor networks; mixed-signal interfaces; and design methodologies and tools.

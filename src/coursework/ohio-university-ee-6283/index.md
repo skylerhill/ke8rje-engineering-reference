@@ -13,6 +13,8 @@ credentials:
   - ohio-university-ms-electrical-engineering
 competencies:
   - controls-engineering
+projects:
+  - fighter-pitch-control
 ---
 
 State-space methods for control system analysis and design: state equations and their solution, the matrix exponential, relations to transfer functions, controllability and observability, stability, state feedback, state estimation, servomechanisms, and an introduction to optimal control.

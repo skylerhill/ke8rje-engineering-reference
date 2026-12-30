@@ -11,6 +11,8 @@ credits: "3"
 term: Spring 2021
 credentials:
   - ohio-university-ms-electrical-engineering
+projects:
+  - two-element-antenna-pattern
 ---
 
 Introduction to radiating systems, including descriptive parameters, radiation integrals, current distributions and their effect on antenna patterns, and antenna arrays, along with waveguiding systems at microwave and optical frequencies.

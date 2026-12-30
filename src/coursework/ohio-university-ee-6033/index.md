@@ -18,6 +18,7 @@ software:
   - matlab
 projects:
   - navigation-gps-ins-engineering
+  - inertial-navigation-drift
 ---
 
 Principles of operation of inertial navigation systems: rigid body kinematics, observation equations, attitude update, earth rate and transport rate, position and velocity updates, initialization, orientation, sensor technology, error sources and propagation, Schuler period, and vertical instability, with heavy emphasis on simulation in MATLAB.
