@@ -53,6 +53,7 @@ bodyClass: page-home
                         <span class="meta">
                             {%- for item in ref.list("certifications") %}{% if item.data.title.startsWith("Professional Engineer") %}{% if not loop.first %} · {% endif %}<a href="{{ item.url }}">{{ item.data.title | replace("Professional Engineer (", "") | replace(")", "") }}</a>{% endif %}{% endfor -%}
                         </span>
+                        <span class="meta">Not licensed in Ohio</span>
                     </dd>
                 </div>
                 {% endif %}

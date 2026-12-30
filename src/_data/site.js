@@ -17,7 +17,13 @@ module.exports = {
     title: "KE8RJE Engineering Reference",
     shortTitle: "KE8RJE",
     author: "Skyler Hill",
-    postNominal: "P.E.",
+    /*
+     * Leave postNominal empty while unlicensed in Ohio: Ohio restricts using
+     * the initials "P.E." with a name to engineers registered there
+     * (ORC 4733.02). State the licenses in words instead.
+     */
+    postNominal: "",
+    licensure: "Licensed Professional Engineer in Texas and California only. Not licensed in Ohio.",
     /*
      * The email address is stored in two parts and assembled in the
      * browser (see components/email.njk), so it never appears whole in the

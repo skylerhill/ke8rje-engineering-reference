@@ -2,7 +2,7 @@
 <footer class="site-footer">
     <div class="site-footer__inner">
         <p>
-            © {{ site.year }} {{ site.author }}{% if site.postNominal %}, {{ site.postNominal }}{% endif %} · {{ site.title }}
+            © {{ site.year }} {{ site.author }}{% if site.postNominal %}, {{ site.postNominal }}{% endif %} · {{ site.title }}{% if site.licensure %}<br>{{ site.licensure }}{% endif %}
         </p>
         <p class="site-footer__links">
             {{ email(site) }}
