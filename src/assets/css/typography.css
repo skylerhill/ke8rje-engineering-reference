@@ -120,7 +120,7 @@ strong {
     padding: var(--space-3);
     overflow-x: auto;
     border: 1px solid var(--c-rule);
-    background: #fff;
+    background: var(--c-surface);
     line-height: 1.5;
 }
 
