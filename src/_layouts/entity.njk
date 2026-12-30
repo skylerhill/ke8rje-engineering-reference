@@ -32,6 +32,20 @@ layout: base.njk
         {% endif %}
     </header>
 
+    {% if image or highlight %}
+    <div class="showcase">
+        {% if image %}
+        <figure>
+            <img src="{{ image }}" alt="{{ image_alt }}" width="640" height="400">
+            <figcaption class="meta">Generic illustration, not the actual equipment.</figcaption>
+        </figure>
+        {% endif %}
+        {% if highlight %}
+        <p class="highlight"><strong>{{ highlight.value }}</strong> {{ highlight.label }}</p>
+        {% endif %}
+    </div>
+    {% endif %}
+
     <div class="entity__layout">
 
         {{ infobox(ref.infobox(node), ref) }}

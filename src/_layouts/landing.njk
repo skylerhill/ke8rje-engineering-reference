@@ -3,6 +3,8 @@ layout: base.njk
 bodyClass: page-home
 ---
 {% from "components/email.njk" import email %}
+{% from "components/project-card.njk" import projectCard %}
+{% from "components/section-tiles.njk" import sectionTiles %}
 {% set ref = collections.all | reference %}
 {% set current = ref.currentPositions() %}
 {% set license = ref.list("certifications")[0] %}
@@ -18,8 +20,8 @@ bodyClass: page-home
             {{ content | safe }}
 
             <p class="home-actions">
-                <a class="button" href="/cv/">Curriculum vitae</a>
-                <a class="button button--quiet" href="/employers/">Professional experience</a>
+                <a class="button" href="/projects/">See my projects</a>
+                <a class="button button--quiet" href="/cv/">Curriculum vitae</a>
             </p>
 
             <ul class="profile-links">
@@ -51,6 +53,7 @@ bodyClass: page-home
                         <span class="meta">
                             {%- for item in ref.list("certifications") %}{% if item.data.title.startsWith("Professional Engineer") %}{% if not loop.first %} · {% endif %}<a href="{{ item.url }}">{{ item.data.title | replace("Professional Engineer (", "") | replace(")", "") }}</a>{% endif %}{% endfor -%}
                         </span>
+                        <span class="meta">Not licensed in Ohio</span>
                     </dd>
                 </div>
                 {% endif %}
@@ -79,61 +82,56 @@ bodyClass: page-home
 
 <div class="wrap">
 
-    <section class="home-sections" aria-labelledby="explore">
-        <h2 id="explore">Explore the reference</h2>
-        <ul class="tiles">
-            {% for section in ref.navSections() %}
-            <li>
-                <a class="tile" href="{{ section.url }}">
-                    <span class="tile__label">{{ section.label }}</span>
-                    <span class="tile__text">{{ section.description }}</span>
-                    <span class="tile__meta">{{ ref.sectionStats(section.key) }}</span>
-                </a>
-            </li>
+    {% set featured = ref.featuredProjects() %}
+    {% if featured.length %}
+    <section class="home-sections" aria-labelledby="selected-work">
+        <h2 id="selected-work">Selected work</h2>
+        <ul class="cards">
+            {% for project in featured %}
+            {{ projectCard(project, ref, loop.first) }}
             {% endfor %}
         </ul>
+        <p class="more"><span class="meta">Drawings are generic illustrations, not the actual equipment.</span> <a href="/projects/">All {{ ref.count("projects") }} projects</a></p>
     </section>
+    {% endif %}
 
     <div class="home-columns">
 
         <section aria-labelledby="timeline-experience">
             <h2 id="timeline-experience">Experience</h2>
             <ol class="timeline">
-                {% for position in ref.list("positions") %}
+                {% for position in ref.list("positions") %}{% if loop.index <= 4 %}
                 {% set employer = ref.one(position, "employer") %}
                 <li>
                     <span class="timeline__dates">{{ ref.shortDates(position) }}</span>
                     <a href="{{ position.url }}">{{ position.data.title }}</a>
                     {% if employer %}<span class="meta">{{ employer.data.title }}</span>{% endif %}
                 </li>
-                {% endfor %}
+                {% endif %}{% endfor %}
             </ol>
+            <p class="more"><a href="/employers/">Full experience</a></p>
         </section>
 
         <section aria-labelledby="timeline-education">
             <h2 id="timeline-education">Education</h2>
             <ol class="timeline">
-                {% for credential in ref.list("credentials") %}
+                {% for credential in ref.list("credentials") %}{% if loop.index <= 4 %}
                 {% set institution = ref.one(credential, "institution") %}
                 <li>
                     <span class="timeline__dates">{{ ref.shortDates(credential) }}</span>
                     <a href="{{ credential.url }}">{{ credential.data.title }}</a>
                     {% if institution %}<span class="meta">{{ institution.data.title }}</span>{% endif %}
                 </li>
-                {% endfor %}
+                {% endif %}{% endfor %}
             </ol>
+            <p class="more"><a href="/education/">All education and coursework</a></p>
         </section>
 
     </div>
 
-    {% set quoted = ref.get("projects", "advanced-energy-vehicle") %}
-    {% if quoted %}
-    <figure class="pullquote">
-        <blockquote>
-            <p>The performance of an engineered system depends not only on the design of its individual components, but on the interactions among those components when the complete system is integrated and tested.</p>
-        </blockquote>
-        <figcaption>From <a href="{{ quoted.url }}">{{ quoted.data.title }}</a></figcaption>
-    </figure>
-    {% endif %}
+    <section class="home-sections" aria-labelledby="explore">
+        <h2 id="explore">Explore the reference</h2>
+        {{ sectionTiles(ref.referenceSections(), ref) }}
+    </section>
 
 </div>

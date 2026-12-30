@@ -24,7 +24,7 @@ eleventyExcludeFromCollections: true
 <section aria-labelledby="{{ group.key }}">
     <h2 id="{{ group.key }}">{{ group.label }}</h2>
     <p class="meta">{{ group.description }}</p>
-    <ul class="rel-list">
+    <ul class="rel-list project-grid">
         {% for project in group.items %}
         <li class="rel rel--described">
             <a href="{{ project.url }}">{{ project.data.title }}</a>
