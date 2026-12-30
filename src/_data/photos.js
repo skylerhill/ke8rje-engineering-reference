@@ -79,15 +79,25 @@ module.exports = {
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
-    "robot-placeholder": {
-        "src": "/assets/images/photos/robot-placeholder.jpg",
-        "width": 1192,
-        "height": 770,
-        "alt": "A small gray and blue robot arm on a lab bench with its control tablet",
-        "caption": "A robot arm in a teaching and research lab. This is not the Zane State lab.",
-        "credit": "Photo by Caio.st.oliveira",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "robot-arm": {
+        "src": "/assets/images/photos/robot-arm.jpg",
+        "width": 1400,
+        "height": 945,
+        "alt": "A white Mitsubishi robot arm with a tall splined shaft at its tip, inside a clear-walled enclosure",
+        "caption": "The robot the Zane State lab had before the overhaul, December 2018. My photo.",
+        "credit": "",
+        "license": "",
+        "licenseUrl": ""
+    },
+    "control-module": {
+        "src": "/assets/images/photos/control-module.jpg",
+        "width": 1400,
+        "height": 934,
+        "alt": "Skyler Hill holding a circuit card at a wall of electrical control panels while a student in safety glasses watches",
+        "caption": "With a student in the Drop In Control Module, a donated electrical control house used as a classroom. Photo from Zane State College.",
+        "credit": "",
+        "license": "",
+        "licenseUrl": ""
     },
     "inertial-navigation": {
         "src": "/assets/images/photos/inertial-navigation.jpg",

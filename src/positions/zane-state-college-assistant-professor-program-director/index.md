@@ -9,7 +9,7 @@ location: "Zanesville, Ohio"
 start: 2022-08
 end: 2023-06
 employer: zane-state-college
-photo: robot-placeholder
+photo: control-module
 ---
 
 I directed the engineering technology programs at Zane State and continued to teach in them. I was responsible for curriculum, labs, budgets, program assessment, accreditation work and industry collaboration.
@@ -22,6 +22,8 @@ I planned curriculum and schedules, oversaw lab operations, planned equipment, a
 
 I continued to teach electrical and electronics courses and labs. Staying in the classroom showed me what was working and what the programs needed next.
 
+One of our classrooms was the [Drop In Control Module](https://www.zanestate.edu/tour/dicm/), an electrical control house donated by American Electric Power. Students in the bachelor's program could learn on the same kind of panels a utility uses.
+
 ## Curriculum and Labs
 
 I evaluated course content and sequencing against program outcomes and industry needs, and developed new material where it was needed. I also led lab modernization, from evaluating equipment through implementation. The biggest example is the [robotics course and lab](/projects/robotics-course-laboratory-overhaul/).
@@ -29,6 +31,17 @@ I evaluated course content and sequencing against program outcomes and industry 
 ## Capstone Projects
 
 I guided students through [multidisciplinary design projects](/projects/engineering-technology-capstone-program/), from planning and design review through fabrication, testing and evaluation.
+
+## Working With High Schools
+
+In spring 2023, Professor Jim Davis and I spoke to seniors in Mid-East's Computer Networking/Electronic Technology program about continuing at Zane State after graduation. We also gave their lab a banner marking the partnership between the two programs.
+
+<div class="photo-row">
+<figure>
+<img src="/assets/images/photos/mid-east-talk.jpg" alt="Jim Davis speaking and gesturing at the front of a classroom, with Skyler Hill standing beside him" width="840" height="368" loading="lazy">
+<figcaption class="caption">Jim Davis and me, talking to Mid-East seniors. Photo from Mid-East Workforce Development, cropped.</figcaption>
+</figure>
+</div>
 
 ## Accreditation
 
