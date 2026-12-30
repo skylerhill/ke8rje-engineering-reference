@@ -49,6 +49,10 @@ Working at both levels meant I could judge a circuit decision by its effect on t
 
 I wrote and led the integration, test and verification plans at the system and subsystem level. They set the limits, the pass/fail criteria, how anomalies would be handled, and what counted as objective evidence.
 
+Many of the test requirements came from flight requirements, and we tested to tighter limits than flight called for. The hardware was given signals like the ones it would see in use, so the test represented real operation.
+
+Many of the tests used closed-loop control. If the hardware slowed down, the software sensed it and raised the drive voltage to bring the speed back.
+
 I took anomalies through [root-cause analysis](/competencies/troubleshooting-root-cause-analysis/), corrective action and retest, then presented the evidence to the customer for concurrence.
 
 ## Software Integration
