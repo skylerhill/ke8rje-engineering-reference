@@ -1,5 +1,5 @@
 {#
-    Primary navigation: the sections marked "primary" in config/entities.js,
+    Primary navigation: Home, the sections marked "primary" in config/entities.js,
     then Reference (everything else) and the CV. The active section is
     marked with aria-current.
 
@@ -7,6 +7,11 @@
 #}
 <nav class="site-nav" aria-label="Primary">
     <ul>
+        <li>
+            <a class="site-nav__home" href="/" aria-label="Home" title="Home"{% if page.url == "/" %} aria-current="page"{% endif %}>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11 12 3.5 21 11"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-6h4v6"/></svg>
+            </a>
+        </li>
         {% for section in ref.primarySections() %}
         <li>
             <a href="{{ section.url }}"

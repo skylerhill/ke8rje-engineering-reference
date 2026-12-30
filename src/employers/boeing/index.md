@@ -26,6 +26,6 @@ I led project teams of engineers and technicians, and worked in both systems and
 
 ## Selected Projects
 
-- [Gyro balancer](/projects/gyro-balancer-test-station/): a digital measurement and control system that cut one measurement from about 20 minutes to about 10 seconds
-- [Drift station](/projects/drift-test-station/): custom power supply and control circuits for a highly sensitive test
-- [Impedance station](/projects/impedance-test-station/): precision signal conditioning, with interference controlled by design
+- [Gyro Balancer Test Station](/projects/gyro-balancer-test-station/): a digital measurement and control system that cut one measurement from about 20 minutes to about 10 seconds
+- [Drift Test Station](/projects/drift-test-station/): custom power supply and control circuits for a highly sensitive test
+- [Impedance Test Station](/projects/impedance-test-station/): precision signal conditioning, with interference controlled by design

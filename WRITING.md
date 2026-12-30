@@ -17,6 +17,9 @@ How pages on this site should sound. Follow it for every new page and edit.
 - Titles and headings: capitalize every main word ("High Explosives Class",
   "What I Did"). Keep short words like "a", "of", "and" and "to" lowercase
   unless they come first or last.
+- Project names in a list: use the name from the project's page ("Drift Test
+  Station"). In a sentence, a plain description like "the gyro balancer" stays
+  lowercase.
 - Full sentences used as large text, such as the home page opener, are
   capitalized like any other sentence.
 
