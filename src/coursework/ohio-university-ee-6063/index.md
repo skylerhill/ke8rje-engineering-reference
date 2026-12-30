@@ -16,6 +16,7 @@ competencies:
   - navigation-systems
 projects:
   - navigation-gps-ins-engineering
+  - motion-sensor-roll-pitch
 ---
 
 Theoretical development of positioning and navigation with multiple sensors: basics of estimation theory, complementary filters, least-squares estimators, Kalman filters for navigation, and GPS/INS integration.

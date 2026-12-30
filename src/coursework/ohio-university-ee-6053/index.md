@@ -18,6 +18,7 @@ software:
   - matlab
 projects:
   - navigation-gps-ins-engineering
+  - differential-gps
 ---
 
 Theoretical development of spread-spectrum ranging and positioning with space-based transmitters: ephemerides, broadcast signal structure, ranging observables, absolute and relative positioning methodologies, and error source characterization and mitigation, using MATLAB.
