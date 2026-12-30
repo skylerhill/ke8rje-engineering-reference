@@ -16,6 +16,7 @@ competencies:
   - data-acquisition
   - industrial-internet-of-things
   - wireless-communications
+  - troubleshooting-root-cause-analysis
 start: 2017-08
 end: 2018-05
 software:
@@ -64,7 +65,19 @@ Raw vibration is hard to read, so the application could also break it down by fr
 
 <figure><img src="/assets/images/projects/mert-application.jpg" alt="Application window with a list of sensors in red and blue, a table of vibration readings, and a graph with peaks at several frequencies" width="967" height="521" loading="lazy"><figcaption class="caption">Vibration from one sensor, broken down by frequency. Active sensors are blue. These three images also appear in the IECON paper.</figcaption></figure>
 
-We demonstrated the system at the Kellogg's MorningStar Farms plant in Zanesville, Ohio, and did a quick check of how far apart the radios could be.
+Josh and Ben took the system to the Kellogg's MorningStar Farms plant in Zanesville, Ohio, and did a quick check of how far apart the radios could be.
+
+## What Went Wrong
+
+**We couldn't tell the sensors apart.** Early on, readings reached the receiver, but nothing in the message said which sensor sent it. The basic radio driver didn't support addresses, so we added the part of its library that does. Each message then carried its sender's address, the type of data and the reading, and the receiver confirmed it had arrived.
+
+**The clear box wasn't clear to infrared.** The polycarbonate enclosure appeared to block the infrared light the temperature sensor needed. A material you can see through can still stop the longer wavelengths that heat gives off. I researched plastics that let them pass, and polyethylene looked like the best choice.
+
+**The temperature sensor saw too much.** It reads the average of everything in its view. Beyond about six inches, that included whatever was around the machine. We got a sensor with a narrower view to try, and proposed a copper tube to block the rest.
+
+**The radio struggled indoors.** At the Kellogg's plant, block walls and winding corridors got in its way. We hadn't tried higher power or slower, longer-range settings yet, so our report recommended testing those next.
+
+We fixed the first problem. For the other three, we found the cause or a likely one and proposed what to try, but the project ended before we could prove a fix.
 
 ## Can You Trust the Reading?
 

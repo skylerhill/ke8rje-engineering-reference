@@ -7,6 +7,7 @@ id: fighter-pitch-control
 entity: project
 institution: ohio-university
 competencies:
+  - troubleshooting-root-cause-analysis
   - controls-engineering
   - verification-validation
 start: 2020-08

@@ -7,6 +7,7 @@ id: can-bus-message-timing
 entity: project
 institution: ohio-university
 competencies:
+  - troubleshooting-root-cause-analysis
   - embedded-systems
   - verification-validation
 start: 2020-11

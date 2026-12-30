@@ -7,6 +7,7 @@ id: differential-gps
 entity: project
 institution: ohio-university
 competencies:
+  - troubleshooting-root-cause-analysis
   - satellite-navigation
   - navigation-systems
 start: 2021-04
