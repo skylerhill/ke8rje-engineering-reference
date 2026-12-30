@@ -33,6 +33,15 @@ I went through the lectures, labs, assignments and tests, and asked what skill e
 
 Students worked through the theory first, so time in the lab went to the things that needed a lab. Where access was limited, they worked from demonstrations, guided experiments and real measurements to interpret.
 
+The [robotics course](/projects/robotics-course-laboratory-overhaul/) shows the split. Students wrote a program and ran it in a simulator, which showed whether the robot could reach every position. Then they loaded it onto the real robot in the lab.
+
+<div class="photo-row">
+<figure>
+<img src="/assets/images/photos/robot-simulation.png" alt="RT ToolBox with a robot program behind, a 3D model of a six-axis robot arm in front, and buttons to run the program one step at a time" width="768" height="545" loading="lazy">
+<figcaption class="caption">A robot program loaded in the RT ToolBox simulator, from the guide I wrote for robotics students in 2018.</figcaption>
+</figure>
+</div>
+
 Skills that couldn't be taught well on a screen stayed hands-on. The goal was to keep the technical depth, not to cut the labs that were hardest to move.
 
 ## Checking That It Worked

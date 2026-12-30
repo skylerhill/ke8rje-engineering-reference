@@ -92,6 +92,15 @@ The course is [MECH 2800, Robotics](/coursework/zane-state-college-mech-2800/), 
 
 I started with the foundations: how robots began, how they are used now, and where they are still being developed. The labs then tie the theory to a real robot. Students program it, configure it, test it, and troubleshoot what doesn't work.
 
+I also wrote a guide to the lab's robots and their software, RT ToolBox. It takes students from teaching a position, to running the program in a simulator, to loading it onto the robot.
+
+<div class="photo-row">
+<figure>
+<img src="/assets/images/photos/robot-program.png" alt="A fourteen-line robot program with a comment beside each line" width="560" height="290" loading="lazy">
+<figcaption class="caption">An example program from the 2018 guide. The robot waits for a signal from a second robot, picks up a bottle, pours it out and sets it down.</figcaption>
+</figure>
+</div>
+
 ## The Lab
 
 Setting it up meant planning where everything went, how students would get to it, and how it would be powered, controlled and maintained. Students would be working next to powered industrial equipment, so safety was part of both the layout and the labs.
