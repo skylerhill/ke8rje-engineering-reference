@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 564" width="640" height="564" role="img" font-family="Arial, Helvetica, sans-serif"><title>How the filter combines GPS with motion sensors</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#d3e2ee"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#f0a46c"/></marker></defs>
+<rect width="640" height="564" fill="#17324a"/>
+<rect x="20" y="24" width="180" height="64" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="110.0" y="51.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Motion sensors</text>
+<text x="110.0" y="73.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">Accelerometers, gyros</text>
+<rect x="20" y="214" width="180" height="64" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="110.0" y="241.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">GPS receiver</text>
+<text x="110.0" y="263.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">1 update a second</text>
+<rect x="250" y="24" width="170" height="64" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="335.0" y="51.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Position</text>
+<text x="335.0" y="73.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">Smooth, but drifts</text>
+<rect x="250" y="214" width="170" height="64" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="335.0" y="241.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Position or ranges</text>
+<text x="335.0" y="263.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">Noisy, no drift</text>
+<rect x="250" y="119" width="170" height="64" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="335.0" y="146.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Compare</text>
+<text x="335.0" y="168.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">The difference</text>
+<rect x="462" y="119" width="158" height="64" rx="4" fill="#1e4160" stroke="#f0a46c" stroke-width="2"/>
+<text x="541.0" y="146.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Kalman filter</text>
+<text x="541.0" y="168.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">Estimates errors</text>
+<rect x="462" y="24" width="158" height="64" rx="4" fill="#1e4160" stroke="#f0a46c" stroke-width="2"/>
+<text x="541.0" y="51.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Corrected</text>
+<text x="541.0" y="73.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">position</text>
+<path d="M200 56H244" fill="none" stroke="#d3e2ee" stroke-width="2.5" marker-end="url(#m)"/>
+<path d="M200 246H244" fill="none" stroke="#d3e2ee" stroke-width="2.5" marker-end="url(#m)"/>
+<path d="M335 88V113" fill="none" stroke="#d3e2ee" stroke-width="2.5" marker-end="url(#m)"/>
+<path d="M335 214V189" fill="none" stroke="#d3e2ee" stroke-width="2.5" marker-end="url(#m)"/>
+<path d="M420 151H456" fill="none" stroke="#d3e2ee" stroke-width="2.5" marker-end="url(#m)"/>
+<path d="M541 119V94" fill="none" stroke="#f0a46c" stroke-width="2.5" marker-end="url(#o)"/>
+<path d="M420 56H456" fill="none" stroke="#d3e2ee" stroke-width="2.5" marker-end="url(#m)"/>
+<text x="20" y="330" fill="#d3e2ee" font-size="20" font-weight="600" text-anchor="start">What the filter estimates</text>
+<text x="20" y="358" fill="#d3e2ee" font-size="17" font-weight="400" text-anchor="start">Both filters: 15 shared values</text>
+<rect x="20" y="370" width="112" height="62" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="76.0" y="396.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Position</text>
+<text x="76.0" y="418.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">error (3)</text>
+<rect x="142" y="370" width="112" height="62" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="198.0" y="396.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Velocity</text>
+<text x="198.0" y="418.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">error (3)</text>
+<rect x="264" y="370" width="112" height="62" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="320.0" y="396.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Orientation</text>
+<text x="320.0" y="418.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">error (3)</text>
+<rect x="386" y="370" width="112" height="62" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="442.0" y="396.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Accel.</text>
+<text x="442.0" y="418.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">bias (3)</text>
+<rect x="508" y="370" width="112" height="62" rx="4" fill="#1e4160" stroke="#d3e2ee" stroke-width="2"/>
+<text x="564.0" y="396.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Gyro</text>
+<text x="564.0" y="418.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">bias (3)</text>
+<text x="20" y="470" fill="#f0a46c" font-size="17" font-weight="400" text-anchor="start">18-state adds 3</text>
+<rect x="20" y="482" width="234" height="62" rx="4" fill="#1e4160" stroke="#f0a46c" stroke-width="2"/>
+<text x="137.0" y="508.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">GPS position</text>
+<text x="137.0" y="530.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">bias (3)</text>
+<text x="274" y="470" fill="#f0a46c" font-size="17" font-weight="400" text-anchor="start">29-state adds 14</text>
+<rect x="274" y="482" width="168" height="62" rx="4" fill="#1e4160" stroke="#f0a46c" stroke-width="2"/>
+<text x="358.0" y="508.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Receiver clock</text>
+<text x="358.0" y="530.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">offset, drift (2)</text>
+<rect x="452" y="482" width="168" height="62" rx="4" fill="#1e4160" stroke="#f0a46c" stroke-width="2"/>
+<text x="536.0" y="508.0" fill="#d3e2ee" font-size="18" font-weight="600" text-anchor="middle">Satellite range</text>
+<text x="536.0" y="530.0" fill="#d3e2ee" font-size="16" font-weight="400" text-anchor="middle">biases (12)</text>
+</svg>
