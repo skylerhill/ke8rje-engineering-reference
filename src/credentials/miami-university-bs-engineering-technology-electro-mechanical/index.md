@@ -16,7 +16,7 @@ photo: upham-hall
 
 My bachelor's degree from Miami University, in engineering technology with an electro-mechanical concentration.
 
-## What I studied
+## What I Studied
 
 It covered electrical, electronic and mechanical engineering, controls and instrumentation, with a lot of lab time. Most real machines are a mix of all of those, so it made sense to learn them together.
 

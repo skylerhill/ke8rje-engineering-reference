@@ -19,7 +19,7 @@ software:
 brief:
   - label: Question
     text: "How do you get a good position from imperfect sensors?"
-  - label: What I did
+  - label: What I Did
     text: "Solved for position from GPS signals, then combined GPS with motion sensors in a Kalman filter."
   - label: Tools
     text: "MATLAB and Simulink."
@@ -36,7 +36,7 @@ A receiver finds its position by timing signals from satellites. I worked from t
 
 Where the satellites sit in the sky matters too. If they're bunched together, the answer gets worse. That's measured as dilution of precision, and I calculated it three ways (GDOP, PDOP and HDOP).
 
-## Adding motion sensors
+## Adding Motion Sensors
 
 Accelerometers and gyros track movement between GPS updates, but they drift. GPS doesn't drift, so each one covers for the other.
 

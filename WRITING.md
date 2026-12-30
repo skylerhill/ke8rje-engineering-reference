@@ -14,9 +14,11 @@ How pages on this site should sound. Follow it for every new page and edit.
 
 ## Capitals
 
-- Section headings: first word only ("The challenge").
-- Names keep their capitals everywhere: projects, job titles and degrees
-  ("Drift Test Station").
+- Titles and headings: capitalize every main word ("High Explosives Class",
+  "What I Did"). Keep short words like "a", "of", "and" and "to" lowercase
+  unless they come first or last.
+- Full sentences used as large text, such as the home page opener, are
+  capitalized like any other sentence.
 
 ## Credit
 

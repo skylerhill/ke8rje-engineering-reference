@@ -15,11 +15,11 @@ I taught electrical and electronics courses at Zane State, starting as an adjunc
 
 I taught DC and AC circuits, electronics, sensors, [motors](/competencies/electric-machines/) and transformers, industrial controls, [PLCs](/competencies/programmable-logic-controllers/), [robotics](/competencies/robotics/), physics labs, and hydraulics and pneumatics. I wanted students to connect the math to real hardware and learn how to troubleshoot it.
 
-## Courses and labs
+## Courses and Labs
 
 I developed courses and modernized the labs. The largest projects were the [robotics course and lab](/projects/robotics-course-laboratory-overhaul/), [moving courses to hybrid and online teaching](/projects/course-hybridization-virtualization/), and the [capstone design projects](/projects/engineering-technology-capstone-program/).
 
-## Program leadership
+## Program Leadership
 
 As Program Director, I was responsible for curriculum planning, course and lab coordination, and program resources. I also worked on accreditation under the [ABET criteria](/standards/abet-etac/).
 

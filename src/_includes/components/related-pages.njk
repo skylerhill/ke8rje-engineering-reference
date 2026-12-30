@@ -74,7 +74,7 @@
 {% macro relatedPages(groups, ref) %}
 {% if groups and groups.length %}
 <section class="relations" aria-labelledby="related-entries">
-    <h2 id="related-entries">Related entries</h2>
+    <h2 id="related-entries">Related Entries</h2>
     {% for group in groups %}
     <section class="relations__group relations__group--{{ group.collection }}">
         <h3>{{ group.label }} <span class="count">{{ group.items.length }}</span></h3>

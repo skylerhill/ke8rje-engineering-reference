@@ -15,19 +15,19 @@ software:
 brief:
   - label: Problem
     text: Every time you work on a fish tank, you disturb the fish.
-  - label: The idea
+  - label: The Idea
     text: Put a second 40-gallon tank underneath, and do the filtering, conditioning and maintenance there.
-  - label: The twist
+  - label: The Twist
     text: Fast water at one end of the tank and slow water at the other, so different fish can pick their spot.
 ---
 
 A furniture-style stand for a freshwater tank, with a second 40-gallon tank underneath that handles the filtering and maintenance. I'm building it now.
 
-## Why a sump
+## Why a Sump
 
 A second tank underneath means a lot more water in the system. That gives the ecosystem more to work with, and it gives me somewhere to condition the water and do maintenance while the display tank stays mostly undisturbed.
 
-## The water path
+## The Water Path
 
 <div class="water">
 <p><strong>Display tank</strong> 40-gallon long, freshwater</p>
@@ -41,11 +41,11 @@ Water coming down from the tank hits a ClariSea fleece roller first, which takes
 
 Next is the biomedia chamber: ceramic media, plus a coarse plastic foam that gives beneficial bacteria more surface to live on. The last chamber holds the pump that sends the water back up.
 
-## Three currents
+## Three Currents
 
 The tank is meant to have three zones: high, medium and low current. Hillstream loaches want fast water. Smaller, slower fish don't. A long tank leaves room for both.
 
-## The stand
+## The Stand
 
 The frame is 2x4s with a plywood top, and it's sized around the sump: 53 inches wide, 26.5 deep and 36 tall. The front opening is 43 by 27 inches, big enough to get the sump out.
 

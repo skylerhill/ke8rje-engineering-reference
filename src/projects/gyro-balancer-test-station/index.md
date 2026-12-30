@@ -34,7 +34,7 @@ standards:
 brief:
   - label: Problem
     text: Obsolete analog measurement and control, and equipment under test that could not change.
-  - label: What I did
+  - label: What I Did
     text: Wrote requirements, selected the new hardware and redesigned the electrical interfaces.
   - label: Result
     text: One balancing measurement went from about 20 minutes to about 10 seconds.
@@ -56,24 +56,24 @@ A new digital test system for balancing precision gyros. I was the electrical su
 
 **What was tested:** the balance of that rotor. If it's even slightly off, the gyro drifts, and the drift becomes a navigation error. Balancing removes the error at its source.
 
-## The challenge
+## The Challenge
 
 The equipment being tested wasn't changing. The new system had to give it the same power, signals and protection as the original, even though the measurement and control behind them would be completely different.
 
 The available documentation didn't fully describe how the original behaved. I [reverse engineered](/competencies/reverse-engineering/) it from the schematics, wiring, operating sequence and hardware, then turned what I found into requirements for the new design.
 
-## The design
+## The Design
 
 The new system is built around commercial hardware, digital data acquisition and digital control. I selected hardware to replace the obsolete equipment and redesigned the electrical interfaces for excitation, measurement, control and protection.
 
 It keeps the three functions the test depends on: 400 Hz power, speed feedback and DC braking.
 
-## Integration and verification
+## Integration and Verification
 
 We integrated the system in stages and compared each stage with the expected behavior. When results differed, I traced the signals to find out whether the cause was the hardware, the interface or an assumption in the test itself.
 
 Verification covered the generated and measured signals, the interfaces, overall operation and repeatability, with the evidence kept under configuration control for design reviews and qualification.
 
-## My role
+## My Role
 
 Requirements, reverse engineering, electrical design, component selection, interface definition, integration, troubleshooting, verification and engineering documentation.

@@ -19,7 +19,7 @@ I made and updated CAD drawings at a working industrial plant, and helped get it
 
 I used [AutoCAD](/software/autocad/) to draw plant equipment, utilities and infrastructure for the engineering, maintenance and manufacturing teams.
 
-## Checking against the real thing
+## Checking Against the Real Thing
 
 A lot of the work was documenting what was already there. Old drawings don't always match what's installed. When they didn't, I had to find out which was right before I changed anything.
 

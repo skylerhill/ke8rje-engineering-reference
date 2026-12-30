@@ -14,7 +14,7 @@ photo: robot-placeholder
 
 I directed the engineering technology programs at Zane State and continued to teach in them. I was responsible for curriculum, labs, budgets, program assessment, accreditation work and industry collaboration.
 
-## Program leadership
+## Program Leadership
 
 I planned curriculum and schedules, oversaw lab operations, planned equipment, and handled budgeting. I worked with faculty, administrators, students and local industry to improve the programs.
 
@@ -22,11 +22,11 @@ I planned curriculum and schedules, oversaw lab operations, planned equipment, a
 
 I continued to teach electrical and electronics courses and labs. Staying in the classroom showed me what was working and what the programs needed next.
 
-## Curriculum and labs
+## Curriculum and Labs
 
 I evaluated course content and sequencing against program outcomes and industry needs, and developed new material where it was needed. I also led lab modernization, from evaluating equipment through implementation. The biggest example is the [robotics course and lab](/projects/robotics-course-laboratory-overhaul/).
 
-## Capstone projects
+## Capstone Projects
 
 I guided students through [multidisciplinary design projects](/projects/engineering-technology-capstone-program/), from planning and design review through fabrication, testing and evaluation.
 

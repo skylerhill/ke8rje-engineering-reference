@@ -14,14 +14,14 @@ photo: lcr
 
 I taught electrical and electronics courses and labs part time, with a focus on how the theory shows up in real equipment.
 
-## In the classroom
+## In the Classroom
 
 I covered electrical and electronics basics, [circuit analysis](/competencies/circuit-analysis/), measurement, troubleshooting, and how electrical and electromechanical systems work.
 
-## In the lab
+## In the Lab
 
 I guided students through building circuits, using test equipment safely, taking measurements, and explaining the differences between calculated and measured results. I also gave individual help to students who needed it.
 
-## What came next
+## What Came Next
 
 This led to my [full-time teaching job](/positions/zane-state-college-instructor/) at Zane State.
