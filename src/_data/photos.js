@@ -140,11 +140,11 @@ module.exports = {
         "licenseUrl": ""
     },
     "lcr": {
-        "src": "/assets/images/photos/lcr.jpg",
-        "width": 1113,
-        "height": 834,
-        "alt": "A bench power supply with two needle meters stacked on an LCR meter, test leads plugged into the front",
-        "caption": "An LCR meter and a bench power supply in a school lab.",
+        "src": "/assets/images/photos/lcr-detail.jpg",
+        "width": 1040,
+        "height": 650,
+        "alt": "Close-up of four gray test leads connected to the front of an impedance meter",
+        "caption": "An impedance meter in a school lab.",
         "credit": "Photo by djhughman",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"

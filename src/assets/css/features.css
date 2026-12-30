@@ -205,11 +205,6 @@ figure .caption {
         gap: 3.5rem;
     }
 
-    .split--photo-wide {
-        grid-template-columns: 7fr 5fr;
-        gap: 3rem;
-        align-items: center;
-    }
 }
 
 .snapshots {
@@ -323,6 +318,43 @@ figure .caption {
 
     .asides.asides--two {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.stations {
+    display: grid;
+    gap: 3rem;
+}
+
+.stations p {
+    margin-top: var(--space-2);
+}
+
+.stations figure {
+    margin-top: 1.25rem;
+}
+
+.stations img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (min-width: 52rem) {
+    .stations {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Lines up the headings, text and pictures of both stations */
+    .stations article {
+        display: grid;
+        grid-template-rows: subgrid;
+        grid-row: span 3;
+        row-gap: 0;
+    }
+
+    .stations {
+        row-gap: 0;
     }
 }
 
