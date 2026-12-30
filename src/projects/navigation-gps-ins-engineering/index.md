@@ -28,7 +28,7 @@ photo: inertial-navigation
 
 A navigation solution that combines GPS with inertial sensors through a fifteen-state Kalman filter. I developed it in MATLAB and Simulink in 2022 as part of my graduate work at Ohio University.
 
-It drew on courses in [inertial](/coursework/ohio-university-ee-6033/), [satellite](/coursework/ohio-university-ee-6053/) and [integrated](/coursework/ohio-university-ee-6063/) navigation.
+It drew on courses in [inertial](/coursework/ohio-university-ee-6033/), [satellite](/coursework/ohio-university-ee-6053/) and [integrated](/coursework/ohio-university-ee-6063/) navigation. Two smaller projects cover parts of it: [roll and pitch from motion sensors](/projects/motion-sensor-roll-pitch/) and [differential GPS](/projects/differential-gps/).
 
 ## Position from GPS
 
