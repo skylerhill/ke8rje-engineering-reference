@@ -1,5 +1,5 @@
 ---
-title: Lightweight FPV Drone
+title: Ultralight Long-Range FPV Drone
 layout: entity
 permalink: /projects/lightweight-fpv-drone/
 
@@ -12,25 +12,45 @@ competencies:
 documentation: in-progress
 brief:
   - label: Goal
-    text: Long, easy cruising flights from a very light drone.
+    text: Long flights and long range from a very light 6-inch drone.
   - label: The idea
-    text: Save weight in the frame, so more of it can go to the battery.
+    text: Keep the airframe as light as possible, run it on 6S, and spend the weight on a big lithium-ion battery.
   - label: What I did
     text: Modified an open-source frame, had it cut in carbon fiber, and built the drone around it.
 ---
 
-One of my first attempts at a very light drone with digital video. I modified an open-source frame to be light and durable, so more of the weight could go to a big battery for long flights.
+One of my first attempts at an ultralight, long-range FPV drone, built in 2021 on a 6-inch frame with a 6S battery and digital video.
 
 <figure><img src="/assets/images/photos/drone.jpg" alt="A small carbon fiber quadcopter with pink and blue propellers, a camera and two antennas, sitting on a kitchen scale that reads 226 grams" width="960" height="1320" loading="lazy"><figcaption class="caption">On the scale partway through the build, without the battery.</figcaption></figure>
 
+## Why this was a big deal
+
+In February 2021, Scott Tomlinson showed an ultralight quad [flying for more than 55 minutes](https://dronedj.com/2021/02/19/a-closer-look-at-that-55-minute-long-range-fpv/) on a couple of small lithium-ion packs. It was light enough to replace a much heavier 7-inch drone, and he gave the design away for free.
+
+Running on 6S helps. A higher voltage delivers the same power with less current, so less of the battery is lost as heat in the wiring and electronics. Pair that with low-KV motors and a very light frame, and the battery lasts a lot longer.
+
 ## The frame
 
-I drew the changes in CAD and sent the files out to be cut in July 2021. It's two plates: a 4 mm body with the arms built in, and a 1.5 mm top. The motors sit 240 mm apart, corner to corner.
+I started with Scott's [BlackOpal UL6](https://www.thingiverse.com/thing:4768071), an open-source 6-inch frame. I made my own changes to it in CAD and sent the files out to be cut in July 2021.
+
+It's two plates: a 4 mm body with the arms built in, and a 1.5 mm top. The motors sit 240 mm apart, corner to corner.
 
 <figure><img src="/assets/images/projects/drone-frame.svg" alt="Line drawing of the two frame plates to the same scale: an X-shaped body with four motor mounts and a small top plate full of round holes" width="872" height="712" loading="lazy"><figcaption class="caption">Drawn from the original cut files, both plates at the same scale.</figcaption></figure>
 
-With the motors, camera and electronics on, it came to 226 grams without the battery.
+## The parts
 
-## The next one
+| Part | What I used |
+|---|---|
+| Motors | T-Motor F2203.5, 1500 KV |
+| Flight controller and ESC | Diatone Mamba F722 Mini MK2 stack, 40 A |
+| Propellers | Gemfan Hurricane 5125, three-blade |
+| Battery | 6S 4,200 mAh lithium-ion |
+| Radio link | TBS Crossfire, Diversity Nano receiver |
+| Video | Caddx Air Unit Micro with DJI goggles |
+| GPS | Matek SAM-M8Q |
 
-In 2026 I started a newer version, a 6-inch long-range cruiser that runs on a 6S battery. It has DJI digital video and runs Betaflight. The GPS and compass are installed and calibrated.
+I bought an analog video transmitter first, then switched to digital that summer. Without the battery, the drone came to 226 grams on the scale.
+
+## Back on the bench
+
+I picked it up again in 2026. It has a newer GPS and compass, installed and calibrated, and a DJI O4 Air Unit Pro to replace the original video system.
