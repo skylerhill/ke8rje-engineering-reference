@@ -29,7 +29,7 @@ module.exports = function (eleventyConfig) {
 
     eleventyConfig.addFilter("reference", reference);
 
-    eleventyConfig.addFilter("month", (value) => formatMonth(value));
+    eleventyConfig.addFilter("month", (value, short) => formatMonth(value, short));
 
 
     /*
