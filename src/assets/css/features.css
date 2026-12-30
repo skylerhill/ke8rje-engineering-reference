@@ -554,8 +554,9 @@ figure .caption {
 
 @media (max-width: 52rem) {
     .hero__photo {
-        height: 230px;
-        object-position: 48% 100%;
+        /* Shows the whole aircraft, nose to tail */
+        aspect-ratio: 920 / 404;
+        object-position: 0 100%;
     }
 
     .hero__text .wrap {
@@ -569,8 +570,10 @@ figure .caption {
     }
 
     .hero > .caption {
-        right: 0;
-        bottom: 0;
+        position: static;
+        order: -1;
+        padding: 0.5rem 1rem;
+        background: none;
         font-size: var(--text-xs);
     }
 
