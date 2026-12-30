@@ -248,6 +248,16 @@ figure .caption {
     }
 }
 
+.postcard {
+    margin-top: 3.5rem;
+}
+
+.postcard img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .asides {
     list-style: none;
     display: grid;
